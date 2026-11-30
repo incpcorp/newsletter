@@ -1,5 +1,14 @@
 [
  {
+  "no": "261130",
+  "date": "2026-11-30",
+  "category": "용어 한 줄",
+  "title": "운전적격성평가(Operational Qualification) — 현장에서 헷갈리는 지점",
+  "summary": "운전적격성평가는 설비가 정해 둔 운전 범위에서 작동함을 시험으로 보이는 단계이며, 결과 기록이 옮겨져도 근거가 남아야 한다.",
+  "url": "https://diforum.org/update/261130.html",
+  "ai": true
+ },
+ {
   "no": "261128",
   "date": "2026-11-28",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "PMDA 소아개발 Q&A, 상담기록 연결성을 묻다",
   "summary": "M&S 합의와 변경·후속 상담을 기록 번호로 잇는 관리 포인트",
   "url": "https://diforum.org/update/261118-4.html",
-  "ai": true
- },
- {
-  "no": "261118-3",
-  "date": "2026-11-18",
-  "category": "사례 노트",
-  "title": "적합한 결과가 설계 결함을 대신할 수 없습니다 — 무균 제조소 FDA 경고장",
-  "summary": "무균시험·배지충전·EM 결과를 '대리 지표'라 부른 FDA — 기록은 그때 통제됐다는 증거여야 합니다",
-  "url": "https://diforum.org/update/261118-3.html",
   "ai": true
  }
 ]
