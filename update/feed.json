@@ -1,5 +1,14 @@
 [
  {
+  "no": "261201-4",
+  "date": "2026-12-01",
+  "category": "규제 동향",
+  "title": "FDA OTC 최종 가이드, 유리한 자료만 묶지 마세요",
+  "summary": "OMOR에는 긍정·부정 증거와 과거 제출자료의 완전한 연결이 필요합니다.",
+  "url": "https://diforum.org/update/261201-4.html",
+  "ai": true
+ },
+ {
   "no": "261201-3",
   "date": "2026-12-01",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "기초 자료만 남기고 처리 결과를 지운 제조소 — FDA 경고장 #211.194(a)",
   "summary": "처리된 크로마토그램 미보존·잠기지 않은 추세 스프레드시트 — 21 CFR #211.194(a) 경고장(2026-11-10)",
   "url": "https://diforum.org/update/261120.html",
-  "ai": true
- },
- {
-  "no": "261119-3",
-  "date": "2026-11-19",
-  "category": "용어 한 줄",
-  "title": "정확성(Accurate) — 현장에서 헷갈리는 지점",
-  "summary": "정확성은 기록이 실제 일어난 일을 사실대로 담았는지를 묻는다. 정정과 사본 이후에도 그 사실이 남아야 한다.",
-  "url": "https://diforum.org/update/261119-3.html",
   "ai": true
  }
 ]
