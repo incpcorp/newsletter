@@ -1,5 +1,14 @@
 [
  {
+  "no": "261201-3",
+  "date": "2026-12-01",
+  "category": "용어 한 줄",
+  "title": "재밸리데이션(Revalidation) — 변경 후 어디까지 다시 보나",
+  "summary": "밸리데이션을 마친 뒤 변경이나 시간 경과가 있을 때 다시 확인하는 활동이며, 이전 기록과 이어져야 의미가 있다.",
+  "url": "https://diforum.org/update/261201-3.html",
+  "ai": true
+ },
+ {
   "no": "261201-2",
   "date": "2026-12-01",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "정확성(Accurate) — 현장에서 헷갈리는 지점",
   "summary": "정확성은 기록이 실제 일어난 일을 사실대로 담았는지를 묻는다. 정정과 사본 이후에도 그 사실이 남아야 한다.",
   "url": "https://diforum.org/update/261119-3.html",
-  "ai": true
- },
- {
-  "no": "261119-2",
-  "date": "2026-11-19",
-  "category": "규제 동향",
-  "title": "PIC/S CCS Q&A, 연 1회 검토만으로는 부족합니다",
-  "summary": "오염관리전략은 연례 문서가 아니라 변경·일탈·추세에 반응하는 관리체계입니다",
-  "url": "https://diforum.org/update/261119-2.html",
   "ai": true
  }
 ]
