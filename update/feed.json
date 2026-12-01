@@ -1,5 +1,14 @@
 [
  {
+  "no": "261201-2",
+  "date": "2026-12-01",
+  "category": "용어 한 줄",
+  "title": "성능적격성평가(Performance Qualification) — 현장에서 헷갈리는 지점",
+  "summary": "성능적격성평가는 실제 운영 조건에서 반복해도 기준대로 성능이 나오는지 확인하는 단계이며, 결과는 기초 자료까지 이어져야 한다.",
+  "url": "https://diforum.org/update/261201-2.html",
+  "ai": true
+ },
+ {
   "no": "261201",
   "date": "2026-12-01",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "PIC/S CCS Q&A, 연 1회 검토만으로는 부족합니다",
   "summary": "오염관리전략은 연례 문서가 아니라 변경·일탈·추세에 반응하는 관리체계입니다",
   "url": "https://diforum.org/update/261119-2.html",
-  "ai": true
- },
- {
-  "no": "261119",
-  "date": "2026-11-19",
-  "category": "규제 동향",
-  "title": "자율점검표에 데이터 완전성이 있나요 — PIC/S PI 041-1 #5.6",
-  "summary": "PI 041-1은 자율점검이 일상 점검을 넘어 기초 자료 대조·점검기록 표본·품질 지표 검토까지 가야 한다고 말합니다.",
-  "url": "https://diforum.org/update/261119.html",
   "ai": true
  }
 ]
