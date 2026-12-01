@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 30 Nov 2026 22:44:04 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 09:21:47 +0900</lastBuildDate>
+  <item>
+    <title>식약처 동결건조 작업원 간섭 안내서, 개입 관리부터 점검하세요</title>
+    <link>https://diforum.org/update/261201.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261201.html</guid>
+    <pubDate>Tue, 01 Dec 2026 09:21:47 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>동결건조공정의 작업원 개입 관리와 교육훈련이 안내서의 세 축(품질위험관리·공정·교육)에 맞는지 확인하세요.</description>
+  </item>
   <item>
     <title>필터 사용 전 멸균 후 완전성 시험 안내서, 위험평가부터 점검하세요</title>
     <link>https://diforum.org/update/261130-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 19 Nov 2026 01:13:47 +0900</pubDate>
     <category>규제 동향</category>
     <description>PI 041-1은 자율점검이 일상 점검을 넘어 기초 자료 대조·점검기록 표본·품질 지표 검토까지 가야 한다고 말합니다.</description>
-  </item>
-  <item>
-    <title>원본성(Original) — 출력물을 원본으로 착각하는 지점</title>
-    <link>https://diforum.org/update/261118-5.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261118-5.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:59:12 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>원본성은 기록이 처음 만들어진 그대로이거나, 검증된 사본으로 보존되어 있다는 뜻입니다.</description>
   </item>
 </channel>
 </rss>
