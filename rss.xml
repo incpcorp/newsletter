@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 01 Dec 2026 09:22:36 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 09:23:09 +0900</lastBuildDate>
+  <item>
+    <title>재밸리데이션(Revalidation) — 변경 후 어디까지 다시 보나</title>
+    <link>https://diforum.org/update/261201-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261201-3.html</guid>
+    <pubDate>Tue, 01 Dec 2026 09:23:09 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>밸리데이션을 마친 뒤 변경이나 시간 경과가 있을 때 다시 확인하는 활동이며, 이전 기록과 이어져야 의미가 있다.</description>
+  </item>
   <item>
     <title>성능적격성평가(Performance Qualification) — 현장에서 헷갈리는 지점</title>
     <link>https://diforum.org/update/261201-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 19 Nov 2026 01:15:21 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>정확성은 기록이 실제 일어난 일을 사실대로 담았는지를 묻는다. 정정과 사본 이후에도 그 사실이 남아야 한다.</description>
-  </item>
-  <item>
-    <title>PIC/S CCS Q&amp;A, 연 1회 검토만으로는 부족합니다</title>
-    <link>https://diforum.org/update/261119-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261119-2.html</guid>
-    <pubDate>Thu, 19 Nov 2026 01:14:18 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>오염관리전략은 연례 문서가 아니라 변경·일탈·추세에 반응하는 관리체계입니다</description>
   </item>
 </channel>
 </rss>
