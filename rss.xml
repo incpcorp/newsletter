@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 01 Dec 2026 09:21:47 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 09:22:36 +0900</lastBuildDate>
+  <item>
+    <title>성능적격성평가(Performance Qualification) — 현장에서 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261201-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261201-2.html</guid>
+    <pubDate>Tue, 01 Dec 2026 09:22:36 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>성능적격성평가는 실제 운영 조건에서 반복해도 기준대로 성능이 나오는지 확인하는 단계이며, 결과는 기초 자료까지 이어져야 한다.</description>
+  </item>
   <item>
     <title>식약처 동결건조 작업원 간섭 안내서, 개입 관리부터 점검하세요</title>
     <link>https://diforum.org/update/261201.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 19 Nov 2026 01:14:18 +0900</pubDate>
     <category>규제 동향</category>
     <description>오염관리전략은 연례 문서가 아니라 변경·일탈·추세에 반응하는 관리체계입니다</description>
-  </item>
-  <item>
-    <title>자율점검표에 데이터 완전성이 있나요 — PIC/S PI 041-1 #5.6</title>
-    <link>https://diforum.org/update/261119.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261119.html</guid>
-    <pubDate>Thu, 19 Nov 2026 01:13:47 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>PI 041-1은 자율점검이 일상 점검을 넘어 기초 자료 대조·점검기록 표본·품질 지표 검토까지 가야 한다고 말합니다.</description>
   </item>
 </channel>
 </rss>
