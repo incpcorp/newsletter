@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 01 Dec 2026 09:24:05 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 23:18:22 +0900</lastBuildDate>
+  <item>
+    <title>변경관리(Change Control) — 승인 없이 바뀐 설정이 남기는 틈</title>
+    <link>https://diforum.org/update/261202.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261202.html</guid>
+    <pubDate>Wed, 02 Dec 2026 23:18:22 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>변경관리는 바꾸기 전에 검토·승인하고, 바꾼 뒤에도 전후 기록을 이어서 설명할 수 있게 하는 체계다.</description>
+  </item>
   <item>
     <title>FDA OTC 최종 가이드, 유리한 자료만 묶지 마세요</title>
     <link>https://diforum.org/update/261201-4.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Fri, 20 Nov 2026 07:17:32 +0900</pubDate>
     <category>규제 동향</category>
     <description>식약처 전면 개정은 요건 완화가 아니라 평가 절차와 제출자료의 연결을 명확히 한 변화입니다.</description>
-  </item>
-  <item>
-    <title>기초 자료만 남기고 처리 결과를 지운 제조소 — FDA 경고장 #211.194(a)</title>
-    <link>https://diforum.org/update/261120.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261120.html</guid>
-    <pubDate>Fri, 20 Nov 2026 07:13:09 +0900</pubDate>
-    <category>사례 노트</category>
-    <description>처리된 크로마토그램 미보존·잠기지 않은 추세 스프레드시트 — 21 CFR #211.194(a) 경고장(2026-11-10)</description>
   </item>
 </channel>
 </rss>
