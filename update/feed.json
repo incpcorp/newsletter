@@ -1,5 +1,14 @@
 [
  {
+  "no": "261202-3",
+  "date": "2026-12-02",
+  "category": "용어 한 줄",
+  "title": "일탈(Deviation) — 결과가 기준 안이어도 기록해야 하는 이유",
+  "summary": "일탈은 승인된 절차나 기준에서 벗어난 상황이다. 결과가 맞았는지와 별개로 과정을 기록해야 한다.",
+  "url": "https://diforum.org/update/261202-3.html",
+  "ai": true
+ },
+ {
   "no": "261202-2",
   "date": "2026-12-02",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "PMDA DNA 시퀀서 CDx, 시험 생략보다 근거 연결이 먼저입니다",
   "summary": "검출한계와 양성 판정기준으로 동등성을 설명하려면 분석성능과 근거 연결이 먼저입니다.",
   "url": "https://diforum.org/update/261120-4.html",
-  "ai": true
- },
- {
-  "no": "261120-3",
-  "date": "2026-11-20",
-  "category": "용어 한 줄",
-  "title": "완전성(Complete) — 데이터 완전성과 헷갈리는 지점",
-  "summary": "완전성(Complete)은 알코아(ALCOA++) 속성 중 하나로, 결과를 만든 데이터가 빠짐없이 남아 있는지를 묻는다.",
-  "url": "https://diforum.org/update/261120-3.html",
   "ai": true
  }
 ]
