@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 02 Dec 2026 23:20:01 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 23:20:37 +0900</lastBuildDate>
+  <item>
+    <title>식약처 제조방법 변경관리 5개정, 위험등급과 증거를 다시 맞추세요</title>
+    <link>https://diforum.org/update/261202-5.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261202-5.html</guid>
+    <pubDate>Wed, 02 Dec 2026 23:20:37 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>제조 변경의 등급·제출자료·내부 기록이 같은 위험 판단을 가리켜야 합니다.</description>
+  </item>
   <item>
     <title>식약처 시판 후 안전관리 질의응답집 개정, 점검자 요건부터 확인하세요</title>
     <link>https://diforum.org/update/261202-4.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Sun, 22 Nov 2026 09:31:04 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>지속성은 기록이 보존 기간이 끝날 때까지 남아 있어야 한다는 원칙으로, 시스템을 옮길 때 가장 자주 흔들린다.</description>
-  </item>
-  <item>
-    <title>일관성(Consistent) — 값이 같은 것과 흐름이 맞는 것</title>
-    <link>https://diforum.org/update/261121.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261121.html</guid>
-    <pubDate>Sat, 21 Nov 2026 21:32:45 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>일관성은 기록이 만들어지고 바뀐 순서와 시각이 모순 없이 이어지는 상태이며, 기록이 옮겨져도 그 순서가 남아야 한다.</description>
   </item>
 </channel>
 </rss>
