@@ -1,5 +1,14 @@
 [
  {
+  "no": "261202-2",
+  "date": "2026-12-02",
+  "category": "규제 동향",
+  "title": "지표가 데이터 완전성을 밀어낼 수 있습니다 — PI 041-1 #6.5",
+  "summary": "PIC/S PI 041-1 #6.5 경영 검토 조항 — KPI를 잘못 고르면 데이터 완전성의 우선순위가 낮아진다고 적습니다",
+  "url": "https://diforum.org/update/261202-2.html",
+  "ai": true
+ },
+ {
   "no": "261202",
   "date": "2026-12-02",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "완전성(Complete) — 데이터 완전성과 헷갈리는 지점",
   "summary": "완전성(Complete)은 알코아(ALCOA++) 속성 중 하나로, 결과를 만든 데이터가 빠짐없이 남아 있는지를 묻는다.",
   "url": "https://diforum.org/update/261120-3.html",
-  "ai": true
- },
- {
-  "no": "261120-2",
-  "date": "2026-11-20",
-  "category": "규제 동향",
-  "title": "사전 GMP 평가 지침 개정, 제출자료 추적성을 먼저 보세요",
-  "summary": "식약처 전면 개정은 요건 완화가 아니라 평가 절차와 제출자료의 연결을 명확히 한 변화입니다.",
-  "url": "https://diforum.org/update/261120-2.html",
   "ai": true
  }
 ]
