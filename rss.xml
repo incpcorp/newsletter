@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 02 Dec 2026 23:19:27 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 23:20:01 +0900</lastBuildDate>
+  <item>
+    <title>식약처 시판 후 안전관리 질의응답집 개정, 점검자 요건부터 확인하세요</title>
+    <link>https://diforum.org/update/261202-4.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261202-4.html</guid>
+    <pubDate>Wed, 02 Dec 2026 23:20:01 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>자율점검 세부 지침에 점검자 요건이 추가됐으니, 우리 점검 인력과 점검기록 관리 체계가 맞는지 확인하세요.</description>
+  </item>
   <item>
     <title>일탈(Deviation) — 결과가 기준 안이어도 기록해야 하는 이유</title>
     <link>https://diforum.org/update/261202-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Sat, 21 Nov 2026 21:32:45 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>일관성은 기록이 만들어지고 바뀐 순서와 시각이 모순 없이 이어지는 상태이며, 기록이 옮겨져도 그 순서가 남아야 한다.</description>
-  </item>
-  <item>
-    <title>PMDA DNA 시퀀서 CDx, 시험 생략보다 근거 연결이 먼저입니다</title>
-    <link>https://diforum.org/update/261120-4.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261120-4.html</guid>
-    <pubDate>Fri, 20 Nov 2026 22:56:33 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>검출한계와 양성 판정기준으로 동등성을 설명하려면 분석성능과 근거 연결이 먼저입니다.</description>
   </item>
 </channel>
 </rss>
