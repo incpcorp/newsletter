@@ -5,15 +5,7 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 03 Dec 2026 07:55:54 +0900</lastBuildDate>
-  <item>
-    <title>식약처 제조방법 변경관리 가이드라인 개정, 사내 절차와 대조하세요</title>
-    <link>https://diforum.org/update/261203-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261203-2.html</guid>
-    <pubDate>Thu, 03 Dec 2026 07:55:54 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>식약처가 허가 후 제조방법 변경관리 가이드라인을 개정했으니, 개정본을 내려받아 사내 변경관리 절차와 대조해 보세요.</description>
-  </item>
+  <lastBuildDate>Thu, 03 Dec 2026 07:54:55 +0900</lastBuildDate>
   <item>
     <title>검토 서명은 무엇을 봤다는 뜻인가 — PI 041-1 #8.8 2차 확인</title>
     <link>https://diforum.org/update/261203.html</link>
@@ -245,6 +237,14 @@
     <pubDate>Mon, 23 Nov 2026 20:12:25 +0900</pubDate>
     <category>사례 노트</category>
     <description>실험실 오류를 입증하지 못한 채 재교육으로 닫고 재분석 적합값으로 무효화한 제조소에 FDA가 3년치 재검토를 요구했습니다.</description>
+  </item>
+  <item>
+    <title>가용성(Available) — 보관했다와 꺼내 볼 수 있다의 차이</title>
+    <link>https://diforum.org/update/261123.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261123.html</guid>
+    <pubDate>Mon, 23 Nov 2026 01:49:51 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>가용성은 기록이 어딘가 남아 있는 것이 아니라, 필요한 때 열람할 수 있는 상태를 뜻한다.</description>
   </item>
 </channel>
 </rss>
