@@ -1,5 +1,14 @@
 [
  {
+  "no": "261204-3",
+  "date": "2026-12-04",
+  "category": "규제 동향",
+  "title": "PMDA 니트로소아민 Q&A 개정, LTL 한도 근거를 다시 연결하세요",
+  "summary": "사용기간이 바뀌면 LTL 한도와 산출 근거도 함께 재평가해야 합니다.",
+  "url": "https://diforum.org/update/261204-3.html",
+  "ai": true
+ },
+ {
   "no": "261204-2",
   "date": "2026-12-04",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "경고장이 요구한 '3년 소급 검토', PI 041-1 #12에 이미 있습니다",
   "summary": "데이터 완전성 문제가 드러났을 때 회사가 내놓아야 할 답의 뼈대 — 범위의 근거, 임시 조치, 효과 확인",
   "url": "https://diforum.org/update/261124-3.html",
-  "ai": true
- },
- {
-  "no": "261124-2",
-  "date": "2026-11-24",
-  "category": "용어 한 줄",
-  "title": "추적성(Traceable) — 현장에서 헷갈리는 지점",
-  "summary": "추적성은 기록이 만들어지고 바뀌고 옮겨진 과정을 이어서 따라갈 수 있는 성질이다.",
-  "url": "https://diforum.org/update/261124-2.html",
   "ai": true
  }
 ]
