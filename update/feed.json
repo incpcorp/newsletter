@@ -1,5 +1,14 @@
 [
  {
+  "no": "261204-2",
+  "date": "2026-12-04",
+  "category": "용어 한 줄",
+  "title": "교정(Calibration) — 점검·보정과 섞어 쓰는 지점",
+  "summary": "교정은 기기 표시값을 기준과 비교해 오차를 확인하고 그 결과를 기록으로 남기는 일이다.",
+  "url": "https://diforum.org/update/261204-2.html",
+  "ai": true
+ },
+ {
   "no": "261204",
   "date": "2026-12-04",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "추적성(Traceable) — 현장에서 헷갈리는 지점",
   "summary": "추적성은 기록이 만들어지고 바뀌고 옮겨진 과정을 이어서 따라갈 수 있는 성질이다.",
   "url": "https://diforum.org/update/261124-2.html",
-  "ai": true
- },
- {
-  "no": "261124",
-  "date": "2026-11-24",
-  "category": "규제 동향",
-  "title": "PIC/S PI 058-1 발간, Annex 1 자체 점검 기준을 다시 맞추세요",
-  "summary": "PIC/S가 Annex 1 주요 변경사항 해석 문서 PI 058-1을 시행했으니, 우리 무균 제조 점검 기준과 대조해 보세요.",
-  "url": "https://diforum.org/update/261124.html",
   "ai": true
  }
 ]
