@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 04 Dec 2026 14:10:17 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 14:24:24 +0900</lastBuildDate>
+  <item>
+    <title>최악조건(Worst Case) — 가장 나쁜 날이 아니라 범위의 가장자리</title>
+    <link>https://diforum.org/update/261204-4.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261204-4.html</guid>
+    <pubDate>Fri, 04 Dec 2026 14:24:24 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>최악조건은 사고 상황이 아니라 허용 범위 안에서 가장 불리한 조건이며, 조건값과 선정 근거가 기록으로 남아야 한다.</description>
+  </item>
   <item>
     <title>PMDA 니트로소아민(니트로사민) Q&amp;A 개정, LTL 한도 근거를 다시 연결하세요</title>
     <link>https://diforum.org/update/261204-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Tue, 24 Nov 2026 13:13:21 +0900</pubDate>
     <category>규제 동향</category>
     <description>AI·디지털 트윈의 도입보다 위험평가·검증·사람의 판단 연결이 먼저입니다.</description>
-  </item>
-  <item>
-    <title>경고장이 요구한 '3년 소급 검토', PI 041-1 #12에 이미 있습니다</title>
-    <link>https://diforum.org/update/261124-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261124-3.html</guid>
-    <pubDate>Tue, 24 Nov 2026 13:02:34 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>데이터 완전성 문제가 드러났을 때 회사가 내놓아야 할 답의 뼈대 — 범위의 근거, 임시 조치, 효과 확인</description>
   </item>
 </channel>
 </rss>
