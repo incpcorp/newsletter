@@ -5,15 +5,7 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 04 Dec 2026 14:24:55 +0900</lastBuildDate>
-  <item>
-    <title>식약처 임상시험용의약품 GMP 평가 지침 개정, 첨부 원문부터 확인하세요</title>
-    <link>https://diforum.org/update/261204-5.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261204-5.html</guid>
-    <pubDate>Fri, 04 Dec 2026 14:24:55 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>개정 내용은 게시글에 없으므로, 첨부 보도참고자료에서 변경점을 확인하고 내부 절차 영향을 검토하세요.</description>
-  </item>
+  <lastBuildDate>Fri, 04 Dec 2026 14:24:24 +0900</lastBuildDate>
   <item>
     <title>최악조건(Worst Case) — 가장 나쁜 날이 아니라 범위의 가장자리</title>
     <link>https://diforum.org/update/261204-4.html</link>
@@ -245,6 +237,14 @@
     <pubDate>Wed, 25 Nov 2026 23:48:30 +0900</pubDate>
     <category>규제 동향</category>
     <description>부속서 19 개정이 반영된 PE 009-18이 발효됐으니, 기준 시료·보관 시료 절차에 개정 내용이 반영됐는지 확인하세요.</description>
+  </item>
+  <item>
+    <title>EMA 제조 AI 의제, 모델보다 의사결정 증거를 먼저 보세요</title>
+    <link>https://diforum.org/update/261124-4.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261124-4.html</guid>
+    <pubDate>Tue, 24 Nov 2026 13:13:21 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>AI·디지털 트윈의 도입보다 위험평가·검증·사람의 판단 연결이 먼저입니다.</description>
   </item>
 </channel>
 </rss>
