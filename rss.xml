@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 05 Dec 2026 21:31:41 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 21:35:50 +0900</lastBuildDate>
+  <item>
+    <title>재가공(Reprocessing) — 재작업(Rework)과 섞어 쓰기 쉬운 지점</title>
+    <link>https://diforum.org/update/261205-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261205-2.html</guid>
+    <pubDate>Sat, 05 Dec 2026 21:35:50 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>재가공은 확립된 공정 단계를 되풀이하는 것, 재작업은 다른 처리를 더하는 것입니다. 어느 쪽이든 최초 결과가 남아야 합니다.</description>
+  </item>
   <item>
     <title>점검기록 검토는 승인 절차의 일부입니다 — PI 041-1 #9.8</title>
     <link>https://diforum.org/update/261205.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 25 Nov 2026 23:50:46 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>적격성평가는 밸리데이션의 일부로, 설비·장비가 용도에 맞는지 확인하고 그 근거를 남기는 활동이다.</description>
-  </item>
-  <item>
-    <title>FDA 세포·유전자 치료제 역가 보증 최종본, 전 공정 관리부터 점검하세요</title>
-    <link>https://diforum.org/update/261125-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261125-2.html</guid>
-    <pubDate>Wed, 25 Nov 2026 23:49:26 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>역가 시험 한 항목이 아니라 공정 설계부터 출하 시험까지 위험 기반 보증 전략이 갖춰져 있는지 확인하세요.</description>
   </item>
 </channel>
 </rss>
