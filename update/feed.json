@@ -1,5 +1,14 @@
 [
  {
+  "no": "261205-3",
+  "date": "2026-12-05",
+  "category": "용어 한 줄",
+  "title": "적합기준(Acceptance Criteria) — 허용기준치와 섞어 쓰는 지점",
+  "summary": "적합기준은 시험 결과가 적합인지 판정하는 기준이며, 현장에서는 허용기준치로도 불러 표기가 갈린다.",
+  "url": "https://diforum.org/update/261205-3.html",
+  "ai": true
+ },
+ {
   "no": "261205-2",
   "date": "2026-12-05",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "내부에서 찾은 데이터 완전성 문제, 일탈로 다루세요 — PI 041-1 #6.7",
   "summary": "PI 041-1 #6.7: 내부에서 찾은 데이터 완전성 결함은 일탈처럼 다루고, 범위와 근본 원인부터 밝힙니다.",
   "url": "https://diforum.org/update/261125-4.html",
-  "ai": true
- },
- {
-  "no": "261125-3",
-  "date": "2026-11-25",
-  "category": "용어 한 줄",
-  "title": "적격성평가(Qualification) — 밸리데이션과 섞어 쓰는 지점",
-  "summary": "적격성평가는 밸리데이션의 일부로, 설비·장비가 용도에 맞는지 확인하고 그 근거를 남기는 활동이다.",
-  "url": "https://diforum.org/update/261125-3.html",
   "ai": true
  }
 ]
