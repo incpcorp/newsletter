@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 05 Dec 2026 21:35:50 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 21:36:19 +0900</lastBuildDate>
+  <item>
+    <title>적합기준(Acceptance Criteria) — 허용기준치와 섞어 쓰는 지점</title>
+    <link>https://diforum.org/update/261205-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261205-3.html</guid>
+    <pubDate>Sat, 05 Dec 2026 21:36:19 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>적합기준은 시험 결과가 적합인지 판정하는 기준이며, 현장에서는 허용기준치로도 불러 표기가 갈린다.</description>
+  </item>
   <item>
     <title>재가공(Reprocessing) — 재작업(Rework)과 섞어 쓰기 쉬운 지점</title>
     <link>https://diforum.org/update/261205-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 25 Nov 2026 23:54:34 +0900</pubDate>
     <category>규제 동향</category>
     <description>PI 041-1 #6.7: 내부에서 찾은 데이터 완전성 결함은 일탈처럼 다루고, 범위와 근본 원인부터 밝힙니다.</description>
-  </item>
-  <item>
-    <title>적격성평가(Qualification) — 밸리데이션과 섞어 쓰는 지점</title>
-    <link>https://diforum.org/update/261125-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261125-3.html</guid>
-    <pubDate>Wed, 25 Nov 2026 23:50:46 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>적격성평가는 밸리데이션의 일부로, 설비·장비가 용도에 맞는지 확인하고 그 근거를 남기는 활동이다.</description>
   </item>
 </channel>
 </rss>
