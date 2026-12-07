@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 07 Dec 2026 20:03:54 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 20:13:28 +0900</lastBuildDate>
+  <item>
+    <title>목록에 없는 시스템은 관리되지 않습니다 — PI 041-1 #9.3 인벤토리</title>
+    <link>https://diforum.org/update/261207-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261207-2.html</guid>
+    <pubDate>Mon, 07 Dec 2026 20:13:28 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>PI 041-1 #9.3은 모든 컴퓨터화 시스템 목록과 시스템별 위험평가를 요구합니다. 구형 시스템도 예외가 아닙니다.</description>
+  </item>
   <item>
     <title>ICH M4Q(R2)·M16, 제출 자료를 데이터로 관리할 준비를 하세요</title>
     <link>https://diforum.org/update/261207.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 26 Nov 2026 09:17:31 +0900</pubDate>
     <category>사례 노트</category>
     <description>용출 저하를 보여 주는 데이터는 4년 전부터 있었습니다. 기록을 보관하는 것과 읽는 것은 다릅니다.</description>
-  </item>
-  <item>
-    <title>설계적격성평가(Design Qualification) — 현장에서 헷갈리는 지점</title>
-    <link>https://diforum.org/update/261125-5.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261125-5.html</guid>
-    <pubDate>Wed, 25 Nov 2026 23:56:26 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>설계적격성평가는 사양서를 받아 두는 일이 아니라, 구매 전에 요구사항과 설계를 대조해 기록으로 남기는 확인이다.</description>
   </item>
 </channel>
 </rss>
