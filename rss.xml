@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 05 Dec 2026 21:36:19 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 20:03:54 +0900</lastBuildDate>
+  <item>
+    <title>ICH M4Q(R2)·M16, 제출 자료를 데이터로 관리할 준비를 하세요</title>
+    <link>https://diforum.org/update/261207.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261207.html</guid>
+    <pubDate>Mon, 07 Dec 2026 20:03:54 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>공통기술문서(CTD) 품질 모듈이 구조화된 디지털 제출로 바뀌므로, 품질 기초 자료의 관리 체계를 먼저 점검하세요.</description>
+  </item>
   <item>
     <title>적합기준(Acceptance Criteria) — 허용기준치와 섞어 쓰는 지점</title>
     <link>https://diforum.org/update/261205-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 25 Nov 2026 23:56:26 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>설계적격성평가는 사양서를 받아 두는 일이 아니라, 구매 전에 요구사항과 설계를 대조해 기록으로 남기는 확인이다.</description>
-  </item>
-  <item>
-    <title>내부에서 찾은 데이터 완전성 문제, 일탈로 다루세요 — PI 041-1 #6.7</title>
-    <link>https://diforum.org/update/261125-4.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261125-4.html</guid>
-    <pubDate>Wed, 25 Nov 2026 23:54:34 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>PI 041-1 #6.7: 내부에서 찾은 데이터 완전성 결함은 일탈처럼 다루고, 범위와 근본 원인부터 밝힙니다.</description>
   </item>
 </channel>
 </rss>
