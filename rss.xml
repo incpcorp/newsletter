@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 07 Dec 2026 20:13:28 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 08:29:24 +0900</lastBuildDate>
+  <item>
+    <title>ICH M13A, 분석 제외는 결과를 보기 전에 정하세요</title>
+    <link>https://diforum.org/update/261208.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261208.html</guid>
+    <pubDate>Tue, 08 Dec 2026 08:29:24 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>생물학적동등성 분석 제외와 시점 보정은 결과 확인 전에 근거가 남아야 합니다.</description>
+  </item>
   <item>
     <title>목록에 없는 시스템은 관리되지 않습니다 — PI 041-1 #9.3 인벤토리</title>
     <link>https://diforum.org/update/261207-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 26 Nov 2026 09:18:04 +0900</pubDate>
     <category>규제 동향</category>
     <description>시장 품질 신호는 검증된 확인시험과 추적 가능한 기록으로 의사결정 근거가 됩니다.</description>
-  </item>
-  <item>
-    <title>2021년 데이터, 조사는 2025년 — 추세를 읽지 않은 제조소 FDA 경고장</title>
-    <link>https://diforum.org/update/261126-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261126-2.html</guid>
-    <pubDate>Thu, 26 Nov 2026 09:17:31 +0900</pubDate>
-    <category>사례 노트</category>
-    <description>용출 저하를 보여 주는 데이터는 4년 전부터 있었습니다. 기록을 보관하는 것과 읽는 것은 다릅니다.</description>
   </item>
 </channel>
 </rss>
