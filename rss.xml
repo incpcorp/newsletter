@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 08 Dec 2026 09:00:19 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 09:02:05 +0900</lastBuildDate>
+  <item>
+    <title>FDA 안전성 보고 개정 초안, 전송과 처리를 따로 확인하세요</title>
+    <link>https://diforum.org/update/261208-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261208-3.html</guid>
+    <pubDate>Tue, 08 Dec 2026 09:02:05 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>전자 전송 성공과 FDA 시스템 처리 성공을 분리해 추적해야 합니다.</description>
+  </item>
   <item>
     <title>PIC/S가 AI 전문가 서클을 만듭니다 — 실사관의 질문에 답할 기록부터</title>
     <link>https://diforum.org/update/261208-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Fri, 27 Nov 2026 09:14:13 +0900</pubDate>
     <category>규제 동향</category>
     <description>PIC/S는 위조 여부만이 아니라 제품·환자 영향과 범위로 중대·주요·기타를 나눕니다. 자율점검 등급표부터 맞추세요.</description>
-  </item>
-  <item>
-    <title>설치적격성평가(IQ) — 설치했다와 확인했다는 다르다</title>
-    <link>https://diforum.org/update/261127.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261127.html</guid>
-    <pubDate>Fri, 27 Nov 2026 09:13:45 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>설치적격성평가(IQ)는 장비가 승인된 사양대로 설치됐는지 기록으로 확인하는 단계이며, 설치 완료 보고와는 다르다.</description>
   </item>
 </channel>
 </rss>
