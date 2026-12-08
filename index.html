@@ -97,6 +97,9 @@ footer{text-align:center;font-size:13px;color:var(--grey);padding:28px 20px 44px
 .vsub span{font-size:14px;color:var(--grey)}.vsub span b{color:var(--ink)}.vsub a{background:#FF0000;color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:8px 16px;text-decoration:none;white-space:nowrap}
 @media (max-width:860px){.vxs{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.vxs{grid-template-columns:1fr;gap:10px}.vx{flex-direction:row;min-height:88px}.vp i{top:40%}.vp{flex:0 0 112px;aspect-ratio:auto;padding:8px 10px}.vp b{font-size:10.5px;letter-spacing:.5px}.vp i{width:34px;height:34px;margin:-17px 0 0 -17px}.vp i::after{border-left-width:11px;border-top-width:7px;border-bottom-width:7px;margin-left:3px}.vb{padding:10px 12px}.vb b{font-size:15px}.vsec .sec h2 small{display:block;margin:4px 0 0}}
+.issues.fold>.issue:nth-of-type(n+11){display:none}
+.imore{display:block;width:100%;margin-top:14px;background:#fff;border:1px dashed var(--purple);border-radius:12px;padding:12px 16px;font:inherit;font-size:14.5px;font-weight:800;color:var(--purple);cursor:pointer}
+.imore:hover,.imore:focus-visible{background:var(--soft);outline:none}.imore[hidden]{display:none}
 </style>
 <style>.sc:nth-child(1) .ci::before{background:linear-gradient(135deg,#2E2848,#38B8B8)}
 .sc:nth-child(2) .ci::before{background:#1877F2}.sc:nth-child(3) .ci::before{background:#0A66C2}.sc:nth-child(4) .ci::before{background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)}.sc:nth-child(5) .ci::before{background:#FF0000}.sc:nth-child(6) .ci::before{background:linear-gradient(135deg,#685890,#38B8B8)}</style>
@@ -253,6 +256,11 @@ footer{text-align:center;font-size:13px;color:var(--grey);padding:28px 20px 44px
 </a>
 <!--ISSUES-END-->
  </div>
+<button type="button" class="imore" id="imore" hidden aria-controls="issues-list"></button>
+<script>(function(){var L=document.querySelector('.issues'),B=document.getElementById('imore');if(!L||!B)return;L.id='issues-list';
+var n=L.querySelectorAll(':scope>.issue').length,K=10;if(n<=K)return;
+function set(o){L.classList.toggle('fold',!o);B.setAttribute('aria-expanded',o?'true':'false');B.textContent=o?'최근 '+K+'편만 보기 ▴':'지난호 '+(n-K)+'편 더 보기 ▾'}
+set(false);B.hidden=false;B.addEventListener('click',function(){var o=L.classList.contains('fold');set(o);if(!o)document.getElementById('issues').scrollIntoView({behavior:'smooth'})});})();</script>
 <section class="dsec" id="di-update"><div class="sec"><h2>DI 동향 <small>오늘의 Data Integrity 동향 · 평일 업데이트</small></h2><a class="more" href="update/index.html">전체 보기 →</a></div>
 <div class="dlist" id="dlist"><a class="drow" href="update/index.html"><span class="dd"><b>DI</b><small>동향</small></span><span class="dc"><span class="t">최신 DI 동향 보기</span><span class="s">규제 동향 · 현장 Q&amp;A · 용어 한 줄 · 사례 노트 · 포럼 소식을 평일마다 짧게 올립니다</span></span><span class="ar" aria-hidden="true">→</span></a></div>
 <script>(function(){var box=document.getElementById('dlist');if(!box||!window.fetch)return;
