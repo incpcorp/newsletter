@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 09 Dec 2026 09:34:31 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 16:03:33 +0900</lastBuildDate>
+  <item>
+    <title>영국 실사용 데이터 지침 갱신, 출처 품질부터 점검하세요</title>
+    <link>https://diforum.org/update/261209-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261209-2.html</guid>
+    <pubDate>Wed, 09 Dec 2026 16:03:33 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>임상시험에 실사용 데이터(RWD)를 쓸 계획이라면, 데이터 출처가 목적에 맞는 품질인지 먼저 확인하세요.</description>
+  </item>
   <item>
     <title>EMA GCP 실사 2025년 결과 — 중대 지적 1위는 데이터 관리</title>
     <link>https://diforum.org/update/261209.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Sat, 28 Nov 2026 09:21:05 +0900</pubDate>
     <category>규제 동향</category>
     <description>식약처가 무균의약품 GMP 이행지원 가이드라인 2종을 제정했으니, 첨부 보도참고자료로 범위를 확인하세요.</description>
-  </item>
-  <item>
-    <title>EMA 품질 비교 Q&amp;A, 통계계획을 시험 전에 승인하세요</title>
-    <link>https://diforum.org/update/261127-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261127-3.html</guid>
-    <pubDate>Fri, 27 Nov 2026 09:15:38 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>동등성 비교는 결과표가 아니라 사전 승인된 통계·표본·시험법 계획에서 시작합니다.</description>
   </item>
 </channel>
 </rss>
