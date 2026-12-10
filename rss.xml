@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 09 Dec 2026 16:04:06 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 13:25:52 +0900</lastBuildDate>
+  <item>
+    <title>장비 PC에 잠시 둔 데이터도 통제 대상 — PI 041-1 #9.4 데이터 전송</title>
+    <link>https://diforum.org/update/261210.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261210.html</guid>
+    <pubDate>Thu, 10 Dec 2026 13:25:52 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>PIC/S PI 041-1 #9.4는 인터페이스 밸리데이션, 로컬 복사 금지, 옛 소프트웨어 유지를 기대합니다.</description>
+  </item>
   <item>
     <title>식약처 동물대체시험 신설, 시험법 전환 기록부터 맞추세요</title>
     <link>https://diforum.org/update/261209-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 30 Nov 2026 22:44:04 +0900</pubDate>
     <category>규제 동향</category>
     <description>무균의약품 제조소는 필터 사용 전 멸균 후 완전성 시험(PUPSIT)의 위험평가와 검증 기준이 안내서 구성에 맞는지 확인하세요.</description>
-  </item>
-  <item>
-    <title>운전적격성평가(Operational Qualification) — 현장에서 헷갈리는 지점</title>
-    <link>https://diforum.org/update/261130.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261130.html</guid>
-    <pubDate>Mon, 30 Nov 2026 22:43:36 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>운전적격성평가는 설비가 정해 둔 운전 범위에서 작동함을 시험으로 보이는 단계이며, 결과 기록이 옮겨져도 근거가 남아야 한다.</description>
   </item>
 </channel>
 </rss>
