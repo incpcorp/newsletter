@@ -1,5 +1,14 @@
 [
  {
+  "no": "261210",
+  "date": "2026-12-10",
+  "category": "규제 동향",
+  "title": "장비 PC에 잠시 둔 데이터도 통제 대상 — PI 041-1 #9.4 데이터 전송",
+  "summary": "PIC/S PI 041-1 #9.4는 인터페이스 밸리데이션, 로컬 복사 금지, 옛 소프트웨어 유지를 기대합니다.",
+  "url": "https://diforum.org/update/261210.html",
+  "ai": true
+ },
+ {
   "no": "261209-3",
   "date": "2026-12-09",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "필터 사용 전 멸균 후 완전성 시험 안내서, 위험평가부터 점검하세요",
   "summary": "무균의약품 제조소는 필터 사용 전 멸균 후 완전성 시험(PUPSIT)의 위험평가와 검증 기준이 안내서 구성에 맞는지 확인하세요.",
   "url": "https://diforum.org/update/261130-2.html",
-  "ai": true
- },
- {
-  "no": "261130",
-  "date": "2026-11-30",
-  "category": "용어 한 줄",
-  "title": "운전적격성평가(Operational Qualification) — 현장에서 헷갈리는 지점",
-  "summary": "운전적격성평가는 설비가 정해 둔 운전 범위에서 작동함을 시험으로 보이는 단계이며, 결과 기록이 옮겨져도 근거가 남아야 한다.",
-  "url": "https://diforum.org/update/261130.html",
   "ai": true
  }
 ]
