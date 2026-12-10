@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 10 Dec 2026 13:25:52 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 03:12:58 +0900</lastBuildDate>
+  <item>
+    <title>PMDA 검증 엔진 갱신, 규칙과 실행환경을 따로 남기세요</title>
+    <link>https://diforum.org/update/261211.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261211.html</guid>
+    <pubDate>Fri, 11 Dec 2026 03:12:58 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>같은 검증 규칙이라도 엔진 버전과 실행 결과를 함께 기록해야 합니다.</description>
+  </item>
   <item>
     <title>장비 PC에 잠시 둔 데이터도 통제 대상 — PI 041-1 #9.4 데이터 전송</title>
     <link>https://diforum.org/update/261210.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Tue, 01 Dec 2026 09:21:47 +0900</pubDate>
     <category>규제 동향</category>
     <description>동결건조공정의 작업원 개입 관리와 교육훈련이 안내서의 세 축(품질위험관리·공정·교육)에 맞는지 확인하세요.</description>
-  </item>
-  <item>
-    <title>필터 사용 전 멸균 후 완전성 시험 안내서, 위험평가부터 점검하세요</title>
-    <link>https://diforum.org/update/261130-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261130-2.html</guid>
-    <pubDate>Mon, 30 Nov 2026 22:44:04 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>무균의약품 제조소는 필터 사용 전 멸균 후 완전성 시험(PUPSIT)의 위험평가와 검증 기준이 안내서 구성에 맞는지 확인하세요.</description>
   </item>
 </channel>
 </rss>
