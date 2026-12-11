@@ -1,5 +1,14 @@
 [
  {
+  "no": "261211-3",
+  "date": "2026-12-11",
+  "category": "규제 동향",
+  "title": "FDA 데이터 표준 카탈로그, 지원과 의무를 구분하세요",
+  "summary": "표준명만 남기지 말고 버전·적용 상태·시작과 종료 시점을 함께 추적해야 합니다.",
+  "url": "https://diforum.org/update/261211-3.html",
+  "ai": true
+ },
+ {
   "no": "261211-2",
   "date": "2026-12-11",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "재밸리데이션(Revalidation) — 변경 후 어디까지 다시 보나",
   "summary": "밸리데이션을 마친 뒤 변경이나 시간 경과가 있을 때 다시 확인하는 활동이며, 이전 기록과 이어져야 의미가 있다.",
   "url": "https://diforum.org/update/261201-3.html",
-  "ai": true
- },
- {
-  "no": "261201-2",
-  "date": "2026-12-01",
-  "category": "용어 한 줄",
-  "title": "성능적격성평가(Performance Qualification) — 현장에서 헷갈리는 지점",
-  "summary": "성능적격성평가는 실제 운영 조건에서 반복해도 기준대로 성능이 나오는지 확인하는 단계이며, 결과는 기초 자료까지 이어져야 한다.",
-  "url": "https://diforum.org/update/261201-2.html",
   "ai": true
  }
 ]
