@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 11 Dec 2026 19:56:41 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 19:57:15 +0900</lastBuildDate>
+  <item>
+    <title>FDA 데이터 표준 카탈로그, 지원과 의무를 구분하세요</title>
+    <link>https://diforum.org/update/261211-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261211-3.html</guid>
+    <pubDate>Fri, 11 Dec 2026 19:57:15 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>표준명만 남기지 말고 버전·적용 상태·시작과 종료 시점을 함께 추적해야 합니다.</description>
+  </item>
   <item>
     <title>고친 흔적이 없는 기록이 더 위험합니다 — PI 041-1 #8.7 정정</title>
     <link>https://diforum.org/update/261211-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Tue, 01 Dec 2026 09:23:09 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>밸리데이션을 마친 뒤 변경이나 시간 경과가 있을 때 다시 확인하는 활동이며, 이전 기록과 이어져야 의미가 있다.</description>
-  </item>
-  <item>
-    <title>성능적격성평가(Performance Qualification) — 현장에서 헷갈리는 지점</title>
-    <link>https://diforum.org/update/261201-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261201-2.html</guid>
-    <pubDate>Tue, 01 Dec 2026 09:22:36 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>성능적격성평가는 실제 운영 조건에서 반복해도 기준대로 성능이 나오는지 확인하는 단계이며, 결과는 기초 자료까지 이어져야 한다.</description>
   </item>
 </channel>
 </rss>
