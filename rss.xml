@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 11 Dec 2026 03:12:58 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 19:56:41 +0900</lastBuildDate>
+  <item>
+    <title>고친 흔적이 없는 기록이 더 위험합니다 — PI 041-1 #8.7 정정</title>
+    <link>https://diforum.org/update/261211-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261211-2.html</guid>
+    <pubDate>Fri, 11 Dec 2026 19:56:41 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>PI 041-1 #8.6·#8.7과 ICH Q7 #6.14의 기록 작성·정정 기준을 현장 점검 항목으로 풀었습니다.</description>
+  </item>
   <item>
     <title>PMDA 검증 엔진 갱신, 규칙과 실행환경을 따로 남기세요</title>
     <link>https://diforum.org/update/261211.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Tue, 01 Dec 2026 09:22:36 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>성능적격성평가는 실제 운영 조건에서 반복해도 기준대로 성능이 나오는지 확인하는 단계이며, 결과는 기초 자료까지 이어져야 한다.</description>
-  </item>
-  <item>
-    <title>식약처 동결건조 작업원 간섭 안내서, 개입 관리부터 점검하세요</title>
-    <link>https://diforum.org/update/261201.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261201.html</guid>
-    <pubDate>Tue, 01 Dec 2026 09:21:47 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>동결건조공정의 작업원 개입 관리와 교육훈련이 안내서의 세 축(품질위험관리·공정·교육)에 맞는지 확인하세요.</description>
   </item>
 </channel>
 </rss>
