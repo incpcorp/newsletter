@@ -1,5 +1,14 @@
 [
  {
+  "no": "261212",
+  "date": "2026-12-12",
+  "category": "용어 한 줄",
+  "title": "데이터 완전성(Data Integrity) — 현장에서 헷갈리는 지점",
+  "summary": "데이터 완전성은 결과값 하나가 맞는지가 아니라, 데이터 전주기 동안 유지되어야 하는 상태입니다.",
+  "url": "https://diforum.org/update/261212.html",
+  "ai": true
+ },
+ {
   "no": "261211-3",
   "date": "2026-12-11",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "FDA OTC 최종 가이드, 유리한 자료만 묶지 마세요",
   "summary": "OMOR에는 긍정·부정 증거와 과거 제출자료의 완전한 연결이 필요합니다.",
   "url": "https://diforum.org/update/261201-4.html",
-  "ai": true
- },
- {
-  "no": "261201-3",
-  "date": "2026-12-01",
-  "category": "용어 한 줄",
-  "title": "재밸리데이션(Revalidation) — 변경 후 어디까지 다시 보나",
-  "summary": "밸리데이션을 마친 뒤 변경이나 시간 경과가 있을 때 다시 확인하는 활동이며, 이전 기록과 이어져야 의미가 있다.",
-  "url": "https://diforum.org/update/261201-3.html",
   "ai": true
  }
 ]
