@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 12 Dec 2026 00:03:12 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 11:52:20 +0900</lastBuildDate>
+  <item>
+    <title>식약처 인공지능(AI) 안내서, 사내 활용 절차를 서식과 대조하세요</title>
+    <link>https://diforum.org/update/261212-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261212-2.html</guid>
+    <pubDate>Sat, 12 Dec 2026 11:52:20 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>식약처 인공지능(AI) 안내서의 신뢰성 평가 서식과 생애주기 관리 기준에 맞춰 사내 AI 활용 절차를 점검하세요.</description>
+  </item>
   <item>
     <title>데이터 완전성(Data Integrity) — 현장에서 헷갈리는 지점</title>
     <link>https://diforum.org/update/261212.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 02 Dec 2026 23:18:22 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>변경관리는 바꾸기 전에 검토·승인하고, 바꾼 뒤에도 전후 기록을 이어서 설명할 수 있게 하는 체계다.</description>
-  </item>
-  <item>
-    <title>FDA OTC 최종 가이드, 유리한 자료만 묶지 마세요</title>
-    <link>https://diforum.org/update/261201-4.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261201-4.html</guid>
-    <pubDate>Tue, 01 Dec 2026 09:24:05 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>OMOR에는 긍정·부정 증거와 과거 제출자료의 완전한 연결이 필요합니다.</description>
   </item>
 </channel>
 </rss>
