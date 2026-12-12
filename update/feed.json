@@ -1,5 +1,14 @@
 [
  {
+  "no": "261212-2",
+  "date": "2026-12-12",
+  "category": "규제 동향",
+  "title": "식약처 인공지능(AI) 안내서, 사내 활용 절차를 서식과 대조하세요",
+  "summary": "식약처 인공지능(AI) 안내서의 신뢰성 평가 서식과 생애주기 관리 기준에 맞춰 사내 AI 활용 절차를 점검하세요.",
+  "url": "https://diforum.org/update/261212-2.html",
+  "ai": true
+ },
+ {
   "no": "261212",
   "date": "2026-12-12",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "변경관리(Change Control) — 승인 없이 바뀐 설정이 남기는 틈",
   "summary": "변경관리는 바꾸기 전에 검토·승인하고, 바꾼 뒤에도 전후 기록을 이어서 설명할 수 있게 하는 체계다.",
   "url": "https://diforum.org/update/261202.html",
-  "ai": true
- },
- {
-  "no": "261201-4",
-  "date": "2026-12-01",
-  "category": "규제 동향",
-  "title": "FDA OTC 최종 가이드, 유리한 자료만 묶지 마세요",
-  "summary": "OMOR에는 긍정·부정 증거와 과거 제출자료의 완전한 연결이 필요합니다.",
-  "url": "https://diforum.org/update/261201-4.html",
   "ai": true
  }
 ]
