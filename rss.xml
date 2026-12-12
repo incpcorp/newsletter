@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 12 Dec 2026 11:52:20 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 16:59:05 +0900</lastBuildDate>
+  <item>
+    <title>데이터 완전성 위험성 평가(DIRA) — 현장에서 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261212-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261212-3.html</guid>
+    <pubDate>Sat, 12 Dec 2026 16:59:05 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>데이터를 만드는 절차·시스템의 위험을 미리 찾아 제어하는 계획 단계의 평가이며, 사후 점검과는 다르다.</description>
+  </item>
   <item>
     <title>식약처 인공지능(AI) 안내서, 사내 활용 절차를 서식과 대조하세요</title>
     <link>https://diforum.org/update/261212-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 02 Dec 2026 23:19:00 +0900</pubDate>
     <category>규제 동향</category>
     <description>PIC/S PI 041-1 #6.5 경영 검토 조항 — KPI를 잘못 고르면 데이터 완전성의 우선순위가 낮아진다고 적습니다</description>
-  </item>
-  <item>
-    <title>변경관리(Change Control) — 승인 없이 바뀐 설정이 남기는 틈</title>
-    <link>https://diforum.org/update/261202.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261202.html</guid>
-    <pubDate>Wed, 02 Dec 2026 23:18:22 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>변경관리는 바꾸기 전에 검토·승인하고, 바꾼 뒤에도 전후 기록을 이어서 설명할 수 있게 하는 체계다.</description>
   </item>
 </channel>
 </rss>
