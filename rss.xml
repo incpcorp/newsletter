@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 14 Dec 2026 01:12:56 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 23:40:33 +0900</lastBuildDate>
+  <item>
+    <title>EMA GCP 실사 3개년 계획, 컴퓨터화 시스템과 AI를 먼저 보세요</title>
+    <link>https://diforum.org/update/261214-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261214-2.html</guid>
+    <pubDate>Mon, 14 Dec 2026 23:40:33 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>EMA GCP 실사관 작업반이 2027~2029년 과제로 컴퓨터화 시스템 실사 조화와 임상시험 AI 부속서 개발을 올렸습니다.</description>
+  </item>
   <item>
     <title>데이터 중요도(Data Criticality) — 현장에서 헷갈리는 지점</title>
     <link>https://diforum.org/update/261214.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 02 Dec 2026 23:20:01 +0900</pubDate>
     <category>규제 동향</category>
     <description>자율점검 세부 지침에 점검자 요건이 추가됐으니, 우리 점검 인력과 점검기록 관리 체계가 맞는지 확인하세요.</description>
-  </item>
-  <item>
-    <title>일탈(Deviation) — 결과가 기준 안이어도 기록해야 하는 이유</title>
-    <link>https://diforum.org/update/261202-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261202-3.html</guid>
-    <pubDate>Wed, 02 Dec 2026 23:19:27 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>일탈은 승인된 절차나 기준에서 벗어난 상황이다. 결과가 맞았는지와 별개로 과정을 기록해야 한다.</description>
   </item>
 </channel>
 </rss>
