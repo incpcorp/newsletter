@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 14 Dec 2026 23:41:38 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 23:42:07 +0900</lastBuildDate>
+  <item>
+    <title>데이터 흐름·데이터 흐름 지도(Data Flow Map) — 글과 그림의 차이</title>
+    <link>https://diforum.org/update/261214-4.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261214-4.html</guid>
+    <pubDate>Mon, 14 Dec 2026 23:42:07 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>데이터 흐름은 경로를 규정한 흐름도이고, 데이터 흐름 지도는 시스템을 통한 흐름을 그린 그래픽이다.</description>
+  </item>
   <item>
     <title>식약처 재조합의약품 개정, 새 제출근거를 연결하세요</title>
     <link>https://diforum.org/update/261214-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 03 Dec 2026 07:54:55 +0900</pubDate>
     <category>규제 동향</category>
     <description>PI 041-1 #8.8, 종이 기록 2차 확인의 '누가·언제·어떻게'. 서명란만 있고 검토 항목이 없다면 아직 통제가 아닙니다.</description>
-  </item>
-  <item>
-    <title>식약처 제조방법 변경관리 5개정, 위험등급과 증거를 다시 맞추세요</title>
-    <link>https://diforum.org/update/261202-5.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261202-5.html</guid>
-    <pubDate>Wed, 02 Dec 2026 23:20:37 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>제조 변경의 등급·제출자료·내부 기록이 같은 위험 판단을 가리켜야 합니다.</description>
   </item>
 </channel>
 </rss>
