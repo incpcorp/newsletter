@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 14 Dec 2026 23:40:33 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 23:41:38 +0900</lastBuildDate>
+  <item>
+    <title>식약처 재조합의약품 개정, 새 제출근거를 연결하세요</title>
+    <link>https://diforum.org/update/261214-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261214-3.html</guid>
+    <pubDate>Mon, 14 Dec 2026 23:41:38 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>새 제출자료 요건을 시험 원자료·판정·변경이력과 연결해 점검하세요.</description>
+  </item>
   <item>
     <title>EMA GCP 실사 3개년 계획, 컴퓨터화 시스템과 AI를 먼저 보세요</title>
     <link>https://diforum.org/update/261214-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 02 Dec 2026 23:20:37 +0900</pubDate>
     <category>규제 동향</category>
     <description>제조 변경의 등급·제출자료·내부 기록이 같은 위험 판단을 가리켜야 합니다.</description>
-  </item>
-  <item>
-    <title>식약처 시판 후 안전관리 질의응답집 개정, 점검자 요건부터 확인하세요</title>
-    <link>https://diforum.org/update/261202-4.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261202-4.html</guid>
-    <pubDate>Wed, 02 Dec 2026 23:20:01 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>자율점검 세부 지침에 점검자 요건이 추가됐으니, 우리 점검 인력과 점검기록 관리 체계가 맞는지 확인하세요.</description>
   </item>
 </channel>
 </rss>
