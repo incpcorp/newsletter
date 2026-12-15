@@ -1,5 +1,14 @@
 [
  {
+  "no": "261216-5",
+  "date": "2026-12-16",
+  "category": "용어 한 줄",
+  "title": "데이터 교환(Data Migration and Transfer) — 옮긴 뒤에 남아야 할 것",
+  "summary": "데이터 교환은 이관과 전송을 아우르는 말이며, 옮긴 뒤에도 기록의 의미와 이력이 그대로 남아야 한다.",
+  "url": "https://diforum.org/update/261216-5.html",
+  "ai": true
+ },
+ {
   "no": "261216-4",
   "date": "2026-12-16",
   "category": "사례 노트",
@@ -258,15 +267,6 @@
   "title": "PMDA 니트로소아민(니트로사민) Q&A 개정, LTL 한도 근거를 다시 연결하세요",
   "summary": "사용기간이 바뀌면 LTL 한도와 산출 근거도 함께 재평가해야 합니다.",
   "url": "https://diforum.org/update/261204-3.html",
-  "ai": true
- },
- {
-  "no": "261204-2",
-  "date": "2026-12-04",
-  "category": "용어 한 줄",
-  "title": "교정(Calibration) — 점검·보정과 섞어 쓰는 지점",
-  "summary": "교정은 기기 표시값을 기준과 비교해 오차를 확인하고 그 결과를 기록으로 남기는 일이다.",
-  "url": "https://diforum.org/update/261204-2.html",
   "ai": true
  }
 ]
