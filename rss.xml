@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 16 Dec 2026 08:26:48 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 08:27:15 +0900</lastBuildDate>
+  <item>
+    <title>합성 펩타이드 품질 가이드, 불순물 이력을 한 줄로 잇으세요</title>
+    <link>https://diforum.org/update/261216-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261216-2.html</guid>
+    <pubDate>Wed, 16 Dec 2026 08:27:15 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>식약처의 신규 합성 펩타이드 의약품 품질 가이드라인을 바탕으로 원료·공정·불순물·시험 결과의 추적 가능한 연결을 점검합니다.</description>
+  </item>
   <item>
     <title>Annex 14 개정 착수, 혈장 추적성 30년 기록을 다시 보세요</title>
     <link>https://diforum.org/update/261216.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 03 Dec 2026 11:35:14 +0900</pubDate>
     <category>규제 동향</category>
     <description>PIC/S는 시스템 관리자 권한을 데이터에 이해관계가 없는 사람에게 두고, 인원이 적으면 계정을 둘로 나누라고 합니다.</description>
-  </item>
-  <item>
-    <title>ICH Q1 최종본 발간, 안정성 데이터도 전주기로 관리하세요</title>
-    <link>https://diforum.org/update/261203-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261203-2.html</guid>
-    <pubDate>Thu, 03 Dec 2026 07:55:54 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>Q1A~F·Q5C를 합친 ICH Q1이 11/27 게시됐습니다. 저장 조건 이탈은 PQS 안에서 기록·평가해야 합니다.</description>
   </item>
 </channel>
 </rss>
