@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 14 Dec 2026 23:42:07 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 08:26:48 +0900</lastBuildDate>
+  <item>
+    <title>Annex 14 개정 착수, 혈장 추적성 30년 기록을 다시 보세요</title>
+    <link>https://diforum.org/update/261216.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261216.html</guid>
+    <pubDate>Wed, 16 Dec 2026 08:26:48 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>PIC/S·EMA가 혈액·혈장 의약품 Annex 14 개정 개념서를 공개했습니다. 추적성·사후 추적이 개정 주제, 의견은 2027-02-11까지.</description>
+  </item>
   <item>
     <title>데이터 흐름·데이터 흐름 지도(Data Flow Map) — 글과 그림의 차이</title>
     <link>https://diforum.org/update/261214-4.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 03 Dec 2026 07:55:54 +0900</pubDate>
     <category>규제 동향</category>
     <description>Q1A~F·Q5C를 합친 ICH Q1이 11/27 게시됐습니다. 저장 조건 이탈은 PQS 안에서 기록·평가해야 합니다.</description>
-  </item>
-  <item>
-    <title>검토 서명은 무엇을 봤다는 뜻인가 — PI 041-1 #8.8 2차 확인</title>
-    <link>https://diforum.org/update/261203.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261203.html</guid>
-    <pubDate>Thu, 03 Dec 2026 07:54:55 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>PI 041-1 #8.8, 종이 기록 2차 확인의 '누가·언제·어떻게'. 서명란만 있고 검토 항목이 없다면 아직 통제가 아닙니다.</description>
   </item>
 </channel>
 </rss>
