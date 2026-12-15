@@ -1,5 +1,14 @@
 [
  {
+  "no": "261216",
+  "date": "2026-12-16",
+  "category": "규제 동향",
+  "title": "Annex 14 개정 착수, 혈장 추적성 30년 기록을 다시 보세요",
+  "summary": "PIC/S·EMA가 혈액·혈장 의약품 Annex 14 개정 개념서를 공개했습니다. 추적성·사후 추적이 개정 주제, 의견은 2027-02-11까지.",
+  "url": "https://diforum.org/update/261216.html",
+  "ai": true
+ },
+ {
   "no": "261214-4",
   "date": "2026-12-14",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "ICH Q1 최종본 발간, 안정성 데이터도 전주기로 관리하세요",
   "summary": "Q1A~F·Q5C를 합친 ICH Q1이 11/27 게시됐습니다. 저장 조건 이탈은 PQS 안에서 기록·평가해야 합니다.",
   "url": "https://diforum.org/update/261203-2.html",
-  "ai": true
- },
- {
-  "no": "261203",
-  "date": "2026-12-03",
-  "category": "규제 동향",
-  "title": "검토 서명은 무엇을 봤다는 뜻인가 — PI 041-1 #8.8 2차 확인",
-  "summary": "PI 041-1 #8.8, 종이 기록 2차 확인의 '누가·언제·어떻게'. 서명란만 있고 검토 항목이 없다면 아직 통제가 아닙니다.",
-  "url": "https://diforum.org/update/261203.html",
   "ai": true
  }
 ]
