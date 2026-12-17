@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:13:23 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 08:34:04 +0900</lastBuildDate>
+  <item>
+    <title>MHRA 포장 혼입 방지 기대사항 — 대조는 수율이 아니라 탐지 기록입니다</title>
+    <link>https://diforum.org/update/261218-4.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261218-4.html</guid>
+    <pubDate>Fri, 18 Dec 2026 08:34:04 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>영국 MHRA가 11월 26일 게시한 포장 작업 혼입 방지 기대사항. 인쇄 자재 버전 관리·라인 클리어런스·대조의 목적을 데이터 완전성으로 읽습니다.</description>
+  </item>
   <item>
     <title>타임 스탬프(Time Stamp) — 현장에서 헷갈리는 지점</title>
     <link>https://diforum.org/update/261218-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 07 Dec 2026 20:03:54 +0900</pubDate>
     <category>규제 동향</category>
     <description>공통기술문서(CTD) 품질 모듈이 구조화된 디지털 제출로 바뀌므로, 품질 기초 자료의 관리 체계를 먼저 점검하세요.</description>
-  </item>
-  <item>
-    <title>적합기준(Acceptance Criteria) — 허용기준치와 섞어 쓰는 지점</title>
-    <link>https://diforum.org/update/261205-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261205-3.html</guid>
-    <pubDate>Sat, 05 Dec 2026 21:36:19 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>적합기준은 시험 결과가 적합인지 판정하는 기준이며, 현장에서는 허용기준치로도 불러 표기가 갈린다.</description>
   </item>
 </channel>
 </rss>
