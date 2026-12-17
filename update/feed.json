@@ -1,5 +1,14 @@
 [
  {
+  "no": "261217",
+  "date": "2026-12-17",
+  "category": "규제 동향",
+  "title": "PMDA 항암제 내약성 판단, 데이터 시점을 먼저 고정하세요",
+  "summary": "시험 생략 판단도 자료 기준시점·DLT 기준·재평가 이력이 연결돼야 합니다.",
+  "url": "https://diforum.org/update/261217.html",
+  "ai": true
+ },
+ {
   "no": "261216-5",
   "date": "2026-12-16",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "최악조건(Worst Case) — 가장 나쁜 날이 아니라 범위의 가장자리",
   "summary": "최악조건은 사고 상황이 아니라 허용 범위 안에서 가장 불리한 조건이며, 조건값과 선정 근거가 기록으로 남아야 한다.",
   "url": "https://diforum.org/update/261204-4.html",
-  "ai": true
- },
- {
-  "no": "261204-3",
-  "date": "2026-12-04",
-  "category": "규제 동향",
-  "title": "PMDA 니트로소아민(니트로사민) Q&A 개정, LTL 한도 근거를 다시 연결하세요",
-  "summary": "사용기간이 바뀌면 LTL 한도와 산출 근거도 함께 재평가해야 합니다.",
-  "url": "https://diforum.org/update/261204-3.html",
   "ai": true
  }
 ]
