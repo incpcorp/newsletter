@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 16 Dec 2026 08:29:34 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 14:22:02 +0900</lastBuildDate>
+  <item>
+    <title>PMDA 항암제 내약성 판단, 데이터 시점을 먼저 고정하세요</title>
+    <link>https://diforum.org/update/261217.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261217.html</guid>
+    <pubDate>Thu, 17 Dec 2026 14:22:02 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>시험 생략 판단도 자료 기준시점·DLT 기준·재평가 이력이 연결돼야 합니다.</description>
+  </item>
   <item>
     <title>데이터 교환(Data Migration and Transfer) — 옮긴 뒤에 남아야 할 것</title>
     <link>https://diforum.org/update/261216-5.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Fri, 04 Dec 2026 14:24:24 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>최악조건은 사고 상황이 아니라 허용 범위 안에서 가장 불리한 조건이며, 조건값과 선정 근거가 기록으로 남아야 한다.</description>
-  </item>
-  <item>
-    <title>PMDA 니트로소아민(니트로사민) Q&amp;A 개정, LTL 한도 근거를 다시 연결하세요</title>
-    <link>https://diforum.org/update/261204-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261204-3.html</guid>
-    <pubDate>Fri, 04 Dec 2026 14:10:17 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>사용기간이 바뀌면 LTL 한도와 산출 근거도 함께 재평가해야 합니다.</description>
   </item>
 </channel>
 </rss>
