@@ -1,5 +1,14 @@
 [
  {
+  "no": "261218-3",
+  "date": "2026-12-18",
+  "category": "용어 한 줄",
+  "title": "타임 스탬프(Time Stamp) — 현장에서 헷갈리는 지점",
+  "summary": "타임 스탬프는 데이터가 그 시점에 존재했음을 보이는 시간 표시로, 자동 수집과 표준시계 동기화가 핵심이다.",
+  "url": "https://diforum.org/update/261218-3.html",
+  "ai": true
+ },
+ {
   "no": "261218-2",
   "date": "2026-12-18",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "적합기준(Acceptance Criteria) — 허용기준치와 섞어 쓰는 지점",
   "summary": "적합기준은 시험 결과가 적합인지 판정하는 기준이며, 현장에서는 허용기준치로도 불러 표기가 갈린다.",
   "url": "https://diforum.org/update/261205-3.html",
-  "ai": true
- },
- {
-  "no": "261205-2",
-  "date": "2026-12-05",
-  "category": "용어 한 줄",
-  "title": "재가공(Reprocessing) — 재작업(Rework)과 섞어 쓰기 쉬운 지점",
-  "summary": "재가공은 확립된 공정 단계를 되풀이하는 것, 재작업은 다른 처리를 더하는 것입니다. 어느 쪽이든 최초 결과가 남아야 합니다.",
-  "url": "https://diforum.org/update/261205-2.html",
   "ai": true
  }
 ]
