@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 17 Dec 2026 14:22:02 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 17:10:04 +0900</lastBuildDate>
+  <item>
+    <title>데이터 품질(Data Quality) — 완전성과 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261217-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261217-2.html</guid>
+    <pubDate>Thu, 17 Dec 2026 17:10:04 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>데이터 품질은 데이터가 의도한 대로 만들어졌고 쓰려는 목적에 맞는지를 보증하는 개념이다.</description>
+  </item>
   <item>
     <title>PMDA 항암제 내약성 판단, 데이터 시점을 먼저 고정하세요</title>
     <link>https://diforum.org/update/261217.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Fri, 04 Dec 2026 14:24:55 +0900</pubDate>
     <category>규제 동향</category>
     <description>EMA의 신규 규제 샌드박스 안내를 데이터 완전성 관점에서 해설하고, 적응 요건·증거 추적성·변경 통제 점검 항목을 제시합니다.</description>
-  </item>
-  <item>
-    <title>최악조건(Worst Case) — 가장 나쁜 날이 아니라 범위의 가장자리</title>
-    <link>https://diforum.org/update/261204-4.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261204-4.html</guid>
-    <pubDate>Fri, 04 Dec 2026 14:24:24 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>최악조건은 사고 상황이 아니라 허용 범위 안에서 가장 불리한 조건이며, 조건값과 선정 근거가 기록으로 남아야 한다.</description>
   </item>
 </channel>
 </rss>
