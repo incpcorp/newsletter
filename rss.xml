@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 18 Dec 2026 08:34:04 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 08:34:39 +0900</lastBuildDate>
+  <item>
+    <title>WHO 표준품 개정, 교체 전후 단위의 연결을 남기세요</title>
+    <link>https://diforum.org/update/261218-5.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261218-5.html</guid>
+    <pubDate>Fri, 18 Dec 2026 08:34:39 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>표준품 교체 때 기존 연구·추가 안정성자료·단위 연속성을 함께 입증해야 합니다.</description>
+  </item>
   <item>
     <title>MHRA 포장 혼입 방지 기대사항 — 대조는 수율이 아니라 탐지 기록입니다</title>
     <link>https://diforum.org/update/261218-4.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 07 Dec 2026 20:13:28 +0900</pubDate>
     <category>규제 동향</category>
     <description>PI 041-1 #9.3은 모든 컴퓨터화 시스템 목록과 시스템별 위험평가를 요구합니다. 구형 시스템도 예외가 아닙니다.</description>
-  </item>
-  <item>
-    <title>ICH M4Q(R2)·M16, 제출 자료를 데이터로 관리할 준비를 하세요</title>
-    <link>https://diforum.org/update/261207.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261207.html</guid>
-    <pubDate>Mon, 07 Dec 2026 20:03:54 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>공통기술문서(CTD) 품질 모듈이 구조화된 디지털 제출로 바뀌므로, 품질 기초 자료의 관리 체계를 먼저 점검하세요.</description>
   </item>
 </channel>
 </rss>
