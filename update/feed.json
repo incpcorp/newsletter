@@ -1,5 +1,14 @@
 [
  {
+  "no": "261219-2",
+  "date": "2026-12-19",
+  "category": "용어 한 줄",
+  "title": "기준일탈(OOS) — 일탈(Deviation)과 헷갈리는 지점",
+  "summary": "기준일탈은 시험 결과가 미리 정한 시험기준을 벗어난 경우로, 절차 전반의 일탈과는 구분해 기록해야 합니다.",
+  "url": "https://diforum.org/update/261219-2.html",
+  "ai": true
+ },
+ {
   "no": "261219",
   "date": "2026-12-19",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "PIC/S가 AI 전문가 서클을 만듭니다 — 실사관의 질문에 답할 기록부터",
   "summary": "PIC/S 11월 보도자료: AI 전문가 서클 신설·AI 세미나. 현장은 AI 사용 목록과 사람 검토 기록부터 갖추세요.",
   "url": "https://diforum.org/update/261208-2.html",
-  "ai": true
- },
- {
-  "no": "261208",
-  "date": "2026-12-08",
-  "category": "규제 동향",
-  "title": "ICH M13A, 분석 제외는 결과를 보기 전에 정하세요",
-  "summary": "생물학적동등성 분석 제외와 시점 보정은 결과 확인 전에 근거가 남아야 합니다.",
-  "url": "https://diforum.org/update/261208.html",
   "ai": true
  }
 ]
