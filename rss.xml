@@ -5,7 +5,23 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 18 Dec 2026 08:34:39 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 21:27:26 +0900</lastBuildDate>
+  <item>
+    <title>기준일탈(OOS) — 일탈(Deviation)과 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261219-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261219-2.html</guid>
+    <pubDate>Sat, 19 Dec 2026 21:27:26 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>기준일탈은 시험 결과가 미리 정한 시험기준을 벗어난 경우로, 절차 전반의 일탈과는 구분해 기록해야 합니다.</description>
+  </item>
+  <item>
+    <title>임상시험용의약품 GMP 별표 11 개정, 품질시스템·문서·표시를 점검하세요</title>
+    <link>https://diforum.org/update/261219.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261219.html</guid>
+    <pubDate>Sat, 19 Dec 2026 21:26:55 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>식약처가 별표 11을 개정하고 표시기재를 별도 고시로 분리했으니, 품질시스템·문서·위탁제조·재표시 절차를 확인하세요.</description>
+  </item>
   <item>
     <title>WHO 표준품 개정, 교체 전후 단위의 연결을 남기세요</title>
     <link>https://diforum.org/update/261218-5.html</link>
@@ -229,22 +245,6 @@
     <pubDate>Tue, 08 Dec 2026 09:00:19 +0900</pubDate>
     <category>규제 동향</category>
     <description>PIC/S 11월 보도자료: AI 전문가 서클 신설·AI 세미나. 현장은 AI 사용 목록과 사람 검토 기록부터 갖추세요.</description>
-  </item>
-  <item>
-    <title>ICH M13A, 분석 제외는 결과를 보기 전에 정하세요</title>
-    <link>https://diforum.org/update/261208.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261208.html</guid>
-    <pubDate>Tue, 08 Dec 2026 08:29:24 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>생물학적동등성 분석 제외와 시점 보정은 결과 확인 전에 근거가 남아야 합니다.</description>
-  </item>
-  <item>
-    <title>목록에 없는 시스템은 관리되지 않습니다 — PI 041-1 #9.3 인벤토리</title>
-    <link>https://diforum.org/update/261207-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261207-2.html</guid>
-    <pubDate>Mon, 07 Dec 2026 20:13:28 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>PI 041-1 #9.3은 모든 컴퓨터화 시스템 목록과 시스템별 위험평가를 요구합니다. 구형 시스템도 예외가 아닙니다.</description>
   </item>
 </channel>
 </rss>
