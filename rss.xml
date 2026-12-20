@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 19 Dec 2026 21:27:26 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:12:31 +0900</lastBuildDate>
+  <item>
+    <title>품질위험관리(QRM) — 평가표 한 장으로 끝나지 않는 지점</title>
+    <link>https://diforum.org/update/261221.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261221.html</guid>
+    <pubDate>Mon, 21 Dec 2026 01:12:31 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>품질위험관리는 평가에서 끝나지 않고 관리·공유·검토까지 이어지며, 판단 근거가 기록으로 남아야 한다.</description>
+  </item>
   <item>
     <title>기준일탈(OOS) — 일탈(Deviation)과 헷갈리는 지점</title>
     <link>https://diforum.org/update/261219-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Tue, 08 Dec 2026 09:02:05 +0900</pubDate>
     <category>규제 동향</category>
     <description>전자 전송 성공과 FDA 시스템 처리 성공을 분리해 추적해야 합니다.</description>
-  </item>
-  <item>
-    <title>PIC/S가 AI 전문가 서클을 만듭니다 — 실사관의 질문에 답할 기록부터</title>
-    <link>https://diforum.org/update/261208-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261208-2.html</guid>
-    <pubDate>Tue, 08 Dec 2026 09:00:19 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>PIC/S 11월 보도자료: AI 전문가 서클 신설·AI 세미나. 현장은 AI 사용 목록과 사람 검토 기록부터 갖추세요.</description>
   </item>
 </channel>
 </rss>
