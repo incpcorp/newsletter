@@ -1,5 +1,14 @@
 [
  {
+  "no": "261221",
+  "date": "2026-12-21",
+  "category": "용어 한 줄",
+  "title": "품질위험관리(QRM) — 평가표 한 장으로 끝나지 않는 지점",
+  "summary": "품질위험관리는 평가에서 끝나지 않고 관리·공유·검토까지 이어지며, 판단 근거가 기록으로 남아야 한다.",
+  "url": "https://diforum.org/update/261221.html",
+  "ai": true
+ },
+ {
   "no": "261219-2",
   "date": "2026-12-19",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "FDA 안전성 보고 개정 초안, 전송과 처리를 따로 확인하세요",
   "summary": "전자 전송 성공과 FDA 시스템 처리 성공을 분리해 추적해야 합니다.",
   "url": "https://diforum.org/update/261208-3.html",
-  "ai": true
- },
- {
-  "no": "261208-2",
-  "date": "2026-12-08",
-  "category": "규제 동향",
-  "title": "PIC/S가 AI 전문가 서클을 만듭니다 — 실사관의 질문에 답할 기록부터",
-  "summary": "PIC/S 11월 보도자료: AI 전문가 서클 신설·AI 세미나. 현장은 AI 사용 목록과 사람 검토 기록부터 갖추세요.",
-  "url": "https://diforum.org/update/261208-2.html",
   "ai": true
  }
 ]
