@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 21 Dec 2026 01:12:31 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:13:03 +0900</lastBuildDate>
+  <item>
+    <title>시정 및 예방 조치(CAPA) — 현장에서 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261221-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261221-2.html</guid>
+    <pubDate>Mon, 21 Dec 2026 01:13:03 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>시정은 이미 난 문제의 재발을 막고, 예방은 아직 없는 문제의 발생을 막는다. 둘은 계획과 기록으로 이어져야 한다.</description>
+  </item>
   <item>
     <title>품질위험관리(QRM) — 평가표 한 장으로 끝나지 않는 지점</title>
     <link>https://diforum.org/update/261221.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 09 Dec 2026 09:34:31 +0900</pubDate>
     <category>규제 동향</category>
     <description>EMA GCP IWG 2025 연례보고서: 주요·중대 지적 437건 중 데이터 관리 59건, 점검기록·접근 16건</description>
-  </item>
-  <item>
-    <title>FDA 안전성 보고 개정 초안, 전송과 처리를 따로 확인하세요</title>
-    <link>https://diforum.org/update/261208-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261208-3.html</guid>
-    <pubDate>Tue, 08 Dec 2026 09:02:05 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>전자 전송 성공과 FDA 시스템 처리 성공을 분리해 추적해야 합니다.</description>
   </item>
 </channel>
 </rss>
