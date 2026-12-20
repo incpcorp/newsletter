@@ -1,5 +1,14 @@
 [
  {
+  "no": "261221-2",
+  "date": "2026-12-21",
+  "category": "용어 한 줄",
+  "title": "시정 및 예방 조치(CAPA) — 현장에서 헷갈리는 지점",
+  "summary": "시정은 이미 난 문제의 재발을 막고, 예방은 아직 없는 문제의 발생을 막는다. 둘은 계획과 기록으로 이어져야 한다.",
+  "url": "https://diforum.org/update/261221-2.html",
+  "ai": true
+ },
+ {
   "no": "261221",
   "date": "2026-12-21",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "EMA GCP 실사 2025년 결과 — 중대 지적 1위는 데이터 관리",
   "summary": "EMA GCP IWG 2025 연례보고서: 주요·중대 지적 437건 중 데이터 관리 59건, 점검기록·접근 16건",
   "url": "https://diforum.org/update/261209.html",
-  "ai": true
- },
- {
-  "no": "261208-3",
-  "date": "2026-12-08",
-  "category": "규제 동향",
-  "title": "FDA 안전성 보고 개정 초안, 전송과 처리를 따로 확인하세요",
-  "summary": "전자 전송 성공과 FDA 시스템 처리 성공을 분리해 추적해야 합니다.",
-  "url": "https://diforum.org/update/261208-3.html",
   "ai": true
  }
 ]
