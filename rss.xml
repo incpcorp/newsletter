@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 21 Dec 2026 21:48:57 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 21:49:40 +0900</lastBuildDate>
+  <item>
+    <title>EMA PMS 데이터 품질, 형식 적합과 규제 정확성을 나누세요</title>
+    <link>https://diforum.org/update/261221-5.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261221-5.html</guid>
+    <pubDate>Mon, 21 Dec 2026 21:49:40 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>구조화 데이터는 규칙 통과뿐 아니라 승인 상태와의 일치, 변경 이력까지 확인해야 합니다.</description>
+  </item>
   <item>
     <title>E6(R3) Annex 2 확정 — RWD 신뢰성은 정확성·완전성·출처·추적성</title>
     <link>https://diforum.org/update/261221-4.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 10 Dec 2026 13:25:52 +0900</pubDate>
     <category>규제 동향</category>
     <description>PIC/S PI 041-1 #9.4는 인터페이스 밸리데이션, 로컬 복사 금지, 옛 소프트웨어 유지를 기대합니다.</description>
-  </item>
-  <item>
-    <title>식약처 동물대체시험 신설, 시험법 전환 기록부터 맞추세요</title>
-    <link>https://diforum.org/update/261209-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261209-3.html</guid>
-    <pubDate>Wed, 09 Dec 2026 16:04:06 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>새 시험법 도입 전 구법·신법의 검증 근거와 적용 시점을 연결해야 합니다.</description>
   </item>
 </channel>
 </rss>
