@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 21 Dec 2026 01:13:03 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 21:48:13 +0900</lastBuildDate>
+  <item>
+    <title>식약처 임상시험용의약품 표시 고시, 라벨과 재표시 절차를 점검하세요</title>
+    <link>https://diforum.org/update/261221-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261221-3.html</guid>
+    <pubDate>Mon, 21 Dec 2026 21:48:13 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>제정된 고시 기준으로 임상시험용의약품 라벨, 사용기한 변경 표시, 추가 표시 부착 절차를 확인하세요.</description>
+  </item>
   <item>
     <title>시정 및 예방 조치(CAPA) — 현장에서 헷갈리는 지점</title>
     <link>https://diforum.org/update/261221-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 09 Dec 2026 16:03:33 +0900</pubDate>
     <category>규제 동향</category>
     <description>임상시험에 실사용 데이터(RWD)를 쓸 계획이라면, 데이터 출처가 목적에 맞는 품질인지 먼저 확인하세요.</description>
-  </item>
-  <item>
-    <title>EMA GCP 실사 2025년 결과 — 중대 지적 1위는 데이터 관리</title>
-    <link>https://diforum.org/update/261209.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261209.html</guid>
-    <pubDate>Wed, 09 Dec 2026 09:34:31 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>EMA GCP IWG 2025 연례보고서: 주요·중대 지적 437건 중 데이터 관리 59건, 점검기록·접근 16건</description>
   </item>
 </channel>
 </rss>
