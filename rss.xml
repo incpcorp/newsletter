@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 21 Dec 2026 21:48:13 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 21:48:57 +0900</lastBuildDate>
+  <item>
+    <title>E6(R3) Annex 2 확정 — RWD 신뢰성은 정확성·완전성·출처·추적성</title>
+    <link>https://diforum.org/update/261221-4.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261221-4.html</guid>
+    <pubDate>Mon, 21 Dec 2026 21:48:57 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>병원 기록·레지스트리 데이터를 임상시험에 쓸 때 스폰서가 남겨야 할 '적합성' 증거 네 가지</description>
+  </item>
   <item>
     <title>식약처 임상시험용의약품 표시 고시, 라벨과 재표시 절차를 점검하세요</title>
     <link>https://diforum.org/update/261221-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 09 Dec 2026 16:04:06 +0900</pubDate>
     <category>규제 동향</category>
     <description>새 시험법 도입 전 구법·신법의 검증 근거와 적용 시점을 연결해야 합니다.</description>
-  </item>
-  <item>
-    <title>영국 실사용 데이터 지침 갱신, 출처 품질부터 점검하세요</title>
-    <link>https://diforum.org/update/261209-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261209-2.html</guid>
-    <pubDate>Wed, 09 Dec 2026 16:03:33 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>임상시험에 실사용 데이터(RWD)를 쓸 계획이라면, 데이터 출처가 목적에 맞는 품질인지 먼저 확인하세요.</description>
   </item>
 </channel>
 </rss>
