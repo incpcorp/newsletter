@@ -1,5 +1,14 @@
 [
  {
+  "no": "261222",
+  "date": "2026-12-22",
+  "category": "용어 한 줄",
+  "title": "자동화 장치(Automation Equipment) — 현장에서 헷갈리는 지점",
+  "summary": "사람의 개입을 줄이며 작업을 스스로 수행하는 장치로, 컴퓨터화 시스템도 포함된다. 결과만이 아니라 수행 과정의 기록도 챙겨야 한다.",
+  "url": "https://diforum.org/update/261222.html",
+  "ai": true
+ },
+ {
   "no": "261221-5",
   "date": "2026-12-21",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "PMDA 검증 엔진 갱신, 규칙과 실행환경을 따로 남기세요",
   "summary": "같은 검증 규칙이라도 엔진 버전과 실행 결과를 함께 기록해야 합니다.",
   "url": "https://diforum.org/update/261211.html",
-  "ai": true
- },
- {
-  "no": "261210",
-  "date": "2026-12-10",
-  "category": "규제 동향",
-  "title": "장비 PC에 잠시 둔 데이터도 통제 대상 — PI 041-1 #9.4 데이터 전송",
-  "summary": "PIC/S PI 041-1 #9.4는 인터페이스 밸리데이션, 로컬 복사 금지, 옛 소프트웨어 유지를 기대합니다.",
-  "url": "https://diforum.org/update/261210.html",
   "ai": true
  }
 ]
