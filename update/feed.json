@@ -1,5 +1,14 @@
 [
  {
+  "no": "261223",
+  "date": "2026-12-23",
+  "category": "규제 동향",
+  "title": "EMA 신호탐지 변경, 자료원·검토주기·판단을 연결하세요",
+  "summary": "EudraVigilance를 추가 자료원으로 통합할 때 사용 단계·위험비례 주기·평가 결과를 한 흐름으로 남겨야 합니다.",
+  "url": "https://diforum.org/update/261223.html",
+  "ai": true
+ },
+ {
   "no": "261222-2",
   "date": "2026-12-22",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "FDA 데이터 표준 카탈로그, 지원과 의무를 구분하세요",
   "summary": "표준명만 남기지 말고 버전·적용 상태·시작과 종료 시점을 함께 추적해야 합니다.",
   "url": "https://diforum.org/update/261211-3.html",
-  "ai": true
- },
- {
-  "no": "261211-2",
-  "date": "2026-12-11",
-  "category": "규제 동향",
-  "title": "고친 흔적이 없는 기록이 더 위험합니다 — PI 041-1 #8.7 정정",
-  "summary": "PI 041-1 #8.6·#8.7과 ICH Q7 #6.14의 기록 작성·정정 기준을 현장 점검 항목으로 풀었습니다.",
-  "url": "https://diforum.org/update/261211-2.html",
   "ai": true
  }
 ]
