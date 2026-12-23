@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 23 Dec 2026 14:19:04 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 14:19:46 +0900</lastBuildDate>
+  <item>
+    <title>식약처 시험·검사기관 평가 고시 개정, 위탁 시험 점검표를 확인하세요</title>
+    <link>https://diforum.org/update/261223-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261223-2.html</guid>
+    <pubDate>Wed, 23 Dec 2026 14:19:46 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>ISO/IEC 17025 인정 기관의 평가 면제와 부적합 시 시료 정보 확인 항목이 추가되었으니, 위탁 시험 관리 절차를 확인하세요.</description>
+  </item>
   <item>
     <title>EMA 신호탐지 변경, 자료원·검토주기·판단을 연결하세요</title>
     <link>https://diforum.org/update/261223.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Sat, 12 Dec 2026 00:03:12 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>데이터 완전성은 결과값 하나가 맞는지가 아니라, 데이터 전주기 동안 유지되어야 하는 상태입니다.</description>
-  </item>
-  <item>
-    <title>FDA 데이터 표준 카탈로그, 지원과 의무를 구분하세요</title>
-    <link>https://diforum.org/update/261211-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261211-3.html</guid>
-    <pubDate>Fri, 11 Dec 2026 19:57:15 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>표준명만 남기지 말고 버전·적용 상태·시작과 종료 시점을 함께 추적해야 합니다.</description>
   </item>
 </channel>
 </rss>
