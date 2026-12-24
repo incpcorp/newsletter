@@ -1,5 +1,14 @@
 [
  {
+  "no": "261225-3",
+  "date": "2026-12-25",
+  "category": "용어 한 줄",
+  "title": "구성(Configuration) — 바꾸면 다른 구성이 되는 지점",
+  "summary": "구성은 기기·시스템의 물리적·기능적 특징을 문서로 남긴 것으로, 바꾸면 다른 구성이 됩니다.",
+  "url": "https://diforum.org/update/261225-3.html",
+  "ai": true
+ },
+ {
   "no": "261225-2",
   "date": "2026-12-25",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "식약처 재조합의약품 개정, 새 제출근거를 연결하세요",
   "summary": "새 제출자료 요건을 시험 원자료·판정·변경이력과 연결해 점검하세요.",
   "url": "https://diforum.org/update/261214-3.html",
-  "ai": true
- },
- {
-  "no": "261214-2",
-  "date": "2026-12-14",
-  "category": "규제 동향",
-  "title": "EMA GCP 실사 3개년 계획, 컴퓨터화 시스템과 AI를 먼저 보세요",
-  "summary": "EMA GCP 실사관 작업반이 2027~2029년 과제로 컴퓨터화 시스템 실사 조화와 임상시험 AI 부속서 개발을 올렸습니다.",
-  "url": "https://diforum.org/update/261214-2.html",
   "ai": true
  }
 ]
