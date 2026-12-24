@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 25 Dec 2026 01:18:34 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 01:19:01 +0900</lastBuildDate>
+  <item>
+    <title>공급업체 패키지만으로 밸리데이션은 끝나지 않습니다 — PI 041-1 #9.3</title>
+    <link>https://diforum.org/update/261225-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261225-2.html</guid>
+    <pubDate>Fri, 25 Dec 2026 01:19:01 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>PI 041-1 #9.3: 공급업체 적격성 패키지에만 기대지 말고, 의도된 용도에서 데이터 완전성이 유지되는지 직접 시험하세요.</description>
+  </item>
   <item>
     <title>ICH E2D(R1), 조직적 수집자료는 범위부터 고정하세요</title>
     <link>https://diforum.org/update/261225.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 14 Dec 2026 23:40:33 +0900</pubDate>
     <category>규제 동향</category>
     <description>EMA GCP 실사관 작업반이 2027~2029년 과제로 컴퓨터화 시스템 실사 조화와 임상시험 AI 부속서 개발을 올렸습니다.</description>
-  </item>
-  <item>
-    <title>데이터 중요도(Data Criticality) — 현장에서 헷갈리는 지점</title>
-    <link>https://diforum.org/update/261214.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261214.html</guid>
-    <pubDate>Mon, 14 Dec 2026 01:12:56 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>데이터 중요도는 데이터가 의약품의 품질·안전, 그리고 품질 결정에 얼마나 중요한지를 가리키는 개념이다.</description>
   </item>
 </channel>
 </rss>
