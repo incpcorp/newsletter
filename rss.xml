@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 25 Dec 2026 01:19:01 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 01:19:34 +0900</lastBuildDate>
+  <item>
+    <title>구성(Configuration) — 바꾸면 다른 구성이 되는 지점</title>
+    <link>https://diforum.org/update/261225-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261225-3.html</guid>
+    <pubDate>Fri, 25 Dec 2026 01:19:34 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>구성은 기기·시스템의 물리적·기능적 특징을 문서로 남긴 것으로, 바꾸면 다른 구성이 됩니다.</description>
+  </item>
   <item>
     <title>공급업체 패키지만으로 밸리데이션은 끝나지 않습니다 — PI 041-1 #9.3</title>
     <link>https://diforum.org/update/261225-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 14 Dec 2026 23:41:38 +0900</pubDate>
     <category>규제 동향</category>
     <description>새 제출자료 요건을 시험 원자료·판정·변경이력과 연결해 점검하세요.</description>
-  </item>
-  <item>
-    <title>EMA GCP 실사 3개년 계획, 컴퓨터화 시스템과 AI를 먼저 보세요</title>
-    <link>https://diforum.org/update/261214-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261214-2.html</guid>
-    <pubDate>Mon, 14 Dec 2026 23:40:33 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>EMA GCP 실사관 작업반이 2027~2029년 과제로 컴퓨터화 시스템 실사 조화와 임상시험 AI 부속서 개발을 올렸습니다.</description>
   </item>
 </channel>
 </rss>
