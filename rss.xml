@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:08:52 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 01:18:34 +0900</lastBuildDate>
+  <item>
+    <title>ICH E2D(R1), 조직적 수집자료는 범위부터 고정하세요</title>
+    <link>https://diforum.org/update/261225.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261225.html</guid>
+    <pubDate>Fri, 25 Dec 2026 01:18:34 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>안전성 자료의 목적·자료원·검토기간·Day 0 판단을 한 흐름으로 남겨야 합니다.</description>
+  </item>
   <item>
     <title>증발이라 적은 OOS, 근거 없는 결론은 조사가 아닙니다 — 12월 FDA 경고장</title>
     <link>https://diforum.org/update/261223-4.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 14 Dec 2026 01:12:56 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>데이터 중요도는 데이터가 의약품의 품질·안전, 그리고 품질 결정에 얼마나 중요한지를 가리키는 개념이다.</description>
-  </item>
-  <item>
-    <title>데이터 완전성 위험성 평가(DIRA) — 현장에서 헷갈리는 지점</title>
-    <link>https://diforum.org/update/261212-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261212-3.html</guid>
-    <pubDate>Sat, 12 Dec 2026 16:59:05 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>데이터를 만드는 절차·시스템의 위험을 미리 찾아 제어하는 계획 단계의 평가이며, 사후 점검과는 다르다.</description>
   </item>
 </channel>
 </rss>
