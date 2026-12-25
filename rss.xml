@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:07:13 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:08:00 +0900</lastBuildDate>
+  <item>
+    <title>시스템·공정 책임자(System/Process Owner) — 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261225-5.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261225-5.html</guid>
+    <pubDate>Fri, 25 Dec 2026 22:08:00 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>시스템 책임자는 시스템의 가용성·유지보수·데이터 보안을, 공정 책임자는 업무 공정을 책임진다. 맡는 대상이 다르다.</description>
+  </item>
   <item>
     <title>EMA 위조 위험 점검, 확인 출처와 판단을 연결하세요</title>
     <link>https://diforum.org/update/261225-4.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 16 Dec 2026 08:26:48 +0900</pubDate>
     <category>규제 동향</category>
     <description>PIC/S·EMA가 혈액·혈장 의약품 Annex 14 개정 개념서를 공개했습니다. 추적성·사후 추적이 개정 주제, 의견은 2027-02-11까지.</description>
-  </item>
-  <item>
-    <title>데이터 흐름·데이터 흐름 지도(Data Flow Map) — 글과 그림의 차이</title>
-    <link>https://diforum.org/update/261214-4.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261214-4.html</guid>
-    <pubDate>Mon, 14 Dec 2026 23:42:07 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>데이터 흐름은 경로를 규정한 흐름도이고, 데이터 흐름 지도는 시스템을 통한 흐름을 그린 그래픽이다.</description>
   </item>
 </channel>
 </rss>
