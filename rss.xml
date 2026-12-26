@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:29:33 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:30:00 +0900</lastBuildDate>
+  <item>
+    <title>상용 소프트웨어(COTS) — 시판품이라 검증이 끝났다는 착각</title>
+    <link>https://diforum.org/update/261227-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261227-3.html</guid>
+    <pubDate>Sun, 27 Dec 2026 01:30:00 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>시판 소프트웨어는 여러 사용자가 적합성을 입증했지만, 우리 현장의 설정과 용도까지 대신 입증하지는 않는다.</description>
+  </item>
   <item>
     <title>식약처 회수 보고 가이드라인 개정, 회수 절차와 기록을 재점검하세요</title>
     <link>https://diforum.org/update/261227-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 16 Dec 2026 08:28:33 +0900</pubDate>
     <category>사례 노트</category>
     <description>2024년 경고장을 받고도 같은 전자기록 통제 결함이 다시 지적된 미국 제조소 사례, #211.68(b)</description>
-  </item>
-  <item>
-    <title>영국 맞춤형 mRNA 암 면역치료제 지침, 제조·자료 요건을 대조하세요</title>
-    <link>https://diforum.org/update/261216-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261216-3.html</guid>
-    <pubDate>Wed, 16 Dec 2026 08:27:41 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>영국 규제청 지침이 환자별 mRNA 제품의 설계·제조, 비임상·임상 자료, 허가 후 관리 요건을 다룹니다. 우리 제품 범위와 대조해 보세요.</description>
   </item>
 </channel>
 </rss>
