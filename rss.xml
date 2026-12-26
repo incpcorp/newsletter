@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:08:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:29:04 +0900</lastBuildDate>
+  <item>
+    <title>시스템 관리자(System Administrator) — 시스템 책임자와 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261227.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261227.html</guid>
+    <pubDate>Sun, 27 Dec 2026 01:29:04 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>시스템 관리자는 시스템 운영을 맡는 사람이고, 시스템 책임자와는 역할이 다르다. 두 역할을 나눠 적어야 한다.</description>
+  </item>
   <item>
     <title>시스템·공정 책임자(System/Process Owner) — 헷갈리는 지점</title>
     <link>https://diforum.org/update/261225-5.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 16 Dec 2026 08:27:15 +0900</pubDate>
     <category>규제 동향</category>
     <description>식약처의 신규 합성 펩타이드 의약품 품질 가이드라인을 바탕으로 원료·공정·불순물·시험 결과의 추적 가능한 연결을 점검합니다.</description>
-  </item>
-  <item>
-    <title>Annex 14 개정 착수, 혈장 추적성 30년 기록을 다시 보세요</title>
-    <link>https://diforum.org/update/261216.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261216.html</guid>
-    <pubDate>Wed, 16 Dec 2026 08:26:48 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>PIC/S·EMA가 혈액·혈장 의약품 Annex 14 개정 개념서를 공개했습니다. 추적성·사후 추적이 개정 주제, 의견은 2027-02-11까지.</description>
   </item>
 </channel>
 </rss>
