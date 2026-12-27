@@ -1,264 +1,519 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<!DOCTYPE html>
+<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 8e9f6296b4 -->
+<html lang="ko" data-root="">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>기준서에는 넣었습니다. 현장에서 보여 줄 수 있습니까? — 식약처 데이터 완전성 평가지침 | DI Forum Newsletter Vol.04 (통산 제6호)</title>
 <meta name="description" content="식약처 「의약품 제조업체 데이터 완전성 평가지침」 원문 읽기 — 행정지시와 무관용 원칙, 달라진 일곱 가지, 두 번 묻는 평가항목, 현장에서 보여 줄 여섯 가지.">
+<link rel="canonical" href="https://diforum.org/2026-10-mfds-di-guideline.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="DI Forum"><meta property="og:title" content="기준서에는 넣었습니다. 현장에서 보여 줄 수 있습니까? — 식약처 데이터 완전성 평가지침 | DI Forum Newsletter Vol.04 (통산 제6호)"><meta property="og:description" content="식약처 「의약품 제조업체 데이터 완전성 평가지침」 원문 읽기 — 행정지시와 무관용 원칙, 달라진 일곱 가지, 두 번 묻는 평가항목, 현장에서 보여 줄 여섯 가지."><meta property="og:url" content="https://diforum.org/2026-10-mfds-di-guideline.html"><meta property="og:image" content="https://diforum.org/icon-512.png">
+<meta name="theme-color" content="#0B1733">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="favicon.ico?v=2" sizes="48x48"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-:root{--purple:#685890;--teal:#38B8B8;--teal-dark:#1f8f8f;--teal-deep:#0e4f4f;--purple-soft:#f2f0f7;--teal-soft:#e6f6f6;--ink:#1a1a1a;--grey:#8b8b93;--deep:#2E2848;--line:#e3e0ec;--red:#B3262E}
-*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:#fff;color:var(--ink);font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo','Noto Sans KR',sans-serif;line-height:1.7;word-break:keep-all;padding-bottom:env(safe-area-inset-bottom,0px)}
-.hero{background:var(--deep);color:#fff;padding:calc(40px + env(safe-area-inset-top,0px)) 20px 44px}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px}.hero .wrap{padding:0}
-.badge{display:inline-block;background:#fff;border-radius:10px;padding:4px 14px;font-weight:900;font-size:24px}.badge i{font-style:normal;color:var(--teal)}.badge b{color:var(--purple)}
-.kick{color:var(--teal);font-weight:800;letter-spacing:1px;font-size:14px;margin-top:26px}
-h1{font-size:clamp(28px,6vw,42px);line-height:1.25;margin:10px 0 12px;letter-spacing:-1px}h1 em{font-style:normal;color:var(--teal)}
-.hero p{color:#d6d1e8;margin:0}.meta{font-size:14px;color:#a9a2c8;margin-top:18px}
-h2{font-size:24px;margin:52px 0 10px;letter-spacing:-.5px}h2 .n{display:inline-block;background:var(--purple);color:#fff;border-radius:6px;padding:0 10px;margin-right:8px;font-size:18px;vertical-align:3px}
-.lead{font-size:18px}
-blockquote{margin:22px 0;background:var(--purple-soft);border-left:6px solid var(--purple);padding:16px 20px;border-radius:0 8px 8px 0}
-blockquote q{font-style:italic}blockquote small{display:block;color:var(--grey);margin-top:6px}
-.note{color:var(--teal-deep);background:var(--teal-soft);border-radius:8px;padding:10px 14px;font-size:15px;margin:12px 0}
-.punch{font-weight:800;color:var(--purple);font-size:19px;margin:16px 0}
-/* flow */
-.flow{display:grid;grid-template-columns:1fr;gap:10px;margin:22px 0}
-.step{border:1px solid var(--line);border-left:6px solid var(--purple);border-radius:10px;padding:14px 16px;background:#fff}
-.step.t{border-left-color:var(--teal-dark)}.step.core{background:var(--purple);color:#fff;border-color:var(--purple)}
-.step h3{margin:0 0 6px;font-size:14px;letter-spacing:.5px;color:var(--teal-dark)}.step.core h3{color:#d6d1e8}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:var(--purple-soft);border-radius:6px;padding:4px 10px;font-size:15px}.chip b{color:var(--purple)}
-.step.core .big{font-size:28px;font-weight:900}.arrow{text-align:center;color:var(--teal);font-weight:900;font-size:22px;line-height:1}
-/* domino widget */
-.widget{border:1px solid var(--line);border-radius:12px;padding:18px;margin:22px 0;background:#fff}
-.widget .hint{font-size:14px;color:var(--grey);margin:0 0 12px}
-.row{display:flex;gap:6px;overflow-x:auto;padding:28px 6px 10px}
-.dm{flex:0 0 58px;height:92px;border:2px solid var(--purple);border-radius:8px;background:var(--purple-soft);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:transform .45s ease,background .3s;transform-origin:bottom right;font-family:inherit;padding:0}
-.dm b{font-size:24px;color:var(--purple)}.dm span{font-size:11px;color:#444}
-.dm:hover,.dm:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-.dm.src{background:var(--red);border-color:var(--red)}.dm.src b,.dm.src span{color:#fff}
-.dm.fall{background:var(--purple);transform:rotate(-18deg)}.dm.fall b,.dm.fall span{color:#fff}
-.story{margin-top:12px;min-height:84px;background:var(--teal-soft);border-radius:8px;padding:12px 14px;font-size:15.5px}
-.story b{color:var(--teal-deep)}.reset{margin-top:10px;background:var(--teal);color:#fff;border:0;border-radius:6px;padding:8px 16px;font-weight:700;cursor:pointer;font-family:inherit}.reset:hover{background:var(--deep)}
-/* controls */
-.three{display:grid;grid-template-columns:1fr;gap:12px;margin:18px 0}
-.ctl{border:1px solid var(--line);border-left:6px solid var(--purple);border-radius:10px;padding:14px 16px}.ctl:nth-child(2){border-left-color:var(--teal-dark)}.ctl:nth-child(3){border-left-color:var(--teal-deep)}
-.ctl h3{margin:0;font-size:19px}.ctl small{color:var(--grey);font-weight:700}.ctl p{margin:6px 0 0;font-size:15.5px}
-@media(min-width:680px){.three{grid-template-columns:1fr 1fr 1fr}}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 8px}.tab{border:1px solid var(--purple);background:#fff;color:var(--purple);border-radius:20px;padding:5px 14px;font-weight:700;cursor:pointer;font-family:inherit;font-size:14px}.tab.on{background:var(--purple);color:#fff}
-.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
-table{border-collapse:collapse;width:100%;min-width:640px;font-size:14.5px}
-th{background:var(--deep);color:#fff;text-align:left;padding:10px 12px;white-space:nowrap}
-td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}tr:nth-child(even) td{background:#faf9fc}
-td:first-child{white-space:nowrap;font-weight:800;color:var(--purple)}td:first-child span{display:block;font-weight:400;font-size:12px;color:var(--grey)}
-.hide{display:none}
-.q{background:var(--purple-soft);border-left:6px solid var(--purple);padding:16px 20px;border-radius:0 8px 8px 0;margin:40px 0 12px}.q p{margin:4px 0;font-weight:700}
-.ban{background:var(--teal);color:var(--teal-deep);font-weight:800;padding:12px 18px;border-radius:8px;margin:12px 0}
-.src{font-size:13.5px;color:#555;border-top:1px solid var(--line);margin-top:40px;padding-top:16px}.src h4{margin:0 0 6px;font-size:14px}.src li{margin:3px 0}
-footer{margin-top:28px;padding:20px 0 36px;font-size:12px;color:var(--grey);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}footer b{color:var(--purple)}
-
-/* Vol.03 추가 */
-.facts{display:grid;grid-template-columns:1fr;gap:10px;margin:18px 0}
-.fact{border:1px solid var(--line);border-left:6px solid var(--purple);border-radius:10px;padding:12px 16px;background:#fff}
-.fact:nth-child(even){border-left-color:var(--teal-dark)}
-.fact small{display:block;color:var(--teal-dark);font-weight:800;font-size:12.5px;letter-spacing:.5px}.fact b{display:block;font-size:16.5px;line-height:1.4;margin:2px 0}.fact span{display:block;font-size:13.5px;color:#555;line-height:1.5}
-@media(min-width:680px){.facts{grid-template-columns:1fr 1fr}}
-h3.sub{font-size:17px;margin:30px 0 8px;color:var(--deep)}
-.tagx{display:inline-block;background:var(--teal-soft);color:var(--teal-deep);border-radius:20px;padding:1px 10px;font-size:12px;font-weight:700;vertical-align:2px;margin-left:4px}
-.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0 6px}
-.tl div{border-top:4px solid var(--line);padding-top:8px;font-size:13px}.tl b{display:block;color:var(--purple);font-size:13.5px}.tl span{color:var(--grey)}
-.tl .now{border-top-color:var(--teal)}.tl .now b{color:var(--teal-dark)}.tl .now span{color:var(--ink);font-weight:800}
-@media(max-width:520px){.tl{grid-template-columns:1fr 1fr}}
-.step b{font-weight:800}.step{font-size:15.5px}
-.chk{display:grid;gap:8px}
-.ck{display:flex;gap:12px;align-items:flex-start;text-align:left;border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px 14px;font-family:inherit;font-size:15.5px;line-height:1.55;color:var(--ink);cursor:pointer}
-.ck i{flex:0 0 22px;height:22px;border:2px solid var(--purple);border-radius:6px;margin-top:2px;position:relative}
-.ck.on{background:var(--purple-soft);border-color:var(--purple)}.ck.on i{background:var(--purple)}
-.ck.on i:after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
-.ck:hover,.ck:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-.widget .story{min-height:64px}
-.en{margin-top:56px;border-top:3px solid var(--deep);padding-top:20px}.enk{color:var(--teal-dark);font-weight:800;letter-spacing:2px;font-size:13px}
-.en p{font-size:16px}
-.cmp{min-width:720px}
-@media(max-width:680px){.cmp{min-width:0}.cmp thead{display:none}.cmp tr{display:block;border-top:1px solid var(--line);padding:6px 0}.cmp tr:first-child{border-top:0}.cmp td{display:block;border-top:0;padding:4px 14px}.cmp td:first-child{font-size:15.5px;padding-top:10px}.cmp td:nth-child(2):before{content:'PI 006-3 (2007)';display:block;font-size:12px;font-weight:800;color:var(--grey)}.cmp td:nth-child(3):before{content:'PI 006-4 (2026)';display:block;font-size:12px;font-weight:800;color:var(--teal-dark)}.cmp td:nth-child(3){padding-bottom:10px}}.cmp td:first-child{white-space:normal;min-width:104px}.cmp th:nth-child(2),.cmp th:nth-child(3){width:42%}
-/* Vol.04 추가 */
-.fig{margin:22px auto 0;max-width:460px}.fig svg{width:100%;height:auto;display:block}
-.cap{font-size:13.5px;color:var(--grey);text-align:center;margin:8px 0 18px}
-.alc{display:grid;grid-template-columns:1fr;gap:8px;margin:18px 0 0}
-@media(min-width:680px){.alc{grid-template-columns:1fr 1fr 1fr}}
-.al{border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:flex;gap:12px;align-items:center;background:#fff}
-.al i{font-style:normal;flex:0 0 38px;height:38px;border-radius:8px;background:var(--purple);color:#fff;font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center}
-.al.p i{background:var(--teal-dark)}.al b{display:block;font-size:12.5px;color:var(--teal-dark)}.al span{display:block;font-size:15.5px;line-height:1.45}
-.chg td:first-child{white-space:nowrap;font-weight:800;color:var(--purple)}
-@media(max-width:680px){.chg{min-width:0}.chg thead{display:none}.chg tr{display:block;border-top:1px solid var(--line);padding:6px 0}.chg tr:first-child{border-top:0}.chg td{display:block;border-top:0;padding:3px 14px}.chg td:first-child{padding-top:8px}.chg td:last-child{padding-bottom:8px}.chg td:nth-child(2):before{content:'전 · ';color:var(--grey);font-weight:800}.chg td:last-child:before{content:'후 · ';color:var(--teal-dark);font-weight:800}}
-</style><link rel="icon" href="favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="favicon.ico?v=2" sizes="48x48"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"></head><body><div class="dif-top" style="background:#16122a;border-bottom:1px solid rgba(255,255,255,.08);font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif"><div style="max-width:1180px;margin:0 auto;padding:7px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px"><a href="index.html" style="display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:13px;font-weight:800;background:linear-gradient(135deg,#685890,#38B8B8);padding:6px 14px;border-radius:999px"><svg viewBox="8 8 90 90" width="16" height="16" aria-hidden="true" style="flex:none"><circle cx="40" cy="62" r="19" fill="none" stroke="#fff" stroke-width="15"/><rect x="52" y="14" width="15" height="67.5" rx="7.5" fill="#fff"/><rect x="52" y="60" width="15" height="21.5" fill="#fff"/><rect x="76" y="43" width="15" height="38.5" rx="7.5" fill="#fff"/><circle cx="83.5" cy="26.5" r="8.5" fill="#38B2B2"/></svg>DI Forum 메인 바로가기</a><span style="color:#a79fc6;font-size:12px;font-weight:700;white-space:nowrap">diforum.org</span></div></div><div class="dif-nav" style="background:#2E2848;font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo','Noto Sans KR',sans-serif"><div style="max-width:760px;margin:0 auto;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;line-height:1.4"><a href="index.html" style="display:inline-flex;align-items:center;gap:7px;color:#fff;font-weight:800;text-decoration:none"><svg viewBox="8 8 90 90" width="18" height="18" aria-hidden="true" style="flex:none"><circle cx="40" cy="62" r="19" fill="none" stroke="#fff" stroke-width="15"/><rect x="52" y="14" width="15" height="67.5" rx="7.5" fill="#fff"/><rect x="52" y="60" width="15" height="21.5" fill="#fff"/><rect x="76" y="43" width="15" height="38.5" rx="7.5" fill="#fff"/><circle cx="83.5" cy="26.5" r="8.5" fill="#38B2B2"/></svg>DI Forum</a><span style="color:#d6d1e8;text-align:right">Vol.04 · 통산 제6호 · No.261021</span></div></div>
-<header class="hero"><div class="wrap">
-<span class="badge"><img src="data:image/png;base64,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" alt="i&amp;CP" style="height:34px;display:block"></span>
-<div class="kick">DATA INTEGRITY NEWSLETTER · VOL.04 · 통산 제6호 · No.261021</div>
-<h1>기준서에는 넣었습니다.<br><em style="white-space:nowrap">현장에서</em> 보여 줄 수 있습니까?</h1>
-<p>식약처 「의약품 제조업체 데이터 완전성 평가지침」 — 기준서 반영 기한이 지난 뒤에 남은 일</p>
-<div class="meta">㈜아이앤씨피(I&amp;CP) · 2026.10 · <a href="#english" style="color:#5fd3b0">English ↓</a></div>
+:root{/* 이어지는 세 색: a 보라, b 남색, c 청록. 숫자가 작을수록 밝다 */
+--a9:#17122F;--a7:#30265C;--a5:#6B5E93;--a3:#B9ACEF;--b9:#0B1733;--b8:#11254C;--b5:#3D5A8C;--b3:#8AB6F3;--c9:#06212B;--c7:#0F4A57;--c5:#14767E;--c3:#57D2C7;
+--flow:linear-gradient(115deg,var(--a7),var(--b8) 48%,var(--c7));--fline:linear-gradient(90deg,var(--a5),var(--b5) 50%,var(--c5));--flite:linear-gradient(90deg,var(--a3),var(--b3) 50%,var(--c3));
+--ink9:#0E1633;--ink8:#13244B;--ink7:#183463;--brand:#4B5C90;--brand-d:#1D3566;--teal:#3BBBBC;--teal-d:#127476;--std:#1D3566;--std-l:#E6EDFB;
+--paper:#F4F6FA;--line:#D9DEE8;--line2:#BFC7D8;--tx:#141A2E;--tx2:#48516A;--tx3:#636C86;--on:#F0F3FB;--on2:#CBD3E7;--on3:#B3BDD8;
+--df:1;--sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--focus:var(--teal-d)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:17px;line-height:1.75;color:var(--tx);background:#fff;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+img{height:auto}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
+.ink{--teal:var(--c3);--focus:var(--c3)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tw,.fam .wrap,.sres,#ssug{position:relative}
+.skip{position:absolute;left:12px;top:-80px;background:var(--ink8);color:#fff;padding:10px 16px;z-index:100;border-radius:4px}
+.skip:focus{top:12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.ext::after{content:"\2060\2197";font-size:.8em;margin-left:.25em}
+.fam{background:linear-gradient(90deg,var(--a9),var(--b9) 50%,var(--c9));color:var(--on2);font-size:13.5px}
+.fam .wrap{display:flex;justify-content:space-between;align-items:center;min-height:38px}
+.fam ul{display:flex}
+.fam a{display:block;padding:8px 14px;text-decoration:none}
+.fam a[aria-current]{color:#fff;box-shadow:inset 0 -2px var(--teal)}
+.fam a:hover{color:#fff}
+.hd{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.hd::before{content:"";display:block;height:3px;background:var(--fline)}
+.hd .wrap{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo img{height:38px;width:auto}
+.nav{display:flex;gap:2px;margin-left:6px}
+.nav a{display:block;padding:10px 12px;font-size:16px;font-weight:700;text-decoration:none;border-radius:4px}
+.nav a:hover{background:var(--paper)}
+.hd-r{margin-left:auto;display:flex;align-items:center;gap:10px}
+.sbtn{display:flex;align-items:center;gap:8px;padding:0 12px;border:1px solid var(--line2);border-radius:4px;color:var(--tx2);font-size:15px;min-height:44px}
+.sbtn:hover{border-color:var(--tx2)}
+.sbtn kbd{font:inherit;font-size:13px;border:1px solid var(--line2);border-radius:3px;padding:0 6px;color:var(--tx3)}
+.mbtn{display:none;min-height:44px;padding:0 12px;border:1px solid var(--line2);border-radius:4px;font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:4px;font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid transparent}
+.btn.pri{background:linear-gradient(100deg,#453C7A,#1F3F74 50%,#12606C);color:#fff}
+.btn.pri:hover{background:#13244B}
+.btn.tl{background:var(--teal);color:var(--ink9)}
+.btn.tl:hover{background:#fff}
+.btn.ln{border-color:var(--line2);color:var(--tx)}
+.btn.ln:hover{border-color:var(--tx)}
+.acts{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+.h2{font-weight:800;font-size:clamp(26px,2.9vw,38px);line-height:1.32;letter-spacing:-.025em}
+.lede{margin-top:16px;max-width:40em;color:var(--tx2)}
+.ink .lede{color:var(--on2)}
+.cap{margin-top:14px;font-size:14px;color:var(--tx3)}
+.ink .cap{color:var(--on3)}
+.tl{color:var(--teal-d);font-weight:600;text-underline-offset:4px}
+.ink .tl{color:var(--teal)}
+.ft{background:linear-gradient(115deg,var(--a9),var(--b9) 48%,var(--c9));color:var(--on2);font-size:14.5px;padding:44px 0 56px}
+.ft .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:36px;align-items:start}
+.badge{background:#fff;border-radius:8px;padding:8px 14px;display:inline-block;justify-self:start}
+.badge img{height:34px;width:auto}
+.ft a{text-decoration:none}
+.ft a:hover{color:#fff;text-decoration:underline}
+.ft ul{display:grid;gap:4px}
+.top{position:fixed;right:20px;bottom:20px;z-index:45;background:var(--ink8);color:#fff;border-radius:4px;padding:0 14px;min-height:44px;font-size:14.5px;font-weight:600;display:none}
+.top.on{display:block}
+dialog.sd{border:0;padding:0;width:min(720px,calc(100vw - 24px));margin:9vh auto 0;border-radius:8px;background:#fff;color:var(--tx);overflow:hidden}
+dialog.sd::backdrop{background:rgba(21,17,42,.6)}
+.sd form{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line)}
+.sd form:focus-within{box-shadow:inset 0 -2px var(--brand-d)}
+.sd input{flex:1;min-width:0;font:inherit;font-size:19px;border:0;outline:0;padding:8px 0;background:transparent;color:var(--tx)}
+.sd .x{font-size:14px;color:var(--tx2);border:1px solid var(--line2);border-radius:4px;padding:0 12px;min-height:38px}
+.snote{padding:10px 18px;font-size:14.5px;background:#EDF2FC;color:#24344F}
+.sres{max-height:54vh;overflow:auto;padding:4px 0 10px}
+.sd h3{font-size:13px;color:var(--tx3);padding:12px 18px 4px;font-weight:600}
+.sres a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:9px 18px;text-decoration:none}
+.sres a[aria-selected=true],.sres a:hover{background:var(--paper);box-shadow:inset 3px 0 var(--brand)}
+.sres .rt{font-weight:600}
+.sres .rd{padding:0;grid-column:1;font-size:14.5px;color:var(--tx2)}
+.sres .rs{grid-row:1/3;grid-column:2;align-self:center;font-size:13px;color:var(--teal-d);font-weight:600;white-space:nowrap}
+#ssug{max-height:54vh;overflow:auto;padding:4px 0 6px}
+.sq{display:flex;flex-wrap:wrap;gap:8px;padding:6px 18px 12px}
+.sq button{border:1px solid var(--line2);border-radius:4px;padding:2px 12px;font-size:14.5px;min-height:34px}
+.sq button:hover{border-color:var(--tx)}
+.shint{padding:9px 18px;border-top:1px solid var(--line);font-size:13px;color:var(--tx3);display:flex;gap:18px;flex-wrap:wrap}
+.kn-hd{background:linear-gradient(100deg,#F5F3FB,#F2F6FC 50%,#ECF6F6);border-bottom:1px solid var(--line);padding-top:36px}
+.crumb{font-size:14.5px;color:var(--tx2)}
+.crumb a{text-underline-offset:3px}
+.kn-hd h1{font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1.25;margin-top:12px;letter-spacing:-.03em}
+.docmeta{margin-top:24px;display:flex;flex-wrap:wrap;border:1px solid var(--line2);border-radius:4px;background:#fff;font-size:14.5px;width:fit-content;max-width:100%}
+.docmeta div{padding:9px 18px;border-right:1px solid var(--line)}
+.docmeta div:last-child{border-right:0}
+.docmeta dt{color:var(--tx3);font-size:12.5px}
+.docmeta dd{font-weight:600}
+.kbody{display:grid;grid-template-columns:220px minmax(0,1fr);gap:60px;padding-top:48px;padding-bottom:96px}
+.toc{position:sticky;top:92px;align-self:start;font-size:15px;max-height:calc(100vh - 110px);overflow:auto}
+.toc .h{font-size:13px;color:var(--tx3);font-weight:600;padding:0 0 8px 14px}
+.toc ol{border-left:1px solid var(--line2)}
+.toc a{display:block;padding:6px 14px;color:var(--tx2);text-decoration:none;margin-left:-1px;border-left:2px solid transparent;line-height:1.5}
+.toc a:hover{color:var(--tx)}
+.toc a[aria-current=true]{color:var(--tx);font-weight:700;border-left-color:var(--brand-d)}
+.art{max-width:45em;min-width:0}
+.art h2{font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.35;margin-top:68px;scroll-margin-top:96px}
+.art h2:first-child{margin-top:0}
+.art>p,.art>ul{margin-top:14px}
+.art>ul li{padding-left:18px;position:relative;margin-top:6px}
+.art>ul li::before{content:"";position:absolute;left:2px;top:.82em;width:8px;height:2px;background:var(--brand)}
+.src{margin-top:26px;border:1px solid var(--line2);border-radius:8px;overflow:hidden;background:#fff}
+.qt{padding:16px 22px;border-bottom:1px solid var(--line)}
+.lb{font-size:13px;font-weight:700}
+.qt .lb{color:var(--std)}
+.rd .lb{color:var(--teal-d)}
+.qt blockquote{margin-top:6px;font-size:17px;line-height:1.7;font-weight:500}
+.qt cite{display:block;margin-top:6px;font-size:13.5px;color:var(--tx3);font-style:normal}
+.rd{padding:16px 22px}
+.rd p{margin-top:6px;font-size:16.5px}
+.tw{overflow-x:auto;margin-top:22px}
+.ctab{border-collapse:collapse;width:100%;min-width:620px;font-size:15px;border-top:2px solid var(--tx)}
+.ctab th,.ctab td{text-align:left;padding:10px 16px 10px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+.ctab thead th{font-size:13.5px;color:var(--tx3);font-weight:600}
+.ctab tbody th{font-weight:700;white-space:nowrap}
+.refs li{font-size:15px;padding:8px 0;border-bottom:1px solid var(--line);line-height:1.6}
+.refs{margin-top:16px;border-top:2px solid var(--tx)}
+.refs a{color:var(--teal-d);font-weight:600}
+@media (max-width:980px){.nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:8px 20px 14px;margin:0}
+.nav.open{display:flex}
+.nav a{padding:12px 6px;border-bottom:1px solid var(--line)}
+.mbtn{display:block}
+.sbtn kbd,.sbtn .lbl{display:none}
+.hd .btn.pri{display:none}
+.kbody{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:28px}
+.toc{position:static;max-height:none;border:1px solid var(--line2);border-radius:4px;padding:12px 6px}
+.ft .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){body{font-size:16.5px}
+.wrap{padding:0 20px}
+.hd .wrap{gap:10px;min-height:60px}
+.logo img{height:32px}
+.docmeta div{border-right:0;border-bottom:1px solid var(--line);width:50%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+html:not(.mv) *,html:not(.mv) *::before,html:not(.mv) *::after{animation:none!important;transition:none!important}
+}
+.art h2:focus{outline:none}
+@media print{.fam,.hd,.top,.toc{display:none!important}
+.kbody{display:block}
+}
+.ink .btn.tl{color:var(--ink9)}
+.ink .btn.tl:hover{color:var(--ink9)}
+.art>ol{margin-top:14px;counter-reset:n}
+.art>ol li{counter-increment:n;padding-left:30px;position:relative;margin-top:8px}
+.art>ol li::before{content:counter(n);position:absolute;left:0;top:.28em;width:20px;height:20px;border-radius:50%;background:var(--brand-d);color:#fff;font-size:12.5px;font-weight:700;line-height:20px;text-align:center}
+.art>p a,.art>ul a,.art>ol a{color:var(--teal-d);font-weight:600;text-underline-offset:4px}
+@media (max-width:640px){.fam{font-size:12.5px}
+.fam .wrap{overflow-x:auto;scrollbar-width:none;gap:6px}
+.fam .wrap::-webkit-scrollbar{display:none}
+.fam a{white-space:nowrap;padding:8px 6px}
+.fam a.ext::after{content:none}
+}
+.swipe{display:none;margin-top:18px;font-size:14px;color:var(--tx3)}
+@media (min-width:641px) and (max-width:940px){.swipe{display:block}
+}
+@media (max-width:374px){.fam{font-size:12px}
+.fam a{padding:8px 4px}
+}
+:root{--card:#12204A;--card2:#172A5C;--kick:#8BE3DA}
+.ext{position:relative}
+[hidden]{display:none!important}
+.swipe+.tw{margin-top:10px}
+[tabindex="-1"]:focus:not(:focus-visible),#main:focus{outline:0}
+@media (max-width:640px){.fam .lang li:first-child{display:none}
+}
+.ctab caption{caption-side:top;text-align:left;font-size:14px;color:var(--tx3);padding-bottom:10px}
+.dlogo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx)}
+.dlogo svg{width:38px;height:38px;flex:none}
+.dlogo .bg{fill:var(--ink8)}
+.dlogo .dot{fill:var(--teal)}
+.dlogo .wm{font-weight:800;font-size:21px;letter-spacing:-.01em;white-space:nowrap}
+.nav a[aria-current=page]{box-shadow:inset 0 -2px var(--brand-d);border-radius:4px 4px 0 0}
+.m-only{display:none}
+.n{font-variant-numeric:tabular-nums}
+.kick{font-size:14px;letter-spacing:.06em;font-weight:600;color:var(--kick);margin-bottom:16px}
+.kn-hd .kick{color:var(--teal-d);margin:14px 0 0}
+.kn-hd .lede{padding-bottom:4px}
+.kn-hd.end{padding-bottom:36px}
+.cnt{margin-top:14px;font-size:14.5px;color:var(--tx2)}
+.how{margin-top:22px;border:1px solid var(--line2);border-radius:4px;background:var(--paper);padding:14px 18px;font-size:15px;line-height:1.75;color:var(--tx2)}
+dl.facts{margin-top:16px}
+dl.facts div{display:grid;grid-template-columns:168px 150px minmax(0,1fr);gap:4px 18px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+dl.facts dt{color:var(--tx3);font-size:14px}
+dl.facts .k{font-weight:700}
+.art h3{margin-top:28px;font-size:19px;line-height:1.5}
+.art .tw p{margin:0}
+.ctab small{display:block;font-weight:400;color:var(--tx3);font-size:13px;white-space:normal}
+.sg{margin-top:12px;color:var(--tx2)}
+.cks{margin-top:14px;display:grid;gap:8px}
+.cks button{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;text-align:left;border:1px solid var(--line2);border-radius:4px;padding:12px 14px;min-height:48px;background:#fff;line-height:1.6}
+.cks button::before{content:"";width:20px;height:20px;border:1.5px solid var(--tx3);border-radius:3px;margin-top:3px}
+.cks button[aria-pressed=true]{border-color:var(--brand-d);background:var(--paper)}
+.cks button[aria-pressed=true]::before{background:var(--brand-d);border-color:var(--brand-d);box-shadow:inset 0 0 0 3px #fff}
+.art>ul.refs li{padding-left:0}
+.art>ul.refs li::before{content:none}
+.pn{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;font-size:15px;align-items:start}
+.pn a{text-decoration:none}
+.pn .l{font-size:13px;color:var(--tx3);display:block}
+.pn .t{font-weight:600;display:block}
+.pn a:hover .t{text-decoration:underline;text-underline-offset:4px}
+.rel{margin-top:56px;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.rel-h{background:var(--flow);color:var(--on);padding:18px 24px}
+.rel-h h2{letter-spacing:-.02em;font-size:21px;font-weight:700;color:#fff;margin:0}
+.rel-h p{font-size:14.5px;color:var(--on2);margin-top:2px}
+.rel ul{padding:6px 24px}
+.rel li{border-bottom:1px solid var(--line)}
+.rel li:last-child{border-bottom:0}
+.rel li a{display:flex;justify-content:space-between;gap:16px;padding:13px 0;text-decoration:none;font-weight:600}
+.rel li a span:nth-child(2){color:var(--tx2);font-weight:400;font-size:14.5px;text-align:right}
+.rel li a.ext::after{content:none}
+.rel .acts{margin:0;padding:16px 24px 22px}
+.ft .wrap{grid-template-columns:auto minmax(0,1fr) auto auto}
+.ft h2{font-size:13px;color:var(--on3);font-weight:600;margin-bottom:6px}
+.sres .sgh{font-size:13px;color:var(--tx3);padding:12px 18px 4px;font-weight:600}
+.sgh .n{font-weight:400;margin-left:6px}
+.smore{padding:8px 18px 4px}
+.smore p{font-size:14px;color:var(--tx2)}
+.smore .btn{min-height:40px;font-size:15px}
+.ft li a{display:inline-flex;align-items:center;min-height:24px}
+.skinds{display:flex;flex-wrap:wrap;gap:6px;padding:10px 18px 0}
+.skinds button{border:1px solid var(--line2);border-radius:4px;padding:0 10px;min-height:34px;font-size:14px;color:var(--tx2)}
+.skinds button[aria-pressed=true]{background:var(--brand-d);border-color:var(--brand-d);color:#fff;font-weight:700}
+@media (max-width:980px){.m-only{display:block}
+.ft .wrap{grid-template-columns:minmax(0,1fr)}
+.pn{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){dl.facts div{grid-template-columns:minmax(0,1fr)}
+.dlogo .wm{font-size:19px}
+.rel li a{flex-direction:column;gap:2px}
+.rel li a span:nth-child(2){text-align:left}
+.docmeta div{padding:9px 14px}
+.docmeta div:last-child:nth-child(odd){width:100%;border-bottom:0}
+}
+.refs{border-top:0}
+.refs,dl.facts,.pn{padding-top:2px;background:var(--fline) 0 0/100% 2px no-repeat}
+.pn{padding-top:18px}
+@media (max-width:640px){.swipe{display:block}
+}
+.txt>*:first-child{margin-top:0}
+.txt p,.txt ul,.txt ol,.txt dl{margin-top:12px}
+.txt a:not(.btn){color:var(--teal-d);font-weight:600;text-underline-offset:4px}
+.txt h2 .i-sig{display:block;font-size:14.5px;font-weight:700;letter-spacing:0;line-height:1.6;color:var(--teal-d)}
+.txt h3{margin-top:30px;font-size:19px;font-weight:700;line-height:1.5}
+.txt h4{margin-top:22px;font-size:16.5px;font-weight:700;line-height:1.5}
+.txt h2+h3,.txt h3+h4{margin-top:14px}
+.txt .i-tagx{display:inline-block;margin-left:8px;font-size:13px;font-weight:700;letter-spacing:0;line-height:1.6;color:var(--teal-d);border:1px solid currentColor;border-radius:2px;padding:0 7px;vertical-align:3px;white-space:nowrap}
+.txt ul:not([class])>li{position:relative;padding-left:18px;margin-top:6px}
+.txt ul:not([class])>li::before{content:"";position:absolute;left:2px;top:.82em;width:8px;height:2px;background:var(--brand)}
+.txt ol:not([class]){counter-reset:n}
+.txt ol:not([class])>li{counter-increment:n;position:relative;padding-left:32px;margin-top:8px}
+.txt ol:not([class])>li::before{content:counter(n);position:absolute;left:0;top:.28em;width:21px;height:21px;border-radius:50%;background:var(--brand-d);color:#fff;font-size:12.5px;font-weight:700;line-height:21px;text-align:center}
+.txt .i-opn>b:first-child{display:block;font-size:13.5px;color:var(--teal-d)}
+.txt .i-sm,.txt .i-hint{font-size:14.5px;color:var(--tx2)}
+.txt .i-cap{font-size:14px;color:var(--tx3);margin-top:10px}
+.txt .i-punch,.txt .i-ban{letter-spacing:-.015em;margin-top:24px;font-size:21px;font-weight:700;line-height:1.55}
+.txt .i-q{margin-top:26px;border-top:1px solid var(--line2);padding-top:18px}
+.txt .i-q p{margin-top:4px;font-size:18.5px;font-weight:700;line-height:1.6}
+.txt .i-src{margin-top:20px}
+.txt .i-src .qt{border-bottom:1px solid var(--line)}
+.txt .swipe{display:block}
+.txt .i-tab tbody th{white-space:normal;width:24%}
+.txt .i-tab.i-c2{min-width:0}
+.txt .i-tab.i-c2 tbody th{width:34%}
+.txt .i-tab.i-c3{min-width:600px}
+.txt .i-tab.i-c4{min-width:740px}
+.txt .i-tab ul{margin-top:0}
+.txt .i-gl,.txt .i-flow{margin-top:18px;padding-top:2px;background:var(--fline) 0 0/100% 2px no-repeat}
+.txt .i-gl>li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.7}
+.txt .i-step{padding:15px 0;border-bottom:1px solid var(--line);font-size:16px}
+.txt .i-step>h3,.txt .i-step>h4{margin:0;font-size:16.5px}
+.txt .i-step>p,.txt .i-step>div:not([class]){margin-top:4px}
+.txt .i-step.i-core{background:linear-gradient(var(--paper),var(--paper)) 0 0/100% 100% no-repeat;padding-left:16px;padding-right:16px}
+.txt .i-step.i-core>h3,.txt .i-step.i-core>h4{color:var(--brand-d)}
+.txt dd>ul:first-child{margin-top:0}
+.txt .i-alc{margin-top:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;border-top:1px solid var(--line2)}
+.txt .i-al{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:11px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.txt .i-al i{font-style:normal;font-size:21px;font-weight:800;color:var(--brand)}
+.txt .i-al.i-plus i{color:var(--teal-d)}
+.txt .i-al b{display:block}
+.txt .i-al span{font-size:15.5px;color:var(--tx2)}
+.txt .i-fig{margin-top:20px;overflow-x:auto}
+.txt .i-fig svg{width:100%;max-width:430px;height:auto}
+.txt img{max-width:100%;height:auto}
+.txt .i-en{margin-top:68px;border-top:1px solid var(--line2);padding-top:26px}
+.txt .i-en .i-enk{margin-top:0;font-size:13.5px;font-weight:700;color:var(--teal-d)}
+.txt .i-en h2{margin-top:4px;font-size:23px}
+.txt .i-res b{font-variant-numeric:tabular-nums}
+.txt .cnt.i-res{font-size:15.5px;min-height:1.8em}
+.toc summary{list-style:none;cursor:pointer}
+.toc summary::-webkit-details-marker{display:none}
+@media (min-width:981px){.toc summary{pointer-events:none}
+}
+@media (max-width:980px){.wrap.kbody{padding-top:22px;padding-bottom:64px}
+.toc{padding:0}
+.toc summary.h{display:flex;justify-content:space-between;padding:13px 16px;font-size:15px;color:var(--tx)}
+.toc summary.h::after{content:"펼치기";font-weight:600;color:var(--teal-d)}
+.toc [open] summary.h::after{content:"접기"}
+.toc ol{margin:0 16px 14px}
+}
+.cpy{margin-top:36px}
+.docmeta dt{font-size:13px}
+a.ext.noar::after{content:none}
+@media (max-width:640px){.txt .i-alc{grid-template-columns:minmax(0,1fr)}
+}
+@media print{.toc{display:none!important}
+.txt .i-gl,.txt .i-flow{background:none;border-top:2px solid var(--tx)}
+}
+@media print{.ink,.ink *{color:var(--tx)!important;-webkit-text-fill-color:currentColor!important}
+.ink,.rel-h{background:none!important}
+.rel-h *{color:var(--tx)!important}
+.refs,dl.facts,.pn{background:none;border-top:2px solid var(--tx)}
+}
+@media (min-width:981px) and (max-width:1302px){.top{right:8px}
+}
+html:not(.js) .sbtn,html:not(.js) .mbtn{display:none}
+@media (max-width:980px){html:not(.js) .hd .wrap{flex-wrap:wrap;padding-bottom:8px}
+html:not(.js) .nav{display:flex;position:static;flex-flow:row wrap;border:0;padding:0;order:3}
+html:not(.js) .nav a{border:0;padding:8px 10px}
+.js .toc:not(.rdy) ol{display:none}
+}
+.sres .none{padding:22px 18px;color:var(--tx2)}
+.ainote{margin-top:16px;font-size:14px;color:var(--tx3);line-height:1.7}
+.sres .none a{color:var(--teal-d);font-weight:600}
+.how a{color:var(--teal-d);font-weight:600}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="fam ink"><div class="wrap">
+ <ul aria-label="아이앤씨피가 운영하는 사이트">
+  <li><a class="ext" href="https://www.incpcorp.com/" target="_blank" rel="noopener">㈜⁠아이앤씨피</a></li>
+  <li><a href="./" aria-current="true">DI Forum</a></li>
+  <li><a class="ext" href="https://campus.incpcorp.com/" target="_blank" rel="noopener">온새미로 캠퍼스</a></li>
+ </ul>
+ <ul class="lang" aria-label="언어"><li><a href="./" aria-current="true">한국어</a></li><li><a href="en/" lang="en" hreflang="en">English</a></li></ul>
+</div></div>
+<header class="hd"><div class="wrap">
+ <a class="logo dlogo" href="./" aria-label="DI Forum 첫 화면">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><rect class="bg" width="64" height="64" rx="14"/><svg x="7" y="7" width="50" height="50" viewBox="8 8 90 90"><circle cx="40" cy="62" r="19" fill="none" stroke="#fff" stroke-width="15"/><rect x="52" y="14" width="15" height="67.5" rx="7.5" fill="#fff"/><rect x="52" y="60" width="15" height="21.5" fill="#fff"/><rect x="76" y="43" width="15" height="38.5" rx="7.5" fill="#fff"/><circle class="dot" cx="83.5" cy="26.5" r="8.5"/></svg></svg>
+  <span class="wm">DI Forum</span></a>
+ <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="gnav">메뉴</button>
+ <nav aria-label="주 메뉴"><ul class="nav" id="gnav">
+  <li><a href="./#issues" aria-current="page">뉴스레터</a></li>
+  <li><a href="know/">지식</a></li>
+  <li><a href="update/">DI 동향</a></li>
+  <li><a href="video/">영상</a></li>
+  <li><a href="forum/">포럼</a></li>
+  <li><a href="library/">자료실</a></li>
+  <li class="m-only"><a href="./#subscribe">뉴스레터 구독</a></li>
+ </ul></nav>
+ <div class="hd-r">
+  <button class="sbtn" id="sopen" type="button" aria-haspopup="dialog" aria-label="검색 열기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lbl">검색</span><kbd aria-hidden="true">/</kbd></button>
+  <a class="btn pri" href="./#subscribe">뉴스레터 구독</a>
+ </div>
 </div></header>
-<main class="wrap">
-<p class="lead" style="margin-top:32px">식약처는 <b>2020년 10월</b> 「의약품 제조업체 데이터 완전성 평가지침」을 마련해 배포했습니다(공문 1). 2022년 3월의 행정지시 공문은 대상을 넓혔고, 2023년부터는 원료의약품을 포함한 모든 의약품이 대상입니다(공문 2-가). 기준서 반영 기한은 2022년에 끝났습니다(공문 2-나). 이번 호는 지침 원문을 처음부터 끝까지 읽고, 질문 하나를 남깁니다. <b>기준서에 적은 대로 일하고 있다는 것을, 기록으로 보여 줄 수 있습니까?</b></p>
-<div class="note" style="color:var(--ink);background:var(--purple-soft)"><b>읽는 법</b> — <b>(지침 …, p.N)</b>이 붙은 문장은 평가지침(2020.10.29) 원문에 근거한 요약입니다. <b>Ⅰ-1</b>은 완제의약품 평가항목이고, <b>2.2 9-나</b>는 분류 2.2의 9번 항목, 세부 항목 '나'를 뜻합니다. 쪽수는 문서에 인쇄된 쪽입니다. <b>(공문 …)</b>은 2022.3.23 행정지시 공문의 항 번호, <b>(붙임 1)</b>은 그 공문의 붙임입니다. 큰따옴표 안의 글자는 원문 그대로입니다. <b>i&amp;CP 견해</b>로 표시한 문장과 <b>→ i&amp;CP 제안</b> 항목은 아이앤씨피의 해석과 제안이며, 식약처의 입장이 아닙니다.</div>
-<blockquote><q>데이터 조작 적발, 식약처 제시 평가기준 미이행 시 무관용 원칙으로 행정처벌(필요시, 고발 병행)</q>
-<small>식약처, 「의약품 제조업체 데이터 완전성(Data Integrity) 평가지침」, 2020.10.29, 4. 데이터완전성 평가방안 · 기본 방향, p.3</small></blockquote>
-<p>→ 평가기준을 이행하지 않는 것이 데이터 조작 적발과 같은 문장에 놓여 있습니다.</p>
+<main id="main" tabindex="-1">
+<div class="kn-hd end"><div class="wrap">
+ <p class="crumb"><a href="./">DI Forum</a> / <a href="./#issues">뉴스레터</a> / Vol.04</p>
+ <p class="kick">DATA INTEGRITY NEWSLETTER · VOL.04 · 통산 제6호 · No.261021</p>
+ <h1 tabindex="-1">기준서에는 넣었습니다. 현장에서 보여 줄 수 있습니까?</h1>
+ <p class="lede">식약처 「의약품 제조업체 데이터 완전성 평가지침」 — 기준서 반영 기한이 지난 뒤에 남은 일</p>
+ <dl class="docmeta"><div><dt>호</dt><dd>Vol.04 · 통산 제6호</dd></div><div><dt>문서번호</dt><dd>No.261021</dd></div><div><dt>발행</dt><dd>2026.10.21</dd></div><div><dt>작성</dt><dd>㈜⁠아이앤씨피(I&amp;CP)</dd></div></dl>
+</div></div>
+<div class="wrap kbody">
+ <nav class="toc" aria-label="이 글의 차례"><details open><summary class="h">이 글의 차례</summary><ol><li><a href="#h1">한눈에 보는 평가지침</a></li><li><a href="#h2">신호 1. 권고가 아니라 행정지시입니다</a></li><li><a href="#h3">신호 2. 무엇이 달라졌습니까: 일곱 줄</a></li><li><a href="#h4">신호 3. 평가항목은 두 번 묻습니다</a></li><li><a href="#h5">신호 4. 현장에서 보여 줄 여섯 가지</a></li><li><a href="#h6">현장 점검 4문항</a></li><li><a href="#h7">종합 메시지</a></li><li><a href="#english">English</a></li><li><a href="#gloss">용어 설명</a></li><li><a href="#refs">근거 문서</a></li></ol></details></nav>
+ <article class="art">
+  <div class="txt" id="iart"><p>식약처는 <b>2020년 10월</b> 「의약품 제조업체 데이터 완전성 평가지침」을 마련해 배포했습니다(공문 1). 2022년 3월의 행정지시 공문은 대상을 넓혔고, 2023년부터는 원료의약품을 포함한 모든 의약품이 대상입니다(공문 2-가). 기준서 반영 기한은 2022년에 끝났습니다(공문 2-나). 이번 호는 지침 원문을 처음부터 끝까지 읽고, 질문 하나를 남깁니다. <b>기준서에 적은 대로 일하고 있다는 것을, 기록으로 보여 줄 수 있습니까?</b></p>
+<p class="how"><b>읽는 법</b> — <b>(지침 …, p.N)</b>이 붙은 문장은 평가지침(2020.10.29) 원문에 근거한 요약입니다. <b>Ⅰ-1</b>은 완제의약품 평가항목이고, <b>2.2 9-나</b>는 분류 2.2의 9번 항목, 세부 항목 '나'를 뜻합니다. 쪽수는 문서에 인쇄된 쪽입니다. <b>(공문 …)</b>은 2022.3.23 행정지시 공문의 항 번호, <b>(붙임 1)</b>은 그 공문의 붙임입니다. 큰따옴표 안의 글자는 원문 그대로입니다. <b>i&amp;CP 견해</b>로 표시한 문장과 <b>→ i&amp;CP 제안</b> 항목은 아이앤씨피의 해석과 제안이며, 식약처의 입장이 아닙니다.</p>
+<article class="src i-src"><div class="qt"><span class="lb" data-add="1">원문</span><blockquote lang="ko">데이터 조작 적발, 식약처 제시 평가기준 미이행 시 무관용 원칙으로 행정처벌(필요시, 고발 병행)</blockquote><cite>식약처, 「의약품 제조업체 데이터 완전성(Data Integrity) 평가지침」, 2020.10.29, 4. 데이터완전성 평가방안 · 기본 방향, p.3</cite></div><div class="rd"><span class="lb" data-add="1">해석</span><p>→ 평가기준을 이행하지 않는 것이 데이터 조작 적발과 같은 문장에 놓여 있습니다.</p></div></article>
 <p>공문이 약사감시에서 우선 점검하겠다고 알린 것은 기준서 반영 여부입니다(공문 4). 그런데 지침의 평가항목은 한 번만 묻지 않습니다. 기준서에 반영했는지를 묻고, 기준서에 따라 실시하는지를 따로 묻습니다(예: 지침 Ⅰ-1 2.2 9-가·나, p.9).</p>
-<p><span class="tagx" style="margin-left:0;margin-right:4px">i&amp;CP 견해</span>기준서는 그대로 일하겠다는 회사의 약속이라고 봅니다. 아이앤씨피는 지금 필요한 일이 기준서를 다시 고치는 것이 아니라, 적은 대로 하고 있다는 기록을 갖추는 것이라고 봅니다.</p>
-
-<h2>한눈에 보는 평가지침</h2>
-<div class="facts">
- <div class="fact"><small>문서명</small><b>의약품 제조업체 데이터 완전성(Data Integrity) 평가지침</b><span>2020.10.29 · 식약처 의약품안전국 의약품품질과 (지침 표지) · 표지 포함 36쪽</span></div>
- <div class="fact"><small>목적</small><b>제조업체 평가에 적용하는 기준</b><span>의약품 제조 및 품질관리 기준(GMP)에 대한 데이터 완전성 평가지침을 마련해 의약품 제조업체 평가에 적용 (지침 1. 목적, p.2)</span></div>
- <div class="fact"><small>적용범위</small><b>원료·완제의약품의 사전 GMP 평가와 사후점검</b><span>한약(생약)제제 포함, 생물학적제제등 제외. 품목허가를 받은 자, 제조·품질검사 위·수탁자, 해외제조소 포함 (지침 3. 적용범위, p.3)</span></div>
- <div class="fact"><small>성격</small><b>행정지시</b><span>식약처가 제시한 평가기준을 4대 기준서에 반영·이행하도록 지시(2020.10월). 근거로 「약사법」 제38조·제42조 등을 적음 (지침 4. 추진 현황 및 계획, p.5)</span></div>
- <div class="fact"><small>구성</small><b>평가항목 — 완제 46개 · 원료 46개</b><span>Ⅰ-1 완제의약품 9개 분류(pp.6–20), Ⅰ-2 원료의약품 8개 분류(pp.21–35), Ⅱ 행정처분 기준(p.36). 항목 수는 연번 기준으로 i&amp;CP가 센 것</span></div>
- <div class="fact"><small>기준서 반영 기한</small><b>2022.6.30 · 2022.12.31</b><span>신약·무균의약품·의약품동등성 확보 필요 대상 완제의약품은 6.30까지, 원료의약품과 기타 완제의약품은 12.31까지 (공문 2-나). 이행하지 않으면 행정처분 (공문 5)</span></div>
-</div>
-<p style="font-size:14px;color:var(--grey)">※ 이번 호는 2020.10.29 지침과 2022.3.23 공문을 기준으로 썼습니다. 그 뒤의 개정 여부는 식약처 공지에서 확인하시기 바랍니다.</p>
-
-<h2><span class="n">1</span>신호 1 — 권고가 아니라 행정지시입니다</h2>
+<p class="i-opn"><b>i&amp;CP 견해</b>기준서는 그대로 일하겠다는 회사의 약속이라고 봅니다. 아이앤씨피는 지금 필요한 일이 기준서를 다시 고치는 것이 아니라, 적은 대로 하고 있다는 기록을 갖추는 것이라고 봅니다.</p>
+<h2 id="h1">한눈에 보는 평가지침</h2>
+<dl class="facts"><div><dt>문서명</dt><dd class="k">의약품 제조업체 데이터 완전성(Data Integrity) 평가지침</dd><dd>2020.10.29 · 식약처 의약품안전국 의약품품질과 (지침 표지) · 표지 포함 36쪽</dd></div><div><dt>목적</dt><dd class="k">제조업체 평가에 적용하는 기준</dd><dd>의약품 제조 및 품질관리 기준(GMP)에 대한 데이터 완전성 평가지침을 마련해 의약품 제조업체 평가에 적용 (지침 1. 목적, p.2)</dd></div><div><dt>적용범위</dt><dd class="k">원료·완제의약품의 사전 GMP 평가와 사후점검</dd><dd>한약(생약)제제 포함, 생물학적제제등 제외. 품목허가를 받은 자, 제조·품질검사 위·수탁자, 해외제조소 포함 (지침 3. 적용범위, p.3)</dd></div><div><dt>성격</dt><dd class="k">행정지시</dd><dd>식약처가 제시한 평가기준을 4대 기준서에 반영·이행하도록 지시(2020.10월). 근거로 「약사법」 제38조·제42조 등을 적음 (지침 4. 추진 현황 및 계획, p.5)</dd></div><div><dt>구성</dt><dd class="k">평가항목 — 완제 46개 · 원료 46개</dd><dd>Ⅰ-1 완제의약품 9개 분류(pp.6–20), Ⅰ-2 원료의약품 8개 분류(pp.21–35), Ⅱ 행정처분 기준(p.36). 항목 수는 연번 기준으로 i&amp;CP가 센 것</dd></div><div><dt>기준서 반영 기한</dt><dd class="k">2022.6.30 · 2022.12.31</dd><dd>신약·무균의약품·의약품동등성 확보 필요 대상 완제의약품은 6.30까지, 원료의약품과 기타 완제의약품은 12.31까지 (공문 2-나). 이행하지 않으면 행정처분 (공문 5)</dd></div></dl>
+<p class="i-sm">※ 이번 호는 2020.10.29 지침과 2022.3.23 공문을 기준으로 썼습니다. 그 뒤의 개정 여부는 식약처 공지에서 확인하시기 바랍니다.</p>
+<h2 id="h2"><span class="i-sig">신호 1</span>권고가 아니라 행정지시입니다</h2>
 <p>지침은 행정지시 사항을 한 문장으로 적습니다. 적용대상 품목은 평가기준을 품질관리 기준서 등 4대 기준서에 반영해 운영하라는 것입니다(지침 4. 행정지시 사항, p.5). 이행하지 않을 때의 원칙은 무관용입니다(지침 4. 기본 방향, p.3). 사전 GMP 평가에서 데이터 조작이 확인되면 반려 처리하고, 집중관리대상으로 분류해 이력을 관리한다고도 적습니다(같은 곳).</p>
 <p>처음 대상은 2021년 1월 1일 이후 허가를 신청하는 신약(신물질 원료의약품 포함)이었습니다. 2020년 10월부터 2021년 10월까지 시범사업을 한 뒤 단계적 적용범위를 확정한다고 했습니다(지침 4. 추진 현황 및 계획, p.5). 2022년 3월 23일의 공문이 그 확대입니다.</p>
-<div class="fig"><svg viewBox="0 0 360 486" role="img" aria-label="평가지침 적용 확대 일정" style="font-family:inherit">
-<line x1="24" y1="22" x2="24" y2="440" stroke="#e3e0ec" stroke-width="4"/>
-<g font-size="15" font-weight="800" fill="#685890">
+<div class="i-fig"><svg aria-label="평가지침 적용 확대 일정" role="img" viewbox="0 0 360 486">
+<line stroke="#D9DEE8" stroke-width="4" x1="24" x2="24" y1="22" y2="440"></line>
+<g fill="#3D5A8C" font-size="15" font-weight="800">
 <text x="46" y="26">2020.10.29</text><text x="46" y="94">2021.1.1 ~</text><text x="46" y="162">2022.3.23</text><text x="46" y="230">2022.6.30</text><text x="46" y="366">2022.12.31</text></g>
-<g font-size="15" font-weight="800" fill="#1f8f8f"><text x="46" y="298">2022.7.1</text><text x="46" y="434">2023년 ~</text></g>
-<g font-size="13.5" fill="#1a1a1a">
-<text x="46" y="46">평가지침 · 행정지시(2020.10월)</text><text x="46" y="64" fill="#555">평가기준을 4대 기준서에 반영·이행</text>
-<text x="46" y="114">신약 허가 신청 품목부터</text><text x="46" y="132" fill="#555">시범사업 2020.10 ~ 2021.10</text>
+<g fill="#14767E" font-size="15" font-weight="800"><text x="46" y="298">2022.7.1</text><text x="46" y="434">2023년 ~</text></g>
+<g fill="#141A2E" font-size="13.5">
+<text x="46" y="46">평가지침 · 행정지시(2020.10월)</text><text fill="#48516A" x="46" y="64">평가기준을 4대 기준서에 반영·이행</text>
+<text x="46" y="114">신약 허가 신청 품목부터</text><text fill="#48516A" x="46" y="132">시범사업 2020.10 ~ 2021.10</text>
 <text x="46" y="182">적용 대상 확대 행정지시 공문</text>
-<text x="46" y="250">기준서 반영 기한 ①</text><text x="46" y="268" fill="#555">신약 · 무균 · 동등성 확보 대상 완제</text>
-<text x="46" y="318" font-weight="800">위 완제의약품에 적용</text><text x="46" y="336" fill="#555">7월부터 약사감시에서 우선 점검</text>
-<text x="46" y="386">기준서 반영 기한 ②</text><text x="46" y="404" fill="#555">원료의약품 · 기타 완제의약품</text>
-<text x="46" y="454" font-weight="800">모든 의약품 (원료의약품 포함)</text>
+<text x="46" y="250">기준서 반영 기한 ①</text><text fill="#48516A" x="46" y="268">신약 · 무균 · 동등성 확보 대상 완제</text>
+<text font-weight="800" x="46" y="318">위 완제의약품에 적용</text><text fill="#48516A" x="46" y="336">7월부터 약사감시에서 우선 점검</text>
+<text x="46" y="386">기준서 반영 기한 ②</text><text fill="#48516A" x="46" y="404">원료의약품 · 기타 완제의약품</text>
+<text font-weight="800" x="46" y="454">모든 의약품 (원료의약품 포함)</text>
 </g>
-<g fill="#685890"><circle cx="24" cy="21" r="8"/><circle cx="24" cy="89" r="8"/><circle cx="24" cy="157" r="8"/><circle cx="24" cy="225" r="8"/><circle cx="24" cy="361" r="8"/></g>
-<g fill="#38B8B8"><circle cx="24" cy="293" r="10"/><circle cx="24" cy="429" r="10"/></g>
+<g fill="#3D5A8C"><circle cx="24" cy="21" r="8"></circle><circle cx="24" cy="89" r="8"></circle><circle cx="24" cy="157" r="8"></circle><circle cx="24" cy="225" r="8"></circle><circle cx="24" cy="361" r="8"></circle></g>
+<g fill="#3BBBBC"><circle cx="24" cy="293" r="10"></circle><circle cx="24" cy="429" r="10"></circle></g>
 </svg></div>
-<p class="cap">그림 1. 평가지침 적용 확대 일정 — 지침(표지, p.5)과 2022.3.23 공문(2~4항)의 날짜를 i&amp;CP가 정리</p>
+<p class="i-cap">그림 1. 평가지침 적용 확대 일정 — 지침(표지, p.5)과 2022.3.23 공문(2~4항)의 날짜를 i&amp;CP가 정리</p>
 <p>2022년 공문은 네 가지를 적었습니다.</p>
-<div class="flow">
- <div class="step"><h3>기준서</h3>지침 중 <b>데이터완전성 평가기준</b>에 적합하도록 품질관리기준서 등 4대 기준서에 반영한다. 기준서의 시행일은 반영일 다음 날부터다 (공문 2-나·다).</div>
- <div class="step t"><h3>허가 신청</h3>사전 GMP 평가자료 제출 대상 품목은 <b>붙임 1의 자료</b>를 낸다. 신약·무균의약품·의약품동등성 확보 필요 대상 완제의약품은 2022.7.1자, 모든 의약품(원료의약품)은 2023.1.1자 신청 품목부터다 (공문 3).</div>
- <div class="step core"><h3>약사감시</h3>2022년 7월부터 <b>정기·특별 약사감시</b> 대상 업체에서 기준서 반영 여부를 우선 점검할 예정이다 (공문 4).</div>
- <div class="step t"><h3>미이행</h3>식약처장이 지시한 사항을 준수하지 않은 것 등으로 판단해 <b>행정처분</b>한다 (공문 5).</div>
+<div class="i-flow">
+<div class="i-step"><h3>기준서</h3>지침 중 <b>데이터완전성 평가기준</b>에 적합하도록 품질관리기준서 등 4대 기준서에 반영한다. 기준서의 시행일은 반영일 다음 날부터다 (공문 2-나·다).</div>
+<div class="i-step i-t"><h3>허가 신청</h3>사전 GMP 평가자료 제출 대상 품목은 <b>붙임 1의 자료</b>를 낸다. 신약·무균의약품·의약품동등성 확보 필요 대상 완제의약품은 2022.7.1자, 모든 의약품(원료의약품)은 2023.1.1자 신청 품목부터다 (공문 3).</div>
+<div class="i-step i-core"><h3>약사감시</h3>2022년 7월부터 <b>정기·특별 약사감시</b> 대상 업체에서 기준서 반영 여부를 우선 점검할 예정이다 (공문 4).</div>
+<div class="i-step i-t"><h3>미이행</h3>식약처장이 지시한 사항을 준수하지 않은 것 등으로 판단해 <b>행정처분</b>한다 (공문 5).</div>
 </div>
 <p>지침 끝의 행정처분 기준 표는 위반사항을 나누어 적습니다. 식약처장의 지시를 이행하지 않은 경우가 한 줄이고, 1차 처분은 전 제조업무정지 15일입니다. 작성된 기준서와 지시서의 내용을 준수하지 않은 경우가 또 한 줄이고, 1차 처분은 품목제조업무정지 1개월입니다(지침 Ⅱ. 행정처분 기준, p.36). 이는 2020년 지침에 실린 기준입니다. 그 뒤의 개정 여부는 현행 법령에서 확인해야 합니다.</p>
-<p><span class="tagx" style="margin-left:0;margin-right:4px">i&amp;CP 견해</span>이 지침은 읽고 참고하는 자료가 아니라 평가와 처분에 쓰이는 기준이라고 봅니다. 기한은 모두 지났습니다. 지금 기준서에 평가기준이 빠져 있다면 그것부터 채워야 하고, 이미 넣었다면 다음 질문으로 넘어가야 한다고 봅니다.</p>
-<p class="punch"><span class="tagx" style="margin-left:0;margin-right:4px">i&amp;CP 견해</span>'반영했습니까'는 2022년의 질문. 지금의 질문은 '그대로 하고 있습니까'.</p>
-<div class="note">→ i&amp;CP 제안 · 현장에서는: 4대 기준서에서 평가기준을 반영한 조항을 표시하고, 반영일과 시행일을 한 장에 정리합니다. 이 한 장이 점검 때 가장 먼저 꺼낼 자료입니다.</div>
-
-<h2><span class="n">2</span>신호 2 — 무엇이 달라졌습니까: 일곱 줄</h2>
+<p class="i-opn"><b>i&amp;CP 견해</b>이 지침은 읽고 참고하는 자료가 아니라 평가와 처분에 쓰이는 기준이라고 봅니다. 기한은 모두 지났습니다. 지금 기준서에 평가기준이 빠져 있다면 그것부터 채워야 하고, 이미 넣었다면 다음 질문으로 넘어가야 한다고 봅니다.</p>
+<p class="i-opn i-punch"><b>i&amp;CP 견해</b>'반영했습니까'는 2022년의 질문. 지금의 질문은 '그대로 하고 있습니까'.</p>
+<p class="sg">→ i&amp;CP 제안 · 현장에서는: 4대 기준서에서 평가기준을 반영한 조항을 표시하고, 반영일과 시행일을 한 장에 정리합니다. 이 한 장이 점검 때 가장 먼저 꺼낼 자료입니다.</p>
+<h2 id="h3"><span class="i-sig">신호 2</span>무엇이 달라졌습니까: 일곱 줄</h2>
 <p>지침은 달라지는 점을 표 한 장에 담았습니다. 현행과 개선을 일곱 줄로 나란히 놓았습니다(지침 4. 평가기준 개선사항, p.4). 그 앞에 한 문장이 있습니다. 데이터 관리범위와 인정 자료를 시험과정 전반에 걸쳐 생성되는 모든 자료로 넓힌다는 것입니다(지침 4. 기본 방향, p.3).</p>
-<div class="tbl"><table class="chg"><thead><tr><th>구분</th><th>전에는</th><th>이제는</th></tr></thead><tbody>
-<tr><td>평가기준</td><td>세부 기준 없이 원칙만 제시</td><td>세부 평가기준을 제시</td></tr>
-<tr><td>평가범위·조치</td><td>시험성적서, 시험 결과값, 기초 자료(raw data, 원문 표기: 원자료)가 있으면 인정. 미흡하면 시정·계도</td><td>전체 시험과정의 근거자료(메타데이터, 점검기록 등)를 모두 보관해야 인정. 없으면 처분</td></tr>
-<tr><td>업무주체</td><td>품질(보증)부서의 책임 운영</td><td>품질(보증)부서와 <b>경영진</b>의 책임 운영</td></tr>
-<tr><td>오류기록</td><td>소명자료를 내면 인정</td><td>중간검토자와 승인자가 검토·서명한 오류기록은 소명자료를 인정하지 않음</td></tr>
-<tr><td>보증체계</td><td>데이터 완전성을 보증할 수 없는 구형 시스템(legacy system)도 운영 인정</td><td>위험평가로 관리방안을 마련해 운영할 때 인정</td></tr>
-<tr><td>보증대책</td><td>시험자 주관이 개입된 시험은 시험항목별로 결과값의 적부를 확인</td><td>제품별로 데이터 완전성 취약 시험항목을 위험평가해 보증대책을 수립</td></tr>
-<tr><td>통합관리 시스템</td><td>데이터의 생성부터 폐기까지 기준서를 준수하는지 확인</td><td>ALCOA+에 맞게 접근권한을 설정하고 타임스탬프 등으로 시간 기록의 신뢰성을 보증하는 데이터 통합관리 시스템을 구축</td></tr>
+<p class="swipe" data-add="1">표는 옆으로 밀어 볼 수 있습니다.</p><div aria-labelledby="itb1" class="tw" role="region"><table class="ctab i-tab i-c3"><caption class="sr" data-add="1" id="itb1">표: 신호 2. 무엇이 달라졌습니까: 일곱 줄</caption><thead><tr><th scope="col">구분</th><th scope="col">전에는</th><th scope="col">이제는</th></tr></thead><tbody>
+<tr><th scope="row">평가기준</th><td>세부 기준 없이 원칙만 제시</td><td>세부 평가기준을 제시</td></tr>
+<tr><th scope="row">평가범위·조치</th><td>시험성적서, 시험 결과값, 기초 자료(raw data, 원문 표기: 원자료)가 있으면 인정. 미흡하면 시정·계도</td><td>전체 시험과정의 근거자료(메타데이터, 점검기록 등)를 모두 보관해야 인정. 없으면 처분</td></tr>
+<tr><th scope="row">업무주체</th><td>품질(보증)부서의 책임 운영</td><td>품질(보증)부서와 <b>경영진</b>의 책임 운영</td></tr>
+<tr><th scope="row">오류기록</th><td>소명자료를 내면 인정</td><td>중간검토자와 승인자가 검토·서명한 오류기록은 소명자료를 인정하지 않음</td></tr>
+<tr><th scope="row">보증체계</th><td>데이터 완전성을 보증할 수 없는 구형 시스템(legacy system)도 운영 인정</td><td>위험평가로 관리방안을 마련해 운영할 때 인정</td></tr>
+<tr><th scope="row">보증대책</th><td>시험자 주관이 개입된 시험은 시험항목별로 결과값의 적부를 확인</td><td>제품별로 데이터 완전성 취약 시험항목을 위험평가해 보증대책을 수립</td></tr>
+<tr><th scope="row">통합관리 시스템</th><td>데이터의 생성부터 폐기까지 기준서를 준수하는지 확인</td><td>ALCOA+에 맞게 접근권한을 설정하고 타임스탬프 등으로 시간 기록의 신뢰성을 보증하는 데이터 통합관리 시스템을 구축</td></tr>
 </tbody></table></div>
-<p class="cap">표 1. 평가기준 개선사항 — 지침 p.4의 표를 i&amp;CP가 쉬운 말로 요약. 점검기록은 Audit Trail(관용 표기: 감사추적)</p>
-<p style="font-size:14px;color:var(--grey)">※ 오류기록 줄에 대해서는 바이오의약품 지침에 관한 질의·답변집(제1개정, 2020.12.4)이 풀이를 적고 있습니다. 점검에서 허위라고 판단되는 기록이 발견되면, 업체가 오류 기록이라고 소명자료를 내더라도 중간검토자와 승인자가 검토·서명한 경우에는 인정하지 않는다는 것입니다(「바이오의약품 제조업체 데이터 완전성 지침 관련 질의·답변」 1. 데이터완전성 평가방안 1), p.1). 대상 지침이 다르므로 참고로만 읽으시기 바랍니다.</p>
-<p><span class="tagx" style="margin-left:0;margin-right:4px">i&amp;CP 견해</span>아이앤씨피는 이 표를 세 문장으로 읽습니다. 첫째, 결과만으로는 부족하고 그 결과가 나온 과정이 남아 있어야 합니다. 둘째, 책임은 품질부서에서 끝나지 않고 경영진까지 갑니다. 셋째, 검토자와 승인자의 서명은 확인했다는 뜻이므로, 서명한 뒤에 오류였다고 설명하기는 어렵다고 봅니다.</p>
-<h3 class="sub">ALCOA+를 일상의 질문으로 <span class="tagx">i&amp;CP 설명</span></h3>
+<p class="i-cap">표 1. 평가기준 개선사항 — 지침 p.4의 표를 i&amp;CP가 쉬운 말로 요약. 점검기록은 Audit Trail(관용 표기: 감사추적)</p>
+<p class="i-sm">※ 오류기록 줄에 대해서는 바이오의약품 지침에 관한 질의·답변집(제1개정, 2020.12.4)이 풀이를 적고 있습니다. 점검에서 허위라고 판단되는 기록이 발견되면, 업체가 오류 기록이라고 소명자료를 내더라도 중간검토자와 승인자가 검토·서명한 경우에는 인정하지 않는다는 것입니다(「바이오의약품 제조업체 데이터 완전성 지침 관련 질의·답변」 1. 데이터완전성 평가방안 1), p.1). 대상 지침이 다르므로 참고로만 읽으시기 바랍니다.</p>
+<p class="i-opn"><b>i&amp;CP 견해</b>아이앤씨피는 이 표를 세 문장으로 읽습니다. 첫째, 결과만으로는 부족하고 그 결과가 나온 과정이 남아 있어야 합니다. 둘째, 책임은 품질부서에서 끝나지 않고 경영진까지 갑니다. 셋째, 검토자와 승인자의 서명은 확인했다는 뜻이므로, 서명한 뒤에 오류였다고 설명하기는 어렵다고 봅니다.</p>
+<h3>ALCOA+를 일상의 질문으로 <span class="i-tagx">i&amp;CP 설명</span></h3>
 <p>지침은 데이터 완전성 요건을 ALCOA+라고 적지만 그 뜻을 풀어 쓰지는 않습니다(지침 4. 평가기준 개선사항, p.4). ALCOA+는 ALCOA의 다섯 가지에 Complete, Consistent, Enduring, Available을 더한 것입니다(PIC/S PI 041-1 #7.4, p.15). 아래는 아이앤씨피가 이를 현장의 질문으로 바꾼 것입니다.</p>
-<div class="alc">
- <div class="al"><i>A</i><div><b>귀속성 Attributable</b><span>누가 했는지 이름이 남아 있습니까?</span></div></div>
- <div class="al"><i>L</i><div><b>가독성 Legible</b><span>몇 년 뒤에도 읽을 수 있습니까?</span></div></div>
- <div class="al"><i>C</i><div><b>동시성 Contemporaneous</b><span>일한 그 시각에 적었습니까?</span></div></div>
- <div class="al"><i>O</i><div><b>원본성 Original</b><span>처음 만들어진 기록 그대로입니까?</span></div></div>
- <div class="al"><i>A</i><div><b>정확성 Accurate</b><span>실제로 일어난 일과 같습니까?</span></div></div>
- <div class="al p"><i>+</i><div><b>완전성 Complete</b><span>빠뜨리거나 지운 것이 없습니까?</span></div></div>
- <div class="al p"><i>+</i><div><b>일관성 Consistent</b><span>시간 순서가 앞뒤로 맞습니까?</span></div></div>
- <div class="al p"><i>+</i><div><b>지속성 Enduring</b><span>보존 기간 내내 남아 있습니까?</span></div></div>
- <div class="al p"><i>+</i><div><b>가용성 Available</b><span>달라고 할 때 바로 꺼낼 수 있습니까?</span></div></div>
+<div class="i-alc">
+<div class="i-al"><i>A</i><div><b>귀속성 Attributable</b><span>누가 했는지 이름이 남아 있습니까?</span></div></div>
+<div class="i-al"><i>L</i><div><b>가독성 Legible</b><span>몇 년 뒤에도 읽을 수 있습니까?</span></div></div>
+<div class="i-al"><i>C</i><div><b>동시성 Contemporaneous</b><span>일한 그 시각에 적었습니까?</span></div></div>
+<div class="i-al"><i>O</i><div><b>원본성 Original</b><span>처음 만들어진 기록 그대로입니까?</span></div></div>
+<div class="i-al"><i>A</i><div><b>정확성 Accurate</b><span>실제로 일어난 일과 같습니까?</span></div></div>
+<div class="i-al i-plus"><i>+</i><div><b>완전성 Complete</b><span>빠뜨리거나 지운 것이 없습니까?</span></div></div>
+<div class="i-al i-plus"><i>+</i><div><b>일관성 Consistent</b><span>시간 순서가 앞뒤로 맞습니까?</span></div></div>
+<div class="i-al i-plus"><i>+</i><div><b>지속성 Enduring</b><span>보존 기간 내내 남아 있습니까?</span></div></div>
+<div class="i-al i-plus"><i>+</i><div><b>가용성 Available</b><span>달라고 할 때 바로 꺼낼 수 있습니까?</span></div></div>
 </div>
-<p class="cap">그림 2. ALCOA+ 아홉 가지를 현장의 질문으로 (i&amp;CP 작성)</p>
-<div class="note">→ i&amp;CP 제안 · 현장에서는: 기록 한 건을 골라 아홉 가지 질문을 차례로 던집니다. '예'라고 답하기 어려운 질문이 그 기록의 약한 곳입니다.</div>
-
-<h2><span class="n">3</span>신호 3 — 평가항목은 두 번 묻습니다</h2>
+<p class="i-cap">그림 2. ALCOA+ 아홉 가지를 현장의 질문으로 (i&amp;CP 작성)</p>
+<p class="sg">→ i&amp;CP 제안 · 현장에서는: 기록 한 건을 골라 아홉 가지 질문을 차례로 던집니다. '예'라고 답하기 어려운 질문이 그 기록의 약한 곳입니다.</p>
+<h2 id="h4"><span class="i-sig">신호 3</span>평가항목은 두 번 묻습니다</h2>
 <p>평가항목은 「의약품 등의 안전에 관한 규칙」 [별표 1]을 따라 아홉 분류로 나뉩니다. 품질경영, 자동화장치 등의 관리, 품질(보증)부서 책임자, 문서의 작성, 문서의 관리, 컴퓨터시스템 밸리데이션, 시험관리, 자율점검, 교육 및 훈련입니다(지침 4. 주요 평가사항, pp.4–5). 완제의약품 평가항목은 연번으로 46개이고, 그 가운데 17개가 자동화장치 등의 관리입니다(지침 Ⅰ-1, pp.6–20). 원료의약품은 여덟 분류, 46개입니다(지침 Ⅰ-2, pp.21–35).</p>
 <p>항목마다 가·나·다로 세부 항목이 붙습니다. 완제의약품에서 가·나·다를 하나씩 세면 109개입니다(i&amp;CP 집계). 여기에 이 지침의 짜임새가 있습니다. '가'는 대개 기준서에 반영했는지를 묻습니다. '나'와 '다'는 주로 기준서에 따라 실제로 하는지, 기록이 있는지를 묻습니다.</p>
-<div class="fig" style="max-width:520px"><svg viewBox="0 0 360 416" role="img" aria-label="같은 평가항목 안의 두 질문: 기준서 반영과 실시" style="font-family:inherit">
-<rect x="8" y="6" width="150" height="34" rx="8" fill="#685890"/><text x="83" y="28" text-anchor="middle" font-size="14.5" font-weight="800" fill="#fff">가. 반영했는지</text>
-<rect x="202" y="6" width="150" height="34" rx="8" fill="#1f8f8f"/><text x="277" y="28" text-anchor="middle" font-size="14.5" font-weight="800" fill="#fff">나. 그대로 하는지</text>
-<g fill="#f2f0f7" stroke="#e3e0ec"><rect x="8" y="52" width="150" height="80" rx="8"/><rect x="8" y="144" width="150" height="80" rx="8"/><rect x="8" y="236" width="150" height="80" rx="8"/><rect x="8" y="328" width="150" height="80" rx="8"/></g>
-<g fill="#e6f6f6" stroke="#38B8B8"><rect x="202" y="52" width="150" height="80" rx="8"/><rect x="202" y="144" width="150" height="80" rx="8"/><rect x="202" y="236" width="150" height="80" rx="8"/><rect x="202" y="328" width="150" height="80" rx="8"/></g>
-<g font-size="20" font-weight="900" fill="#38B8B8" text-anchor="middle"><text x="180" y="99">→</text><text x="180" y="191">→</text><text x="180" y="283">→</text><text x="180" y="375">→</text></g>
-<g font-size="13" text-anchor="middle" fill="#685890" font-weight="800">
+<div class="i-fig"><svg aria-label="같은 평가항목 안의 두 질문: 기준서 반영과 실시" role="img" viewbox="0 0 360 416">
+<rect fill="#3D5A8C" height="34" rx="8" width="150" x="8" y="6"></rect><text fill="#FFFFFF" font-size="14.5" font-weight="800" text-anchor="middle" x="83" y="28">가. 반영했는지</text>
+<rect fill="#14767E" height="34" rx="8" width="150" x="202" y="6"></rect><text fill="#FFFFFF" font-size="14.5" font-weight="800" text-anchor="middle" x="277" y="28">나. 그대로 하는지</text>
+<g fill="#F4F6FA" stroke="#D9DEE8"><rect height="80" rx="8" width="150" x="8" y="52"></rect><rect height="80" rx="8" width="150" x="8" y="144"></rect><rect height="80" rx="8" width="150" x="8" y="236"></rect><rect height="80" rx="8" width="150" x="8" y="328"></rect></g>
+<g fill="#ECF6F6" stroke="#3BBBBC"><rect height="80" rx="8" width="150" x="202" y="52"></rect><rect height="80" rx="8" width="150" x="202" y="144"></rect><rect height="80" rx="8" width="150" x="202" y="236"></rect><rect height="80" rx="8" width="150" x="202" y="328"></rect></g>
+<g fill="#3BBBBC" font-size="20" font-weight="900" text-anchor="middle"><text x="180" y="99">→</text><text x="180" y="191">→</text><text x="180" y="283">→</text><text x="180" y="375">→</text></g>
+<g fill="#3D5A8C" font-size="13" font-weight="800" text-anchor="middle">
 <text x="83" y="74">2.2 9 · p.9</text><text x="83" y="166">2.2 5 · p.8</text><text x="83" y="258">2.2 12 · p.10</text><text x="83" y="350">13. 1 · p.19</text></g>
-<g font-size="13.5" text-anchor="middle" fill="#1a1a1a">
+<g fill="#141A2E" font-size="13.5" text-anchor="middle">
 <text x="83" y="96">점검기록 정기 검토를</text><text x="83" y="115">기준서에 반영</text>
 <text x="83" y="188">백업 절차·방법을</text><text x="83" y="207">기준서에 반영</text>
 <text x="83" y="280">접근 권한 부여·관리를</text><text x="83" y="299">기준서에 반영</text>
 <text x="83" y="372">데이터 완전성</text><text x="83" y="391">자체실사를 반영</text></g>
-<g font-size="13.5" text-anchor="middle" fill="#0e4f4f" font-weight="700">
+<g fill="#0e4f4f" font-size="13.5" font-weight="700" text-anchor="middle">
 <text x="277" y="87">기준서에 따라</text><text x="277" y="106">정기 검토를 실시</text>
 <text x="277" y="179">주기를 정해</text><text x="277" y="198">백업을 실시</text>
 <text x="277" y="271">접근 권한에 따라</text><text x="277" y="290">실제로 운영</text>
 <text x="277" y="363">자체실사를</text><text x="277" y="382">주기적으로 실시</text></g>
 </svg></div>
-<p class="cap">그림 3. 같은 항목 안의 두 질문 — 지침 Ⅰ-1 평가항목의 '가'와 '나'를 i&amp;CP가 줄여서 배치</p>
+<p class="i-cap">그림 3. 같은 항목 안의 두 질문 — 지침 Ⅰ-1 평가항목의 '가'와 '나'를 i&amp;CP가 줄여서 배치</p>
 <p>2022년 공문의 붙임 1은 사전 GMP 평가 때 낼 자료를 정했습니다. 평가항목 가운데 기준서 반영 필요항목이 반영된 기준서입니다. 그 항목은 세부 항목으로 45개입니다(붙임 1의 표, 연번 1~45).</p>
-<p><span class="tagx" style="margin-left:0;margin-right:4px">i&amp;CP 견해</span>109개에서 45개를 빼면 64개가 남습니다. 아이앤씨피는 이 64개가 기준서가 아니라 현장을 봐야 답할 수 있는 질문이라고 봅니다. '가'에 답하는 데는 기준서 한 권이면 됩니다. '나'에 답하려면 그동안 쌓인 기록이 있어야 합니다.</p>
-<div class="note">→ i&amp;CP 제안 · 현장에서는: 평가항목을 표로 옮기고 세부 항목마다 답을 적습니다. '가'에는 기준서 조항 번호를, '나'와 '다'에는 기록이 있는 곳을 적습니다. 기록이 있는 곳을 적지 못한 줄이 할 일입니다.</div>
-
-<h2><span class="n">4</span>신호 4 — 현장에서 보여 줄 여섯 가지</h2>
+<p class="i-opn"><b>i&amp;CP 견해</b>109개에서 45개를 빼면 64개가 남습니다. 아이앤씨피는 이 64개가 기준서가 아니라 현장을 봐야 답할 수 있는 질문이라고 봅니다. '가'에 답하는 데는 기준서 한 권이면 됩니다. '나'에 답하려면 그동안 쌓인 기록이 있어야 합니다.</p>
+<p class="sg">→ i&amp;CP 제안 · 현장에서는: 평가항목을 표로 옮기고 세부 항목마다 답을 적습니다. '가'에는 기준서 조항 번호를, '나'와 '다'에는 기록이 있는 곳을 적습니다. 기록이 있는 곳을 적지 못한 줄이 할 일입니다.</p>
+<h2 id="h5"><span class="i-sig">신호 4</span>현장에서 보여 줄 여섯 가지</h2>
 <p>기준서만으로는 답할 수 없고 기록과 시스템으로 보여 줘야 하는 세부 항목을 여섯 묶음으로 골랐습니다. 모두 완제의약품 평가항목(지침 Ⅰ-1)의 문구를 줄인 것입니다. 원료의약품에는 같은 내용이 '5. 공정설비', '6.1 문서의 작성 및 관리', '11.1 시험관리'에 있습니다(지침 Ⅰ-2, pp.25–35).</p>
-<div class="facts">
- <div class="fact"><small>① 점검기록 검토</small><b>검토했다는 기록, 그리고 누가 검토했는지</b><span>기준서에 따라 정기적인 검토를 실시하는지, 그 검토를 해당 작업과 관련 없는 부서에서 하는지 (2.2 9-나·다, p.9). 중간검토자가 원본 데이터를 포함한 점검기록까지 검토하는지 (7.1 2-다, p.18)</span></div>
- <div class="fact"><small>② 접근 권한</small><b>권한을 만들고 바꾸고 없앤 기록</b><span>접근 권한에 따라 실제로 운영되는지, 권한의 생성·변경·삭제가 기록되는지, 시스템 관리자 권한이 품질 데이터의 직접적인 이해관계자가 아닌 사람에게 있는지 (2.2 12-나·다·라, p.10)</span></div>
- <div class="fact"><small>③ 시계</small><b>표준시계와 맞춘 시계, 시간을 고친 기록</b><span>컴퓨터 시스템의 시계를 표준시계와 동기화하는 절차와 방법을 기준서에 반영하고 관리하는지, 시간 조정 권한과 승인 절차를 관리하는지, 시간을 조정하면 기록이 남는지 (2.2 13-가·나·다, p.10)</span></div>
- <div class="fact"><small>④ 백업과 복구</small><b>백업한 기록, 복구해 본 기록</b><span>주기를 정해 백업하는지 (2.2 5-나, p.8). 백업 데이터의 완전성·정확성과 복구 능력을 확인하고 정기적으로 점검하는지 (2.2 6, pp.8–9). 복구 장치를 밸리데이션했는지 (2.2 17-나, p.11)</span></div>
- <div class="fact"><small>⑤ 정본과 메타데이터</small><b>출력물만이 아니라 전체 기록</b><span>감열지 같은 비영구적인 원본은 승인된 정본(True copy)을 보관하는지 (2.2 4-다, p.8). 스캔하거나 저장한 정본에 메타데이터 등을 같이 보관하는지 (5.2 2-나, p.15). 시험 행위를 재구성할 메타데이터를 모두 보관하는지 (7.1 7-나, p.19)</span></div>
- <div class="fact"><small>⑥ 구형 시스템</small><b>점검기록을 대신할 방법, 그리고 그 검증</b><span>점검기록이 생성되지 않는 구형 시스템은 데이터의 생성·변경·삭제를 추적할 대안을 기준서에 마련했는지, 그 대안이 점검기록과 동등한 효과임을 검증한 보고서가 있는지 (2.2 8-나·다, p.9)</span></div>
-</div>
+<dl class="facts"><div><dt>① 점검기록 검토</dt><dd class="k">검토했다는 기록, 그리고 누가 검토했는지</dd><dd>기준서에 따라 정기적인 검토를 실시하는지, 그 검토를 해당 작업과 관련 없는 부서에서 하는지 (2.2 9-나·다, p.9). 중간검토자가 원본 데이터를 포함한 점검기록까지 검토하는지 (7.1 2-다, p.18)</dd></div><div><dt>② 접근 권한</dt><dd class="k">권한을 만들고 바꾸고 없앤 기록</dd><dd>접근 권한에 따라 실제로 운영되는지, 권한의 생성·변경·삭제가 기록되는지, 시스템 관리자 권한이 품질 데이터의 직접적인 이해관계자가 아닌 사람에게 있는지 (2.2 12-나·다·라, p.10)</dd></div><div><dt>③ 시계</dt><dd class="k">표준시계와 맞춘 시계, 시간을 고친 기록</dd><dd>컴퓨터 시스템의 시계를 표준시계와 동기화하는 절차와 방법을 기준서에 반영하고 관리하는지, 시간 조정 권한과 승인 절차를 관리하는지, 시간을 조정하면 기록이 남는지 (2.2 13-가·나·다, p.10)</dd></div><div><dt>④ 백업과 복구</dt><dd class="k">백업한 기록, 복구해 본 기록</dd><dd>주기를 정해 백업하는지 (2.2 5-나, p.8). 백업 데이터의 완전성·정확성과 복구 능력을 확인하고 정기적으로 점검하는지 (2.2 6, pp.8–9). 복구 장치를 밸리데이션했는지 (2.2 17-나, p.11)</dd></div><div><dt>⑤ 정본과 메타데이터</dt><dd class="k">출력물만이 아니라 전체 기록</dd><dd>감열지 같은 비영구적인 원본은 승인된 정본(True copy)을 보관하는지 (2.2 4-다, p.8). 스캔하거나 저장한 정본에 메타데이터 등을 같이 보관하는지 (5.2 2-나, p.15). 시험 행위를 재구성할 메타데이터를 모두 보관하는지 (7.1 7-나, p.19)</dd></div><div><dt>⑥ 구형 시스템</dt><dd class="k">점검기록을 대신할 방법, 그리고 그 검증</dd><dd>점검기록이 생성되지 않는 구형 시스템은 데이터의 생성·변경·삭제를 추적할 대안을 기준서에 마련했는지, 그 대안이 점검기록과 동등한 효과임을 검증한 보고서가 있는지 (2.2 8-나·다, p.9)</dd></div></dl>
 <p>경영진에 관한 항목도 있습니다. 경영진 책임 아래 데이터 완전성을 관리하는 전담 조직을 구성했는지(1의2 1-나, p.6), 데이터 완전성 조치사항을 경영진에게 보고했는지(13. 2-나, p.20)를 묻습니다. 지침은 점검 대상 자료를 품목별 지침 적용일 이후 작성되는 자료로 한정합니다(지침 4. 추진 현황 및 계획, p.5).</p>
-<p><span class="tagx" style="margin-left:0;margin-right:4px">i&amp;CP 견해</span>여섯 가지의 공통점은 절차가 있는지가 아니라 <b>했다는 기록이 있는지</b>를 묻는 것이라고 봅니다. 기준서를 더 두껍게 만드는 것으로는 채워지지 않습니다. 품질부서 혼자 할 수 있는 일도 아닙니다. 경영진이 정기적으로 보고받고, 사람과 시간을 배정해야 한다고 봅니다.</p>
-<div class="note">→ i&amp;CP 제안 · 현장에서는: 시스템 하나와 지난달 시험 한 건을 고릅니다. 여섯 가지를 그 자리에서 꺼내 봅니다. 꺼내지 못한 것을 모아 경영진에게 보고합니다. 그것이 다음 달의 과제입니다.</div>
-
-<h2>현장 점검 4문항 <span class="tagx">i&amp;CP 제안</span></h2>
-<div class="widget"><p class="hint">지금 '예'라고 답할 수 있는 항목을 눌러 보십시오.</p>
-<div class="chk" id="chk">
-<button type="button" class="ck" aria-pressed="false"><i></i><span>4대 기준서에서 평가기준을 반영한 조항과 그 반영일·시행일을 한 장으로 보여 줄 수 있다.</span></button>
-<button type="button" class="ck" aria-pressed="false"><i></i><span>지난달 시험 한 건을 골라, 성적서에서 메타데이터와 점검기록을 포함한 근거자료까지 그 자리에서 거슬러 올라갈 수 있다.</span></button>
-<button type="button" class="ck" aria-pressed="false"><i></i><span>평가항목의 세부 항목마다 '가'에는 기준서 조항을, '나'와 '다'에는 기록이 있는 곳을 적은 표가 있다.</span></button>
-<button type="button" class="ck" aria-pressed="false"><i></i><span>점검기록을 정기적으로 검토한 기록이 있고, 그 검토는 해당 작업과 관련 없는 부서가 했다.</span></button>
-</div>
-<div class="story" id="res">항목을 선택하면 결과가 표시됩니다.</div></div>
-
-<h2>종합 메시지</h2>
-<p><span class="tagx" style="margin-left:0;margin-right:4px">i&amp;CP 견해</span>평가지침은 2020년에 나왔고, 기준서 반영 기한은 2022년에 끝났습니다. 지침은 처음부터 두 가지를 물었습니다. 기준서에 넣었는지, 그리고 넣은 대로 하는지. 지금 준비할 것은 새 문서가 아니라 그동안 적은 대로 해 왔다는 기록이라고 봅니다. 기록이 없다면 오늘부터 남기면 됩니다. 다만 그 시작을 더 미룰 이유는 없다고 봅니다.</p>
-<div class="ban">기준서는 약속, 기록은 증거</div>
-<div class="q"><p>여러분의 현장은 기준서에 적은 대로 일하고 있다는 것을, 오늘 기록으로 보여 줄 수 있습니까?</p></div>
-<p style="color:var(--grey);font-size:14px">의견과 문의: jmkim@incpcorp.com</p>
-
-<section id="english" class="en">
-<div class="enk">ENGLISH</div>
-<h2 style="margin-top:8px">It is in your SOPs. Can you show it on the floor?</h2>
+<p class="i-opn"><b>i&amp;CP 견해</b>여섯 가지의 공통점은 절차가 있는지가 아니라 <b>했다는 기록이 있는지</b>를 묻는 것이라고 봅니다. 기준서를 더 두껍게 만드는 것으로는 채워지지 않습니다. 품질부서 혼자 할 수 있는 일도 아닙니다. 경영진이 정기적으로 보고받고, 사람과 시간을 배정해야 한다고 봅니다.</p>
+<p class="sg">→ i&amp;CP 제안 · 현장에서는: 시스템 하나와 지난달 시험 한 건을 고릅니다. 여섯 가지를 그 자리에서 꺼내 봅니다. 꺼내지 못한 것을 모아 경영진에게 보고합니다. 그것이 다음 달의 과제입니다.</p>
+<h2 id="h6">현장 점검 4문항 <span class="i-tagx">i&amp;CP 제안</span></h2>
+<p class="i-hint" id="ckh">지금 '예'라고 답할 수 있는 항목을 눌러 보십시오.</p><noscript><p class="i-sm">지금 브라우저에서는 스크립트가 꺼져 있어, 눌렀을 때 나오는 답과 설명이 보이지 않습니다.</p></noscript><div aria-labelledby="ckh" class="cks" id="cks" role="group"><button aria-pressed="false" type="button">4대 기준서에서 평가기준을 반영한 조항과 그 반영일·시행일을 한 장으로 보여 줄 수 있다.</button><button aria-pressed="false" type="button">지난달 시험 한 건을 골라, 성적서에서 메타데이터와 점검기록을 포함한 근거자료까지 그 자리에서 거슬러 올라갈 수 있다.</button><button aria-pressed="false" type="button">평가항목의 세부 항목마다 '가'에는 기준서 조항을, '나'와 '다'에는 기록이 있는 곳을 적은 표가 있다.</button><button aria-pressed="false" type="button">점검기록을 정기적으로 검토한 기록이 있고, 그 검토는 해당 작업과 관련 없는 부서가 했다.</button></div><p class="cnt i-res" id="ckres" role="status">항목을 선택하면 결과가 표시됩니다.</p>
+<h2 id="h7">종합 메시지</h2>
+<p class="i-opn"><b>i&amp;CP 견해</b>평가지침은 2020년에 나왔고, 기준서 반영 기한은 2022년에 끝났습니다. 지침은 처음부터 두 가지를 물었습니다. 기준서에 넣었는지, 그리고 넣은 대로 하는지. 지금 준비할 것은 새 문서가 아니라 그동안 적은 대로 해 왔다는 기록이라고 봅니다. 기록이 없다면 오늘부터 남기면 됩니다. 다만 그 시작을 더 미룰 이유는 없다고 봅니다.</p>
+<div class="i-ban">기준서는 약속, 기록은 증거</div>
+<div class="i-q"><p>여러분의 현장은 기준서에 적은 대로 일하고 있다는 것을, 오늘 기록으로 보여 줄 수 있습니까?</p></div>
+<p class="i-sm">의견과 문의: jmkim@incpcorp.com</p>
+<section class="i-en" lang="en">
+<p class="i-enk">ENGLISH</p>
+<h2 id="english">It is in your SOPs. Can you show it on the floor?</h2>
 <p>Korea's Ministry of Food and Drug Safety (MFDS) issued its Data Integrity Assessment Guideline for Drug Manufacturers in October 2020 (guideline dated 29 October 2020). An official letter of 23 March 2022 extended it to all drugs, including active pharmaceutical ingredients, from 2023, and set deadlines of 30 June and 31 December 2022 for reflecting the assessment criteria in each company's four GMP standard documents (letter, item 2). The deadlines have passed. In i&amp;CP's view, the question now is not whether the text is in your documents, but whether your records show that you work the way the documents say.</p>
-<p style="font-size:14.5px;color:#555">Statements marked "guideline" summarize the MFDS guideline of 29 October 2020, with page numbers as printed. "Letter" means the MFDS administrative order letter of 23 March 2022, and "Attachment 1" its first attachment. Interpretation and the "On the floor" items are i&amp;CP's view, not the position of MFDS. English document names and terms are i&amp;CP's translation.</p>
-<h3 class="sub">Signal 1 · An administrative order, not a recommendation</h3>
+<p class="i-sm">Statements marked "guideline" summarize the MFDS guideline of 29 October 2020, with page numbers as printed. "Letter" means the MFDS administrative order letter of 23 March 2022, and "Attachment 1" its first attachment. Interpretation and the "On the floor" items are i&amp;CP's view, not the position of MFDS. English document names and terms are i&amp;CP's translation.</p>
+<h3>Signal 1 · An administrative order, not a recommendation</h3>
 <p>The guideline states an administrative order: reflect the assessment criteria in the four standard documents and operate accordingly (guideline 4, p.5). Where data manipulation is found or the criteria are not implemented, it states administrative penalties under a zero-tolerance principle, with a criminal complaint where necessary. If manipulation is confirmed in a pre-approval GMP assessment, the application is returned (guideline 4, p.3). The first scope was new drugs filed on or after 1 January 2021, with a pilot from October 2020 to October 2021 (guideline 4, p.5). The 2022 letter extended it to finished products (new drugs, sterile products, products requiring equivalence) from 1 July 2022 and to all drugs from 2023. It said inspections from July 2022 would check first whether the criteria are reflected in the documents, and that non-compliance would lead to administrative action (letter, items 2 to 5). The guideline's table of administrative dispositions lists failure to follow an MFDS order and failure to follow one's own written standards as separate violations (guideline II, p.36). That table is the one printed in the 2020 guideline; check current law for later changes.</p>
-<div class="note">→ On the floor (i&amp;CP suggestion): mark the clauses in your four standard documents that reflect the criteria, and put the revision and effective dates on one page.</div>
-<h3 class="sub">Signal 2 · What changed, in seven rows</h3>
+<p class="sg">→ On the floor (i&amp;CP suggestion): mark the clauses in your four standard documents that reflect the criteria, and put the revision and effective dates on one page.</p>
+<h3>Signal 2 · What changed, in seven rows</h3>
 <p>One table sets the previous practice beside the new one in seven rows (guideline 4, p.4). Detailed criteria replace principles. A result is accepted only when all supporting data from the whole test process, such as metadata and audit trails, are kept. Responsibility extends from the quality unit to management. An error record that a reviewer and an approver have reviewed and signed is not accepted on later explanation. A legacy system is accepted when it is operated under controls based on risk assessment. Test items vulnerable in data integrity call for risk assessment and safeguards. Systems are expected to set access rights and assure reliable time records, such as time stamps, in line with ALCOA+. The scope of data management is extended to all data generated throughout testing (guideline 4, p.3). As a plain-language aid, i&amp;CP restates ALCOA+ (PIC/S PI 041-1 #7.4, p.15) as nine everyday questions, from "Is the person's name on it?" to "Can you retrieve it when asked?".</p>
-<div class="note">→ On the floor (i&amp;CP suggestion): pick one record and ask the nine questions in order. The question you cannot answer with a yes is where that record is weak.</div>
-<h3 class="sub">Signal 3 · Each item asks twice</h3>
+<p class="sg">→ On the floor (i&amp;CP suggestion): pick one record and ask the nine questions in order. The question you cannot answer with a yes is where that record is weak.</p>
+<h3>Signal 3 · Each item asks twice</h3>
 <p>The assessment items follow the structure of the GMP rule: nine groups and 46 numbered items for finished products (guideline I-1, pp.6–20), eight groups and 46 items for active pharmaceutical ingredients (guideline I-2, pp.21–35). Under the 46 finished-product items, i&amp;CP counts 109 sub-items. In most items, the first sub-item asks whether a control is written into the standard documents, and the following ones mainly ask whether it is actually done and recorded. Examples are audit trail review (2.2 item 9, p.9), backup (2.2 item 5, p.8), access rights (2.2 item 12, p.10) and self-inspection (13 item 1, p.19). Attachment 1 of the 2022 letter lists 45 sub-items to be reflected in the documents. In i&amp;CP's view, the other 64 can only be answered on the floor.</p>
-<div class="note">→ On the floor (i&amp;CP suggestion): put the items in a table. For each sub-item about documents, write your clause number. For each sub-item about practice, write where the record is. The rows where you cannot name a record are your to-do list.</div>
-<h3 class="sub">Signal 4 · Six things to show on the floor</h3>
+<p class="sg">→ On the floor (i&amp;CP suggestion): put the items in a table. For each sub-item about documents, write your clause number. For each sub-item about practice, write where the record is. The rows where you cannot name a record are your to-do list.</p>
+<h3>Signal 4 · Six things to show on the floor</h3>
 <p>Examples from the finished-product items: (1) periodic audit trail review, performed by a department not related to the work (2.2 item 9, p.9); (2) records of creating, changing and deleting access rights, with system administrator rights held by someone with no direct interest in the quality data (2.2 item 12, p.10); (3) system clocks synchronized with a standard clock, and a record of any time adjustment (2.2 item 13, p.10); (4) scheduled backups and verified recovery (2.2 items 5, 6 and 17, pp.8–11); (5) approved true copies for non-permanent originals such as thermal paper, and metadata kept with scanned copies (2.2 item 4, p.8; 5.2 item 2, p.15); (6) for legacy systems that generate no audit trail, an alternative way of tracing and a report verifying that it is equivalent (2.2 item 8, p.9). Inspection covers records created after the date the guideline applies to each product (guideline 4, p.5). In i&amp;CP's view, all six ask not whether a procedure exists but whether there is a record that it was followed, and closing the gap needs management to receive regular reports and assign people and time.</p>
-<div class="note">→ On the floor (i&amp;CP suggestion): choose one system and one test from last month, and retrieve the six on the spot. Report what you could not retrieve to management.</div>
-<h3 class="sub">Overall message</h3>
+<p class="sg">→ On the floor (i&amp;CP suggestion): choose one system and one test from last month, and retrieve the six on the spot. Report what you could not retrieve to management.</p>
+<h3>Overall message</h3>
 <p>The guideline dates from 2020 and the document deadlines from 2022. From the start it asked two things: is it in your documents, and do you work that way. In i&amp;CP's view, what to prepare now is not a new document but the records showing you have worked as written. If the records are not there, start keeping them today.</p>
-<p class="punch">Standard documents are a promise. Records are the evidence.</p>
-<div class="q" style="margin-top:16px"><p>Can your site show today, with records, that it works the way its documents say?</p></div>
+<p class="i-punch">Standard documents are a promise. Records are the evidence.</p>
+<div class="i-q"><p>Can your site show today, with records, that it works the way its documents say?</p></div>
 </section>
-
-<div class="src"><h4>용어 설명</h4><ul>
+<h2 id="gloss">용어 설명</h2><ul class="i-gl">
 <li><b>데이터 완전성</b>(Data Integrity) — 지침의 표기. 이번 호에서는 데이터가 전주기에 걸쳐 빠짐없고 일관되며 정확하게 유지되는 것을 가리키는 말로 씀(i&amp;CP 설명)</li>
 <li><b>4대 기준서</b> — 지침과 공문의 표현(품질관리기준서 등 4대 기준서). 지침의 행정처분 기준 표는 제품표준서, 제조관리기준서, 제조위생관리기준서, 품질관리기준서를 듦(p.36)</li>
 <li><b>사전 GMP 평가</b> — 지침과 공문의 표현. 허가(신고)·등록을 신청하는 품목이 평가자료를 내고 받는 GMP 평가(공문 3)</li>
@@ -267,17 +522,241 @@ h3.sub{font-size:17px;margin:30px 0 8px;color:var(--deep)}
 <li><b>정본</b>(True copy) — 지침의 표기. 감열지 같은 비영구적인 원본, 스캔하거나 저장한 기록에 쓰임(pp.8, 15)</li>
 <li><b>구형 시스템</b>(legacy system) — 지침의 표기. 평가항목에서는 점검기록이 생성되지 않는 시스템을 가리킴(p.9)</li>
 <li><b>ALCOA+</b> — 귀속성·가독성·동시성·원본성·정확성(ALCOA)에 완전성·일관성·지속성·가용성을 더한 데이터 완전성 원칙. 국문 표기는 i&amp;CP가 쓰는 표기</li>
-</ul>
-<h4 style="margin-top:16px">근거 문서</h4><ul>
+</ul><h2 id="refs">근거 문서</h2><ul class="refs">
 <li>식약처 의약품안전국 의약품품질과, 「의약품 제조업체 데이터 완전성(Data Integrity) 평가지침」, 2020.10.29</li>
 <li>식약처, 공문 「'의약품 제조업체 데이터 완전성 평가지침' 관련 행정지시」, 의약품품질과-1220, 2022.3.23 — 붙임 1 「품목별 사전 GMP 평가 시 데이터완전성 평가 제출자료」, 붙임 2 평가지침</li>
 <li>「바이오의약품 제조업체 데이터 완전성 지침 관련 질의·답변」 제1개정, 2020.12.4 — 보조 참고(대상은 바이오의약품 지침)</li>
 <li>PIC/S, <i>PI 041-1 Good Practices for Data Management and Integrity in Regulated GMP/GDP Environments</i> (2021.7.1) — ALCOA+의 구성(#7.4, p.15)</li>
-</ul><p>※ 근거 표시가 붙은 서술은 식약처 「의약품 제조업체 데이터 완전성 평가지침」(2020.10.29)과 2022.3.23 행정지시 공문·붙임 1의 원문에 근거한 i&amp;CP의 요약입니다. 쪽수는 문서에 인쇄된 쪽 기준입니다. 표 1과 그림은 원문의 내용을 i&amp;CP가 다시 구성한 것이고, 항목 수는 i&amp;CP가 센 것입니다(46개는 연번, 109개는 가·나·다 세부 항목 기준). 행정처분 기준은 2020년 지침에 실린 것이므로 현행 법령을 확인하시기 바랍니다. 본문은 점검기록, 기초 자료 등 i&amp;CP가 쓰는 식약처 기준 용어로 적었으며, 원문 표기가 다른 곳은 한 번 함께 적었습니다. ALCOA+ 질문, 'i&amp;CP 견해'·'i&amp;CP 제안', 현장 점검 4문항은 i&amp;CP의 해석과 제안이며 식약처의 입장이 아닙니다. PIC/S PI 041-1은 ALCOA+ 구성의 출처로만 썼습니다. 영문 섹션의 문서명과 용어는 i&amp;CP의 번역입니다. 실제 적용에는 지침 원문과 식약처의 최신 공지를 확인하시기 바랍니다.</p></div>
+</ul><p class="ainote">※ 근거 표시가 붙은 서술은 식약처 「의약품 제조업체 데이터 완전성 평가지침」(2020.10.29)과 2022.3.23 행정지시 공문·붙임 1의 원문에 근거한 i&amp;CP의 요약입니다. 쪽수는 문서에 인쇄된 쪽 기준입니다. 표 1과 그림은 원문의 내용을 i&amp;CP가 다시 구성한 것이고, 항목 수는 i&amp;CP가 센 것입니다(46개는 연번, 109개는 가·나·다 세부 항목 기준). 행정처분 기준은 2020년 지침에 실린 것이므로 현행 법령을 확인하시기 바랍니다. 본문은 점검기록, 기초 자료 등 i&amp;CP가 쓰는 식약처 기준 용어로 적었으며, 원문 표기가 다른 곳은 한 번 함께 적었습니다. ALCOA+ 질문, 'i&amp;CP 견해'·'i&amp;CP 제안', 현장 점검 4문항은 i&amp;CP의 해석과 제안이며 식약처의 입장이 아닙니다. PIC/S PI 041-1은 ALCOA+ 구성의 출처로만 썼습니다. 영문 섹션의 문서명과 용어는 i&amp;CP의 번역입니다. 실제 적용에는 지침 원문과 식약처의 최신 공지를 확인하시기 바랍니다.</p></div>
+  <p class="cap cpy">ⓒ 2026 아이앤씨피(I&amp;CP) · 무단 전재·복제 금지</p><section class="rel" aria-labelledby="relh"><div class="rel-h"><h2 id="relh">이 글과 이어지는 서비스</h2><p>서비스와 문의는 ㈜⁠아이앤씨피 홈페이지에서 열립니다</p></div><ul><li><a class="ext" href="https://www.incpcorp.com/business/data-integrity" target="_blank" rel="noopener"><span>데이터 완전성 진단·개선</span><span>데이터 생성부터 보관까지 전 과정 점검, 데이터 관리체계 구축</span></a></li><li><a class="ext" href="https://www.incpcorp.com/business/system-establish" target="_blank" rel="noopener"><span>문서 체계 정립</span><span>표준, 정책서, 표준작업지침서(SOP) 개발</span></a></li><li><a href="know/di/"><span>지식: 데이터 완전성(Data Integrity)이란</span><span>기관별 정의와 해석, 근거 문서</span></a></li></ul><div class="acts"><a class="btn pri ext" href="https://www.incpcorp.com/contact" target="_blank" rel="noopener">컨설팅 문의</a><a class="btn ln ext" href="https://www.incpcorp.com/academy/inquiry" target="_blank" rel="noopener">교육·출강 문의</a></div></section>
+  <nav class="pn" aria-label="이전 호와 다음 호"><a href="2026-09-pi-006-4.html"><span class="l">← 이전 호 · Vol.03 · 통산 제5호</span><span class="t">지난 OQ 보고서, 지금 기초 자료(Raw Data)를 꺼낼 수 있습니까?</span></a><a class="tl" href="./#issues">목록</a><a href="2026-10-regulatory-watch.html"><span class="l">다음 호 → · Vol.05 · 통산 제7호</span><span class="t">개정판을 기다리는 동안, 지적은 2011년판으로 나왔습니다</span></a></nav>
+ </article>
+</div>
 </main>
-<footer class="wrap"><span>ⓒ 2026 아이앤씨피(I&amp;CP) · 무단 전재·복제 금지</span><b>i&amp;CP · Integrity &amp; Compliance</b></footer>
+<footer class="ft ink"><div class="wrap">
+ <span class="badge"><img src="data:image/png;base64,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" alt="I&amp;CP 아이앤씨피" width="300" height="167"></span>
+ <div><p>DI Forum · Data Integrity Forum</p><p>Operated by ㈜⁠아이앤씨피 (I&amp;CP Co., Ltd.)</p><p>incp@diforum.org</p><p>ⓒ 2026 아이앤씨피(I&amp;CP)</p></div>
+ <div id="connect"><h2>채널</h2><ul>
+  <li><a class="ext" href="https://www.facebook.com/incpcorp" target="_blank" rel="noopener">Facebook</a></li>
+  <li><a class="ext" href="https://www.linkedin.com/company/incpcorp" target="_blank" rel="noopener">LinkedIn</a></li>
+  <li><a class="ext" href="https://www.instagram.com/incpcorp" target="_blank" rel="noopener">Instagram</a></li>
+  <li><a class="ext" href="https://www.youtube.com/@incpcorp" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+ <div><h2>안내</h2><ul>
+  <li><a href="privacy.html">개인정보 처리방침</a></li>
+  <li><a href="rss.xml">RSS</a></li>
+  <li><a class="ext" href="https://www.incpcorp.com/" target="_blank" rel="noopener">㈜⁠아이앤씨피 홈페이지</a></li>
+  <li><a class="ext" href="https://www.incpcorp.com/contact" target="_blank" rel="noopener">컨설팅 문의</a></li></ul></div>
+</div></footer>
+<script>window.ISS={"checks": ["네 항목 모두 비어 있다면, 기준서 반영 여부부터 다시 확인할 때입니다. 1번부터 시작하십시오.", "한 가지는 보여 줄 수 있습니다. 나머지 세 가지가 먼저 확인할 곳입니다.", "절반입니다. 표시하지 못한 항목에 담당자와 기한을 붙이는 것이 다음 단계입니다.", "거의 다 왔습니다. 남은 한 항목이 가장 약한 곳입니다.", "네 가지 모두 보여 줄 수 있다면, 기준서와 현장이 같은 말을 하고 있는 것입니다. 기록이 있는 곳을 한 장에 정리해 두십시오."]};</script>
 <script>
-const ck=[...document.querySelectorAll('.ck')],res=document.getElementById('res');
-const M=["네 항목 모두 비어 있다면, 기준서 반영 여부부터 다시 확인할 때입니다. 1번부터 시작하십시오.", "한 가지는 보여 줄 수 있습니다. 나머지 세 가지가 먼저 확인할 곳입니다.", "절반입니다. 표시하지 못한 항목에 담당자와 기한을 붙이는 것이 다음 단계입니다.", "거의 다 왔습니다. 남은 한 항목이 가장 약한 곳입니다.", "네 가지 모두 보여 줄 수 있다면, 기준서와 현장이 같은 말을 하고 있는 것입니다. 기록이 있는 곳을 한 장에 정리해 두십시오."];
-ck.forEach(b=>b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.classList.toggle('on',on);const n=ck.filter(x=>x.classList.contains('on')).length;res.innerHTML='<b>'+n+' / 4</b><br>'+M[n]});
-</script><div class="dif-nav-b" style="border-top:1px solid #e3e0ec;background:#faf9fc;font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo','Noto Sans KR',sans-serif"><div style="max-width:760px;margin:0 auto;padding:18px 20px 28px;display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:1.5"><a href="2026-09-pi-006-4.html" style="color:#685890;font-weight:700;text-decoration:none;text-align:left">← 이전 호<br><span style="font-weight:400;color:#8b8b93;font-size:12px">Vol.03 · 통산 제5호 · No.260930</span></a><a href="index.html" style="color:#38B8B8;font-weight:800;text-decoration:none;align-self:center">목록</a><a href="2026-10-regulatory-watch.html" style="color:#685890;font-weight:700;text-decoration:none;text-align:right">다음 호 →<br><span style="font-weight:400;color:#8b8b93;font-size:12px">Vol.05 · 통산 제7호 · No.261022</span></a></div></div></body></html>
+(()=>{'use strict';
+const D=document,R=D.documentElement,$=(s,r)=>(r||D).querySelector(s),$$=(s,r)=>[...(r||D).querySelectorAll(s)];
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ymd=no=>'20'+no.slice(0,2)+'.'+no.slice(2,4)+'.'+no.slice(4,6);
+const calm=matchMedia('(prefers-reduced-motion:reduce)'),wide=matchMedia('(min-width:981px)');
+/* 사이트 첫 폴더. 새 화면에는 <html data-root>에 적혀 있고, 관리 시스템이 만드는 DI 동향 화면에는 없어 이 파일의 주소에서 구한다 */
+const SELF=(D.currentScript&&D.currentScript.src)||'',ROOT=R.dataset.root!==undefined?R.dataset.root:SELF.replace(/assets\/df\.js.*$/,'');
+R.classList.add('js');
+
+/* DI 동향 화면은 구글 Apps Script가 예전 틀로 만든다. 머리글과 바닥글을 새 것으로 바꾼다 */
+(function(){
+ const bar=$('.dif-bar'),F=window.DF_FRAME;if(!bar||!F)return;
+ /* 브라우저에 예전 스타일이 남아 있으면 새 것을 받아 온다 */
+ if(!getComputedStyle(R).getPropertyValue('--df').trim()){const l=D.createElement('link');l.rel='stylesheet';l.href=ROOT+'assets/site.css?v='+F.v;D.head.append(l)}
+ const put=(el,h)=>{const t=D.createElement('template');t.innerHTML=h.split('{R}').join(ROOT);el.replaceWith(t.content)};
+ put(bar,F.hd);const ft=$('footer.site'),m=$('main'),hp=$('header.phero');if(ft)put(ft,F.ft);
+ /* 큰 제목이 든 화면 머리(header.phero)까지 본문 자리(main)에 넣는다. 「본문으로 건너뛰기」를 누르면 제목부터 읽힌다 */
+ if(m&&hp&&hp.nextElementSibling===m){const a=D.createElement('main'),p=D.createElement('div'),w=D.createElement('div');
+  a.id='main';a.tabIndex=-1;p.className=hp.className;p.append(...hp.childNodes);w.className='wrap pbody';w.append(...m.childNodes);hp.replaceWith(a);m.remove();a.append(p,w);
+  /* 동향 글의 소제목은 h3로만 적혀 있다. 큰 제목 바로 아래 단계로 읽히게 한다 */
+  if(!$('h2',w))$$('h3',w).forEach(h=>h.setAttribute('aria-level','2'))}
+ else if(m){m.id=m.id||'main';m.tabIndex=-1}
+ const ph=$('.phero .kick');if(ph){const p=D.createElement('p');p.className='crumb';p.innerHTML=`<a href="${esc(ROOT||'./')}">DI Forum</a> / `+(/^No\./.test(ph.textContent.split('·').pop().trim())?`<a href="${esc(ROOT)}update/">DI 동향</a> / ${esc(ph.textContent.split('·').pop().trim())}`:'DI 동향');ph.before(p)}
+})();
+
+/* 새 창으로 열리는 링크를 낭독기에도 알린다 */
+function extMark(root){$$('a.ext:not([data-e]),a[target=_blank]:not([data-e])',root).forEach(a=>{a.dataset.e='1';if(/→\s*$/.test(a.textContent))a.classList.add('noar');a.insertAdjacentHTML('beforeend','<span class="sr">(새 창)</span>')})}
+
+/* 메뉴(좁은 화면) */
+const gnav=$('#gnav'),mbtn=$('#mbtn');
+if(gnav&&mbtn){
+ const menu=(o,back)=>{gnav.classList.toggle('open',o);mbtn.setAttribute('aria-expanded',String(o));if(back)mbtn.focus()};
+ mbtn.onclick=()=>menu(!gnav.classList.contains('open'));
+ gnav.addEventListener('click',()=>menu(false));
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&gnav.classList.contains('open')){e.preventDefault();menu(false,true)}});
+ addEventListener('click',e=>{if(gnav.classList.contains('open')&&!e.target.closest('#gnav,#mbtn'))menu(false)})}
+
+/* 맨 위로 */
+(function(){const b=D.createElement('button');b.className='top';b.type='button';b.textContent='맨 위로';D.body.append(b);
+ const f=()=>b.classList.toggle('on',scrollY>900);addEventListener('scroll',f,{passive:true});f();
+ b.onclick=()=>{const h=$('#main h1')||$('h1')||$('#main');scrollTo(0,0);if(h){if(!h.hasAttribute('tabindex'))h.tabIndex=-1;h.focus({preventScroll:true})}}})();
+
+/* 차례는 넓은 화면에서 늘 펴 두고, 좁은 화면에서는 접어 둔다. 넓은 화면으로 갔다가 돌아오면 펴 두었던 것은 편 채로 둔다 */
+function tocFit(){$$('.toc details').forEach(d=>{d.open=wide.matches;$('summary',d).tabIndex=wide.matches?-1:0})}
+wide.addEventListener('change',()=>{const l=$$('.toc details');if(wide.matches)l.forEach(d=>d.dataset.n=d.open?'1':'');tocFit();if(!wide.matches)l.forEach(d=>{d.open=d.dataset.n==='1'})});
+D.addEventListener('click',e=>{const a=e.target.closest('.toc a');if(a&&!wide.matches)a.closest('details').open=false;
+ if(wide.matches&&e.target.closest('.toc summary'))e.preventDefault()});
+
+/* 표가 칸보다 넓을 때만 「옆으로 밀어」 안내를 보인다 */
+function swFit(){$$('.tw').forEach(w=>{if(!w.clientWidth)return;const o=w.scrollWidth>w.clientWidth+1,p=w.previousElementSibling;if(p&&p.classList.contains('swipe'))p.hidden=!o;if(o)w.tabIndex=0;else w.removeAttribute('tabindex')})}
+addEventListener('resize',swFit);D.addEventListener('toggle',swFit,true);
+
+/* 지금 읽는 곳: 화면 위에서 3분의 1 지점을 지난 마지막 제목. 링크로 옮겨 온 자리는 다시 스크롤할 때까지 그 링크를 가리킨다 */
+const SP=[];let spHold=null,spTick=0,spT=0,spW=innerWidth;
+const spSet=()=>{clearTimeout(spT);spT=setTimeout(()=>{if(spHold)spHold[1]=scrollY},180)};
+const hashEl=h=>{let i=(h||'').slice(1);try{i=decodeURIComponent(i)}catch(e){}return i?D.getElementById(i):null};
+function spyAt(){const y=scrollY;if(spHold&&spHold[1]!==null&&Math.abs(spHold[1]-y)>4)spHold=null;const end=y>0&&y+innerHeight>=R.scrollHeight-2;
+ SP.forEach(l=>{const v=l.map(([a,t],i)=>[i,t.getClientRects().length?t.getBoundingClientRect().top:null]).filter(x=>x[1]!==null);if(!v.length)return;
+  const up=v.filter(x=>x[1]<=innerHeight*(end?1:.35)),h=spHold?l.findIndex(x=>x[1]===spHold[0]):-1,k=h>=0?h:up.length?up[up.length-1][0]:-1;
+  l.forEach(([a],i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))})}
+function spy(sel){const l=$$(sel).map(a=>[a,hashEl(a.hash)]).filter(x=>x[1]);if(l.length){SP.push(l);spyAt()}}
+addEventListener('scroll',()=>{if(spHold&&spHold[1]===null)spSet();if(!spTick)spTick=requestAnimationFrame(()=>{spTick=0;spyAt()})},{passive:true});
+addEventListener('resize',()=>{if(innerWidth!==spW){spW=innerWidth;spHold=null}spyAt()});
+/* 접어 둔 것(영상 묶음, 접은 표) 안의 자리로 바로 오면 먼저 편다 */
+const OPEN=[];
+function toHash(jump){const t=hashEl(location.hash);if(!t)return;let did=false;for(let d=t.closest('details');d;d=d.parentElement&&d.parentElement.closest('details'))if(!d.open){d.open=true;did=true}
+ OPEN.forEach(f=>{if(f(t))did=true});if(did||jump)t.scrollIntoView();spHold=[t,null];spSet();spyAt()}
+addEventListener('hashchange',()=>toHash(false));
+/* 목록에서 고른 것을 그 방문 기록에 적어 두었다가, 글을 읽고 뒤로 돌아오면 그대로 보인다(뒤로 가기 때 화면을 새로 여는 브라우저용) */
+const kept=k=>{try{return((history.state||{}).df||{})[k]}catch(e){}},keep=(k,v)=>{try{const s=history.state||{};history.replaceState({...s,df:{...s.df,[k]:v}},'')}catch(e){}};
+const press=(sel,attr,val)=>$$(sel).forEach(b=>b.setAttribute('aria-pressed',String(b.getAttribute(attr)===val)));
+
+/* 낱말 맞추기: 식약처 표기와 흔히 쓰는 다른 말을 한 묶음으로 본다. 통합 검색과 DI 동향 목록이 함께 쓴다 */
+const nz=t=>String(t).toLowerCase().replace(/[\s\u2060\u200b\ufeff·,.「」()\-—:?!'"…/]/g,'');
+const GR=[['완전성','무결성'],['점검기록','감사추적','audittrail'],['기초자료','원자료','rawdata'],['데이터완전성','데이터무결성','dataintegrity'],['시험기기','분석장비'],['인공지능','ai'],['정책서','백서','whitepaper']];
+const NOTE={'무결성':'「무결성」은 식약처 표기로 「완전성」입니다(데이터 완전성). 두 말로 함께 찾았습니다.','감사추적':'「감사추적」은 식약처 표기로 「점검기록(Audit Trail)」입니다. 두 말로 함께 찾았습니다.','원자료':'「원자료」는 식약처 표기로 「기초 자료(raw data)」입니다. 두 말로 함께 찾았습니다.','분석장비':'「분석장비」는 식약처 표기로 「시험기기」입니다. 두 말로 함께 찾았습니다.'};
+/* 두 낱말로 된 말은 띄어 쓴 글도 함께 찾는다. 묶음 전체에 걸어, 묶음 안의 어느 말로 찾아도 결과가 같다 */
+const SPL={audittrail:['audit','trail'],rawdata:['raw','data'],dataintegrity:['data','integrity'],whitepaper:['white','paper'],'기초자료':['기초','자료'],'데이터완전성':['데이터','완전성'],'데이터무결성':['데이터','무결성']};
+const shortT=t=>/^[a-z]{1,2}$/.test(t);
+/* 영문 한두 글자(ai, di, qa)는 낱말의 첫머리에서만 찾는다. 「training」이나 「trail」 속의 ai를 찾지 않게.
+   그 두 글자로 된 낱말이 자료에 있으면 그 낱말만 찾는다. 「DI」로 찾을 때 「Digital」이 나오지 않게 */
+let W2=null;const VOC=[],vocab=l=>{VOC.push(l);W2=null};
+const word2=t=>{if(!W2){W2=new Set();VOC.forEach(l=>l.forEach(x=>(x.match(/[a-z]+/g)||[]).forEach(w=>w.length<3&&W2.add(w))))}return W2.has(t)};
+/* 세 자리까지의 숫자. Annex 11, Vol.3처럼 앞말과 붙는 것은 한 구절로 찾고(3과 03은 같다), 나머지는 따로 선 숫자만 찾는다. 날짜와 재생 시간의 숫자에 걸리지 않게 */
+const PRE=/^(annex|part|chapter|vol|special|gamp|pi|trs|cfr|ich|q)$/,numT=t=>/^\d{1,3}$/.test(t),preT=t=>{const m=t.match(/^([a-z]+)(\d{1,3})$/);return m&&PRE.test(m[1])?m:null};
+const hasT=(low,nzd,t)=>numT(t)?new RegExp('(^|[^\\d.:])0*'+Number(t)+'(?![\\d:]|\\.\\d)').test(low):preT(t)?new RegExp('(^|[^a-z])'+preT(t)[1]+'[\\s.\\-]*0*'+Number(preT(t)[2])+'(?!\\d)').test(low):shortT(t)?new RegExp('(^|[^a-z])'+t+(word2(t)?'(?![a-z])':'')).test(low):nzd.includes(t);
+function mkQ(raw){const toks=String(raw).split(/\s+/).filter(Boolean).map(nz).filter(Boolean),units=[];let note='';
+ for(let i=0;i<toks.length;i++){let t=toks[i];
+  /* 띄어 쓴 말(점검 기록)과 앞말에 붙는 숫자(Annex 11)는 한 낱말로 본다 */
+  if(i<toks.length-1&&(GR.some(g=>g.includes(t+toks[i+1]))||(PRE.test(t)&&numT(toks[i+1])))){t+=toks[i+1];i++}
+  else if(t==='통산'&&i<toks.length-1&&numT(toks[i+1]))t+='제'+Number(toks[++i])+'호';
+  const alts=[t];GR.forEach(g=>g.forEach(m=>{if(shortT(m)?t===m:t.includes(m))g.forEach(o=>{if(o!==m)alts.push(t===m?o:t.replace(m,o))})}));
+  Object.keys(NOTE).forEach(k=>{if(t.includes(k))note=NOTE[k]});
+  const al=[...new Set(alts)],sp=al.filter(a=>SPL[a]).map(a=>SPL[a]);
+  units.push({alts:al,sp})}
+ return {units,note}}
+const unitHit=(u,low,nzd)=>u.alts.some(t=>hasT(low,nzd,t))||u.sp.some(ws=>ws.every(t=>hasT(low,nzd,t)));
+
+/* DI 동향 목록(update/index.html)을 읽는다. 이 화면이 그 목록이면 화면에서, 아니면 받아 온 문서에서 읽는다.
+   줄은 a.ud-row, 맨 위의 오늘 글은 a.ud-feat 하나다. 번호(No.)의 앞 여섯 자리가 날짜다 */
+function readUp(doc){const tx=e=>e?e.textContent.replace(/\s+/g,' ').trim():'',seen=new Set();
+ return [...doc.querySelectorAll('a.ud-feat,a.ud-row')].map(a=>{const no=(a.getAttribute('href')||'').replace(/^.*\//,'').replace(/\.html.*$/,''),f=a.classList.contains('ud-feat');
+  const m=tx(f?a.querySelector('.ud-by'):a.querySelector('.m')).replace(/\s*읽기\s*→\s*$/,'').replace(/^No\.[\w-]+\s*·?\s*/,'').replace(/^AI 초안 [\w.-]+ ·/,'AI 초안 ·');   /* 오늘의 글에만 붙는 작성 AI의 이름은 목록에서 뺀다 */
+  return {no,cat:a.dataset.cat||tx(a.querySelector('.ud-cat')),t:tx(a.querySelector('.t')),s:tx(f?a.querySelector('.t~p'):a.querySelector('.s')),m,feat:f}}).filter(u=>/^\d{6}(-\d+)?$/.test(u.no)&&u.t&&!seen.has(u.no)&&seen.add(u.no))}
+const upRow=(u,b)=>`<li><a href="${esc(b+u.no)}.html"><span class="dt">${ymd(u.no)}</span><span class="ct">${esc(u.cat)}</span><span><span class="ti">${esc(u.t)}</span><span class="sm">${esc(u.s)}</span>${u.m?`<span class="by">${esc(u.m)}</span>`:''}</span></a></li>`;
+
+/* 움직임: 기기에서 「움직임 줄이기」를 켰으면 멈춘 채로 시작하고, 보는 도중에 설정을 바꾸면 그 설정을 따른다 */
+const MO={on:!calm.matches,fig:[]};let raf=0,last=0;
+const tick=ts=>{raf=0;if(!MO.on)return;const dt=last?Math.min(ts-last,50)/1000:0;last=ts;let any=false;MO.fig.forEach(f=>{if(f.vis){any=true;f.draw(dt)}});if(any)raf=requestAnimationFrame(tick);else last=0};
+const kick=()=>{if(!raf&&MO.on&&MO.fig.some(f=>f.vis)){last=0;raf=requestAnimationFrame(tick)}};
+const setMo=on=>{MO.on=on;R.classList.toggle('still',!on);R.classList.toggle('mv',on);$$('.mo').forEach(b=>b.textContent=on?'움직임 멈추기':'움직임 켜기');kick()};
+calm.addEventListener('change',e=>setMo(!e.matches));
+
+/* 뉴스레터 호: 점검 문항, O·X 문제, 도미노, 표에서 고르기. 문구는 원본 호의 것을 그대로 쓴다(window.ISS는 빌드가 호마다 넣는다) */
+const X=window.ISS,iart=$('#iart');
+if(X&&iart){
+ const say0='원칙 하나를 선택하세요.';let dmT=[];
+ const dmClear=()=>{dmT.forEach(clearTimeout);dmT=[];$$('#dm button').forEach(d=>{d.removeAttribute('data-s');d.setAttribute('aria-pressed','false')})};
+ const dmReset=()=>{dmClear();$('#dmres').textContent=say0};
+ /* 결과 문장은 뒤에 덧붙인다. 낭독기가 앞의 설명을 처음부터 다시 읽지 않게 덧붙인 것만 알린다(aria-atomic) */
+ const dmKnock=(P,i)=>{dmClear();const p=P[i],d=$$('#dm button'),st=$('#dmres'),end='<span><br><b>결과:</b> 이 데이터 전체의 신뢰가 무너짐</span>';st.setAttribute('aria-atomic','false');d[i].dataset.s='src';d[i].setAttribute('aria-pressed','true');
+  const head=`<b>${p.n}(${p.e}) 실패</b><br>${p.s}<br><b>연쇄 영향:</b> ${p.f.map(j=>P[j].n).join(' → ')}`,rest=d.map((_,j)=>j).filter(j=>j!==i&&!p.f.includes(j));
+  if(!MO.on){st.innerHTML=head+end;d.forEach((y,j)=>{if(j!==i)y.dataset.s='fall'});return}
+  st.innerHTML=head;p.f.forEach((j,t)=>dmT.push(setTimeout(()=>{d[j].dataset.s='fall'},300+t*260)));
+  dmT.push(setTimeout(()=>{rest.forEach(j=>{d[j].dataset.s='fall'});st.insertAdjacentHTML('beforeend',end)},300+p.f.length*260+500))};
+ iart.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=y=>y.getAttribute('aria-pressed')==='true';
+  if(b.closest('#cks')){b.setAttribute('aria-pressed',String(!on(b)));const l=$$('#cks button'),n=l.filter(on).length;$('#ckres').innerHTML=`<b>${n} / ${l.length}</b><br>${X.checks[n]}`}
+  else if(b.closest('#qz')){const q=b.closest('.i-qz');if(q.dataset.done)return;const a=q.dataset.a,ok=b.dataset.v===a;q.dataset.done=ok?'ok':'ng';b.setAttribute('aria-pressed','true');$$('button',q).forEach(y=>y.setAttribute('aria-disabled','true'));
+   $('.i-ans',q).innerHTML=`<b class="${ok?'ok':'ng'}">${ok?'맞았습니다':'다릅니다'} — 정답 ${a}</b><br>${$('template',q).innerHTML}<small>${X.quiz.tail}${X.quiz.qn?$('.i-qn',q).textContent.split('문항 ')[1]:''}</small>`;
+   const n=$$('#qz .i-qz').length,d=$$('#qz [data-done]').length,r=$$('#qz [data-done=ok]').length;$('#sc').textContent=d<n?`${d} / ${n} 문항 풀이 · 맞힌 수 ${r}`:X.quiz.end.replace('{n}',n).replace('{r}',r)}
+  else if(b.closest('#dm'))dmKnock(X.domino,+b.dataset.i);
+  else if(b.id==='dmreset')dmReset();
+  else if(b.closest('#mxt')){$$('#mxt button').forEach(y=>y.setAttribute('aria-pressed',String(y===b)));const k=b.dataset.k;$$('#mx [data-c]').forEach(c=>{c.hidden=k!=='all'&&c.dataset.c!==k});const mx=$('#mx');mx.classList.toggle('i-c4',k==='all');mx.classList.toggle('i-c2',k!=='all');swFit()}})}
+
+/* 통합 검색. 자료(assets/search.json)와 DI 동향 목록은 검색 창을 처음 열 때 한 번 받는다 */
+(function(){
+ const so=$('#sopen');if(!so||typeof HTMLDialogElement!=='function'){if(so)so.hidden=true;return}
+ const KINDS=['뉴스레터','지식','DI 동향','영상','자료·포럼','홈페이지'],sd=D.createElement('dialog');
+ sd.className='sd';sd.setAttribute('aria-label','통합 검색');
+ sd.innerHTML=`<form method="dialog" role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="sq" type="search" role="combobox" aria-expanded="false" aria-controls="slist" aria-autocomplete="list" aria-label="DI Forum과 홈페이지에서 찾기" placeholder="낱말로 찾기. 예: 점검기록, Annex 11, 인벤토리" autocomplete="off"><button class="x" type="button" id="sclose">닫기</button></form>
+ <div class="snote" id="snote" hidden></div><div class="skinds" id="skinds" role="group" aria-label="찾을 곳" hidden></div>
+ <div class="sres" id="sres"><div id="ssug"><h3>자주 찾는 말</h3><div class="sq">${['ALCOA','점검기록','Annex 11','Annex 22','인벤토리','정책서'].map(w=>`<button type="button">${w}</button>`).join('')}</div></div><div id="slist" role="listbox" aria-label="검색 결과"></div><p class="none" id="snone" hidden></p>
+ <div class="smore" id="smorew" hidden><p id="smoret" hidden>종류마다 다섯 건씩 보입니다. 위의 종류 버튼을 누르면 그 종류의 결과를 모두 볼 수 있습니다.</p><button type="button" class="btn ln" id="smore" hidden></button></div></div>
+ <div class="sr" role="status" id="scount"></div><div class="shint"><span>↑↓ 고르기</span><span>Enter 열기</span><span>Esc 닫기</span><span id="shint2"></span></div>`;
+ D.body.append(sd);
+ const sq=$('#sq'),sres=$('#sres'),slist=$('#slist'),skinds=$('#skinds'),IX=[];let LOW=[],HAY=[],cur=-1,opener=null,sk='전체',sn=20,st='',J=null,UP=null,busy=false;
+ /* 같은 사이트의 주소는 이 화면의 자리에서 본 주소로 바꾼다 */
+ const url=h=>/^https?:/.test(h)?h:ROOT+h;
+ const LISTS='<a href="'+esc(ROOT)+'./#issues">뉴스레터</a>, <a href="'+esc(ROOT)+'know/">지식</a>, <a href="'+esc(ROOT)+'update/">DI 동향</a>, <a href="'+esc(ROOT)+'video/">영상</a>';
+ const get=(u,t)=>fetch(ROOT+u,{cache:'no-cache'}).then(r=>r.ok?r[t]():Promise.reject(r.status));
+ /* 받지 못한 것만 검색 창을 다시 열 때 또 받는다. DI 동향 목록이 없어도 나머지는 찾을 수 있다 */
+ function load(){if(busy||(J&&UP))return;busy=true;if(!J)st='wait';
+  const here=UP?Promise.resolve(UP):$('#udRecent')?Promise.resolve(readUp(D)):get('update/index.html','text').then(h=>readUp(new DOMParser().parseFromString(h,'text/html')));
+  Promise.all([J||get('assets/search.json','json'),here.catch(()=>null)]).then(([j,u0])=>{const c={},up=u0&&u0.length?u0:null;J=j;UP=up;IX.length=0;busy=false;
+   j.items.filter(x=>x[0]==='뉴스레터'||x[0]==='지식').forEach(x=>IX.push(x));
+   (up||[]).forEach(u=>IX.push(['DI 동향',u.t,`${ymd(u.no)} · ${u.cat}`,'update/'+u.no+'.html','',u.s+' '+u.no]));
+   j.items.filter(x=>x[0]!=='뉴스레터'&&x[0]!=='지식').forEach(x=>IX.push(x));
+   IX.forEach(x=>{c[x[0]]=(c[x[0]]||0)+1});
+   LOW=IX.map(x=>[x[1].toLowerCase(),(x[1]+' '+x[2]+' '+x[5]).toLowerCase()]);HAY=IX.map(x=>[nz(x[1]),nz(x[1]+x[2]+x[5])]);vocab(LOW.map(x=>x[1]));
+   $('#shint2').textContent=`뉴스레터 ${c['뉴스레터']}호, 지식 ${c['지식']}편, ${up?`DI 동향 ${c['DI 동향']}편, `:''}영상 ${j.videos}편, 자료와 포럼을 함께 찾습니다`+(up?'':'. DI 동향은 지금 불러오지 못했습니다');
+   st='ok';if(sq.value.trim())search(true)}).catch(()=>{busy=false;st='bad';if(sd.open)search()})}
+ function setList(h){slist.innerHTML=h;sq.setAttribute('aria-expanded',String(!!h));cur=-1;sq.removeAttribute('aria-activedescendant')}
+ function search(keep){
+  const raw=sq.value.trim(),Q=mkQ(raw),note=$('#snote'),sug=$('#ssug'),none=$('#snone'),mw=$('#smorew');note.hidden=true;
+  if(st==='bad'||(Q.units.length&&st!=='ok')){skinds.hidden=true;sug.hidden=true;mw.hidden=true;setList('');none.hidden=false;
+   none.innerHTML=st==='bad'?`검색을 불러오지 못했습니다. 잠시 뒤에 다시 열거나 목록에서 찾아 주십시오. ${LISTS}`:'검색 자료를 불러오는 중입니다.';$('#scount').textContent=st==='bad'?'검색을 불러오지 못했습니다.':'';return}
+  if(!Q.units.length){skinds.hidden=true;sk='전체';sug.hidden=false;none.hidden=true;mw.hidden=true;setList('');$('#scount').textContent='';return}
+  sug.hidden=true;
+  if(Q.note){note.textContent=Q.note;note.hidden=false}
+  const hit=IX.map((x,i)=>{let sc=0;for(const u of Q.units){if(!unitHit(u,LOW[i][1],HAY[i][1]))return null;sc+=unitHit(u,LOW[i][0],HAY[i][0])?2:1}return [sc,i]}).filter(Boolean).sort((a,b)=>b[0]-a[0]||a[1]-b[1]);
+  if(!hit.length){skinds.hidden=true;mw.hidden=true;setList('');none.textContent=`「${raw}」에 맞는 결과가 없습니다. 다른 낱말로 찾아 보십시오.`;none.hidden=false;$('#scount').textContent='결과 없음';return}
+  none.hidden=true;
+  const by={};KINDS.forEach(k=>by[k]=hit.filter(x=>IX[x[1]][0]===k));
+  if(sk!=='전체'&&!by[sk].length)sk='전체';
+  skinds.hidden=false;
+  skinds.innerHTML=[['전체',hit.length],...KINDS.filter(k=>by[k].length).map(k=>[k,by[k].length])].map(k=>`<button type="button" data-k="${esc(k[0])}" aria-pressed="${k[0]===sk}">${esc(k[0])} <span class="n">${k[1]}</span></button>`).join('');
+  let h='',n=0,rest=0,cut=false;
+  KINDS.forEach(kd=>{if(sk!=='전체'&&sk!==kd)return;const all=by[kd],g=all.slice(0,sk==='전체'?5:sn);if(!g.length)return;
+   if(sk==='전체'){if(all.length>g.length)cut=true}else rest=all.length-g.length;
+   h+=`<div class="sgrp" role="group" aria-label="${esc(kd)} ${all.length}건"><div class="sgh" aria-hidden="true">${esc(kd)}<span class="n">${all.length}건${all.length>g.length?` 가운데 ${g.length}건`:''}</span></div>`;
+   g.forEach(x=>{const it=IX[x[1]],ext=it[4];h+=`<a role="option" id="so${n++}" aria-selected="false" href="${esc(url(it[3]))}"${ext?' target="_blank" rel="noopener"':''}><span class="rt">${esc(it[1])}</span><span class="rd">${esc(it[2]+(it[6]?' · '+it[6]:''))}</span><span class="rs">${ext?esc(ext)+' ↗<span class="sr">(새 창)</span>':'DI Forum'}</span></a>`});
+   h+='</div>'});
+  setList(h);if(!keep)sres.scrollTop=0;
+  const mb=$('#smore');mw.hidden=!(cut||rest>0);$('#smoret').hidden=!cut;mb.hidden=rest<=0;if(rest>0)mb.textContent=`${Math.min(20,rest)}건 더 보기`;
+  $('#scount').textContent=`결과 ${hit.length}건, 보이는 것 ${n}건`}
+ $$('#ssug button').forEach(b=>b.onclick=()=>{sq.value=b.textContent;sn=20;search();sq.focus()});
+ skinds.onclick=e=>{const b=e.target.closest('button');if(!b)return;sk=b.dataset.k;sn=20;search();sq.focus()};
+ $('#smore').onclick=()=>{const at=sn;sn+=20;search(true);sq.focus();cur=at-1;move(1)};
+ function move(dv){const os=$$('#slist [role=option]');if(!os.length)return;cur=cur<0?(dv<0?os.length-1:0):(cur+dv+os.length)%os.length;os.forEach((o,i)=>o.setAttribute('aria-selected',String(i===cur)));os[cur].scrollIntoView({block:'nearest'});sq.setAttribute('aria-activedescendant',os[cur].id)}
+ function openS(){if(sd.open)return;load();opener=D.activeElement;sq.value='';sk='전체';sn=20;search();sd.showModal();sq.focus()}
+ so.onclick=openS;$$('[data-search]').forEach(b=>b.onclick=openS);$('#sclose').onclick=()=>sd.close();
+ $('form',sd).addEventListener('submit',e=>e.preventDefault());
+ sd.addEventListener('close',()=>{opener&&opener.focus&&opener.focus()});
+ sd.addEventListener('click',e=>{if(e.target===sd)sd.close()});
+ sq.addEventListener('input',()=>{sn=20;search()});
+ sq.addEventListener('keydown',e=>{if(e.isComposing||e.keyCode===229)return;   /* 한글을 조합하는 동안의 Enter는 글자를 정하는 데 쓴다 */
+  if(e.key==='ArrowDown'){e.preventDefault();move(1)}else if(e.key==='ArrowUp'){e.preventDefault();move(-1)}else if(e.key==='Enter'){e.preventDefault();const os=$$('#slist [role=option]');(os[cur]||os[0])&&(os[cur]||os[0]).click()}else if(e.key==='Escape'){e.preventDefault();sd.close()}});
+ sres.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&!a.target){opener=null;sd.close()}});
+ addEventListener('keydown',e=>{const tg=e.target,typing=/^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName)||tg.isContentEditable;
+  if((e.key==='/'&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey)||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k')){e.preventDefault();openS()}});
+})();
+
+setMo(MO.on);extMark();tocFit();$$('.toc').forEach(t=>t.classList.add('rdy'));swFit();
+['.inpage a','.toc a'].forEach(spy);
+/* 예전에는 포럼과 자료실에도 구독 양식이 있었다. 그 자리(#subscribe)로 온 사람은 첫 화면의 구독으로 보낸다 */
+if(location.hash==='#subscribe'&&!hashEl('#subscribe'))location.replace((ROOT||'./')+'#subscribe');
+else if(location.hash)toHash(false);
+})();
+</script>
+</body>
+</html>

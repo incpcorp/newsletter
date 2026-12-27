@@ -1,24 +1,45 @@
-/* DI Forum 구독 폼 — form.dif-sub 를 찾아 Apps Script 웹앱으로 전송 */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 5096bf4abc */
+/* DI Forum 구독 양식과, 관리 시스템(구글 Apps Script)이 만드는 DI 동향 화면의 새 머리글·바닥글.
+   원본은 _site-tools/v2/src/subscribe.js다. 저장소에서 직접 고치지 않는다(다음 빌드 때 덮어써진다).
+   보내는 내용과 받는 곳은 예전과 같다. 달라진 것은 틀린 칸 바로 아래에 까닭을 적고 그 칸으로 옮겨 가는 것이다. */
 (function () {
-  var cfg = window.DIF_CONFIG || {};
-  var RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  document.querySelectorAll('form.dif-sub').forEach(function (f) {
-    var msg = f.querySelector('.msg');
+  var cfg = window.DIF_CONFIG || {}, D = document, RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  D.querySelectorAll('form.dif-sub').forEach(function (f, n) {
+    var msg = f.querySelector('.msg'), em = f.email, c1 = f.c1, c2 = f.c2, p = 'dfs' + n;
     function say(t, err) { msg.textContent = t; msg.className = 'msg' + (err ? ' err' : ''); }
+    /* 칸마다 오류 글을 둘 자리. 화면에 이미 있으면 그것을 쓴다 */
+    function slot(el, id, after) {
+      var s = f.querySelector('[data-err="' + id + '"]');
+      if (!s) { s = D.createElement('span'); s.className = 'err'; s.setAttribute('data-err', id); s.hidden = true; after.insertAdjacentElement('afterend', s); }
+      s.id = s.id || p + '-' + id; return s;
+    }
+    var e1 = slot(em, 'mail', em.closest('.row') || em), e2 = slot(c1, 'ck', c2.closest('label') || c2);
+    em.setAttribute('aria-describedby', e1.id); c1.setAttribute('aria-describedby', e2.id); c2.setAttribute('aria-describedby', e2.id);
+    function put(s, t) { s.textContent = t || ''; s.hidden = !t; }
+    function okMail() { return RE.test((em.value || '').trim().toLowerCase()); }
+    function ckErr() {
+      var m = []; if (!c1.checked) m.push('개인정보 수집·이용 동의'); if (!c2.checked) m.push('뉴스레터·행사 안내 메일 수신 동의');
+      put(e2, m.length ? '[필수] ' + m.join(', ') + '에 체크해 주세요.' : ''); return m.length;
+    }
+    em.addEventListener('input', function () { if (em.getAttribute('aria-invalid') === 'true' && okMail()) { em.removeAttribute('aria-invalid'); put(e1, ''); } });
+    [c1, c2].forEach(function (c) { c.addEventListener('change', function () { if (c.hasAttribute('aria-invalid') && c.checked) { c.removeAttribute('aria-invalid'); ckErr(); } }); });
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var d = {
-        email: (f.email.value || '').trim().toLowerCase(),
+        email: (em.value || '').trim().toLowerCase(),
         name: (f.name_.value || '').trim(),
         org: (f.org.value || '').trim(),
         website: f.website.value,               // honeypot
-        consentPrivacy: f.c1.checked,
-        consentMarketing: f.c2.checked,
+        consentPrivacy: c1.checked,
+        consentMarketing: c2.checked,
         consentVersion: cfg.consentVersion || '',
         source: location.pathname
-      };
-      if (!RE.test(d.email)) return say('이메일 주소를 확인해 주세요.', true);
-      if (!d.consentPrivacy || !d.consentMarketing) return say('두 가지 동의에 체크해 주세요.', true);
+      }, bad = null;
+      if (RE.test(d.email)) { em.removeAttribute('aria-invalid'); put(e1, ''); }
+      else { em.setAttribute('aria-invalid', 'true'); put(e1, '이메일 주소를 확인해 주세요. 예: name@company.com'); bad = em; }
+      [c1, c2].forEach(function (c) { if (c.checked) c.removeAttribute('aria-invalid'); else c.setAttribute('aria-invalid', 'true'); });
+      if (ckErr() && !bad) bad = c1.checked ? c2 : c1;
+      if (bad) { say(''); bad.focus(); return; }
       if (!cfg.endpoint) return say('구독 시스템을 준비하고 있습니다. ' + (cfg.contact || '') + ' 로 메일 주시면 등록해 드립니다.', true);
       var btn = f.querySelector('button'); btn.disabled = true; say('등록 중입니다…');
       fetch(cfg.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) })
@@ -31,4 +52,11 @@
         .finally(function () { btn.disabled = false; });
     });
   });
+
+  /* 예전 머리 띠가 있는 화면(관리 시스템이 만드는 DI 동향)에서만 새 머리글과 바닥글을 불러온다 */
+  if (D.querySelector('.dif-bar')) {
+    var me = (D.currentScript && D.currentScript.src) || '';
+    window.DF_FRAME = {"v": "30d69c8a", "hd": "<a class=\"skip\" href=\"#main\">본문으로 건너뛰기<\/a>\n<div class=\"fam ink\"><div class=\"wrap\">\n<ul aria-label=\"아이앤씨피가 운영하는 사이트\">\n<li><a class=\"ext\" href=\"https://www.incpcorp.com/\" target=\"_blank\" rel=\"noopener\">㈜아이앤씨피<\/a><\/li>\n<li><a href=\"{R}\" aria-current=\"true\">DI Forum<\/a><\/li>\n<li><a class=\"ext\" href=\"https://campus.incpcorp.com/\" target=\"_blank\" rel=\"noopener\">온새미로 캠퍼스<\/a><\/li>\n<\/ul>\n<ul class=\"lang\" aria-label=\"언어\"><li><a href=\"{R}\" aria-current=\"true\">한국어<\/a><\/li><li><a href=\"{R}en/\" lang=\"en\" hreflang=\"en\">English<\/a><\/li><\/ul>\n<\/div><\/div>\n<header class=\"hd\"><div class=\"wrap\">\n<a class=\"logo dlogo\" href=\"{R}\" aria-label=\"DI Forum 첫 화면\">\n<svg viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect class=\"bg\" width=\"64\" height=\"64\" rx=\"14\"/><svg x=\"7\" y=\"7\" width=\"50\" height=\"50\" viewBox=\"8 8 90 90\"><circle cx=\"40\" cy=\"62\" r=\"19\" fill=\"none\" stroke=\"#fff\" stroke-width=\"15\"/><rect x=\"52\" y=\"14\" width=\"15\" height=\"67.5\" rx=\"7.5\" fill=\"#fff\"/><rect x=\"52\" y=\"60\" width=\"15\" height=\"21.5\" fill=\"#fff\"/><rect x=\"76\" y=\"43\" width=\"15\" height=\"38.5\" rx=\"7.5\" fill=\"#fff\"/><circle class=\"dot\" cx=\"83.5\" cy=\"26.5\" r=\"8.5\"/><\/svg><\/svg>\n<span class=\"wm\">DI Forum<\/span><\/a>\n<button class=\"mbtn\" id=\"mbtn\" type=\"button\" aria-expanded=\"false\" aria-controls=\"gnav\">메뉴<\/button>\n<nav aria-label=\"주 메뉴\"><ul class=\"nav\" id=\"gnav\">\n<li><a href=\"{R}#issues\">뉴스레터<\/a><\/li>\n<li><a href=\"{R}know/\">지식<\/a><\/li>\n<li><a href=\"{R}update/\" aria-current=\"page\">DI 동향<\/a><\/li>\n<li><a href=\"{R}video/\">영상<\/a><\/li>\n<li><a href=\"{R}forum/\">포럼<\/a><\/li>\n<li><a href=\"{R}library/\">자료실<\/a><\/li>\n<li class=\"m-only\"><a href=\"{R}#subscribe\">뉴스레터 구독<\/a><\/li>\n<\/ul><\/nav>\n<div class=\"hd-r\">\n<button class=\"sbtn\" id=\"sopen\" type=\"button\" aria-haspopup=\"dialog\" aria-label=\"검색 열기\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/><\/svg><span class=\"lbl\">검색<\/span><kbd aria-hidden=\"true\">/<\/kbd><\/button>\n<a class=\"btn pri\" href=\"{R}#subscribe\">뉴스레터 구독<\/a>\n<\/div>\n<\/div><\/header>", "ft": "<footer class=\"ft ink\"><div class=\"wrap\">\n<span class=\"badge\"><img src=\"{R}assets/icp-logo.png\" alt=\"I&amp;CP 아이앤씨피\" width=\"300\" height=\"167\"><\/span>\n<div><p>DI Forum · Data Integrity Forum<\/p><p>Operated by ㈜아이앤씨피 (I&amp;CP Co., Ltd.)<\/p><p>incp@diforum.org<\/p><p>ⓒ 2026 아이앤씨피(I&amp;CP)<\/p><\/div>\n<div id=\"connect\"><h2>채널<\/h2><ul>\n<li><a class=\"ext\" href=\"https://www.facebook.com/incpcorp\" target=\"_blank\" rel=\"noopener\">Facebook<\/a><\/li>\n<li><a class=\"ext\" href=\"https://www.linkedin.com/company/incpcorp\" target=\"_blank\" rel=\"noopener\">LinkedIn<\/a><\/li>\n<li><a class=\"ext\" href=\"https://www.instagram.com/incpcorp\" target=\"_blank\" rel=\"noopener\">Instagram<\/a><\/li>\n<li><a class=\"ext\" href=\"https://www.youtube.com/@incpcorp\" target=\"_blank\" rel=\"noopener\">YouTube<\/a><\/li><\/ul><\/div>\n<div><h2>안내<\/h2><ul>\n<li><a href=\"{R}privacy.html\">개인정보 처리방침<\/a><\/li>\n<li><a href=\"{R}rss.xml\">RSS<\/a><\/li>\n<li><a class=\"ext\" href=\"https://www.incpcorp.com/\" target=\"_blank\" rel=\"noopener\">㈜아이앤씨피 홈페이지<\/a><\/li>\n<li><a class=\"ext\" href=\"https://www.incpcorp.com/contact\" target=\"_blank\" rel=\"noopener\">컨설팅 문의<\/a><\/li><\/ul><\/div>\n<\/div><\/footer>"};
+    var s = D.createElement('script'); s.src = me.replace(/subscribe\.js.*$/, 'df.js?v=' + window.DF_FRAME.v); D.body.appendChild(s);
+  }
 })();

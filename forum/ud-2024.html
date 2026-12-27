@@ -1,43 +1,63 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<!DOCTYPE html>
+<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 1aab54ba38 -->
+<html lang="ko" data-root="../">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Update for DI 1차 2024 — Data Integrity의 이해 및 사례 | 킨텍스 ICPI WEEK</title><meta name="description" content="2024. 4. 24(수) – 25(목) · 2일 · 킨텍스 제2전시장 · Day 1 8홀 현장세미나실 H / Day 2 3층 302호 · ICPI WEEK 2024 · Best Practices for Data Integrity — 이틀간 7개 파트">
-<meta property="og:title" content="Update for DI 1차 2024 — Data Integrity의 이해 및 사례 | 킨텍스 ICPI WEEK"><meta property="og:description" content="2024. 4. 24(수) – 25(목) · 2일 · 킨텍스 제2전시장 · Day 1 8홀 현장세미나실 H / Day 2 3층 302호 · ICPI WEEK 2024 · Best Practices for Data Integrity — 이틀간 7개 파트">
-<meta name="theme-color" content="#221d38"><link rel="stylesheet" href="../assets/site.css">
-<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=2" sizes="48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2"></head><body><div class="dif-top" style="background:#16122a;border-bottom:1px solid rgba(255,255,255,.08);font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif"><div style="max-width:1180px;margin:0 auto;padding:7px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px"><a href="../index.html" style="display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:13px;font-weight:800;background:linear-gradient(135deg,#685890,#38B8B8);padding:6px 14px;border-radius:999px"><svg viewBox="8 8 90 90" width="16" height="16" aria-hidden="true" style="flex:none"><circle cx="40" cy="62" r="19" fill="none" stroke="#fff" stroke-width="15"/><rect x="52" y="14" width="15" height="67.5" rx="7.5" fill="#fff"/><rect x="52" y="60" width="15" height="21.5" fill="#fff"/><rect x="76" y="43" width="15" height="38.5" rx="7.5" fill="#fff"/><circle cx="83.5" cy="26.5" r="8.5" fill="#38B2B2"/></svg>DI Forum 메인 바로가기</a><span style="color:#a79fc6;font-size:12px;font-weight:700;white-space:nowrap">diforum.org</span></div></div>
-<div class="dif-bar"><div class="wrap"><a class="home" href="../index.html"><svg viewBox="8 8 90 90" width="18" height="18" aria-hidden="true" style="flex:none"><circle cx="40" cy="62" r="19" fill="none" stroke="#fff" stroke-width="15"/><rect x="52" y="14" width="15" height="67.5" rx="7.5" fill="#fff"/><rect x="52" y="60" width="15" height="21.5" fill="#fff"/><rect x="76" y="43" width="15" height="38.5" rx="7.5" fill="#fff"/><circle cx="83.5" cy="26.5" r="8.5" fill="#38B2B2"/></svg>DI Forum</a><nav><a href="../index.html#issues">Newsletter</a><a href="../update/index.html">DI 동향</a><a href="../forum/index.html" class=on>Forum</a><a href="../library/index.html">자료실</a><a href="../index.html#subscribe">구독</a><a href="https://incpcorp.diforum.org" target="_blank" rel="noopener">I&amp;CP ↗</a></nav></div></div>
-<header class="phero"><div class="wrap">
-<span class="kick">UPDATE FOR DATA INTEGRITY · 1차 · 2024 · KINTEX</span>
+<title>Update for DI 1차 2024 — Data Integrity의 이해 및 사례 | 킨텍스 ICPI WEEK</title>
+<meta name="description" content="2024. 4. 24(수) – 25(목) · 2일 · 킨텍스 제2전시장 · Day 1 8홀 현장세미나실 H / Day 2 3층 302호 · ICPI WEEK 2024 · Best Practices for Data Integrity — 이틀간 7개 파트">
+<link rel="canonical" href="https://diforum.org/forum/ud-2024.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="DI Forum"><meta property="og:title" content="Update for DI 1차 2024 — Data Integrity의 이해 및 사례 | 킨텍스 ICPI WEEK"><meta property="og:description" content="2024. 4. 24(수) – 25(목) · 2일 · 킨텍스 제2전시장 · Day 1 8홀 현장세미나실 H / Day 2 3층 302호 · ICPI WEEK 2024 · Best Practices for Data Integrity — 이틀간 7개 파트"><meta property="og:url" content="https://diforum.org/forum/ud-2024.html"><meta property="og:image" content="https://diforum.org/icon-512.png">
+<meta name="theme-color" content="#0B1733">
+<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=2" sizes="48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../assets/site.css?v=3a36e6e8">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="fam ink"><div class="wrap">
+ <ul aria-label="아이앤씨피가 운영하는 사이트">
+  <li><a class="ext" href="https://www.incpcorp.com/" target="_blank" rel="noopener">㈜⁠아이앤씨피</a></li>
+  <li><a href="../" aria-current="true">DI Forum</a></li>
+  <li><a class="ext" href="https://campus.incpcorp.com/" target="_blank" rel="noopener">온새미로 캠퍼스</a></li>
+ </ul>
+ <ul class="lang" aria-label="언어"><li><a href="../" aria-current="true">한국어</a></li><li><a href="../en/" lang="en" hreflang="en">English</a></li></ul>
+</div></div>
+<header class="hd"><div class="wrap">
+ <a class="logo dlogo" href="../" aria-label="DI Forum 첫 화면">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><rect class="bg" width="64" height="64" rx="14"/><svg x="7" y="7" width="50" height="50" viewBox="8 8 90 90"><circle cx="40" cy="62" r="19" fill="none" stroke="#fff" stroke-width="15"/><rect x="52" y="14" width="15" height="67.5" rx="7.5" fill="#fff"/><rect x="52" y="60" width="15" height="21.5" fill="#fff"/><rect x="76" y="43" width="15" height="38.5" rx="7.5" fill="#fff"/><circle class="dot" cx="83.5" cy="26.5" r="8.5"/></svg></svg>
+  <span class="wm">DI Forum</span></a>
+ <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="gnav">메뉴</button>
+ <nav aria-label="주 메뉴"><ul class="nav" id="gnav">
+  <li><a href="../#issues">뉴스레터</a></li>
+  <li><a href="../know/">지식</a></li>
+  <li><a href="../update/">DI 동향</a></li>
+  <li><a href="../video/">영상</a></li>
+  <li><a href="../forum/" aria-current="page">포럼</a></li>
+  <li><a href="../library/">자료실</a></li>
+  <li class="m-only"><a href="../#subscribe">뉴스레터 구독</a></li>
+ </ul></nav>
+ <div class="hd-r">
+  <button class="sbtn" id="sopen" type="button" aria-haspopup="dialog" aria-label="검색 열기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lbl">검색</span><kbd aria-hidden="true">/</kbd></button>
+  <a class="btn pri" href="../#subscribe">뉴스레터 구독</a>
+ </div>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="phero"><div class="wrap">
+<p class="crumb"><a href="../">DI Forum</a> / <a href="../forum/#update">포럼</a> / Update for DI 1차 · 2024</p><span class="kick">UPDATE FOR DATA INTEGRITY · 1차 · 2024 · KINTEX</span>
 <h1>Data Integrity의 이해 및 사례<br><em>Best Practices for Data Integrity — 이틀간 7개 파트</em></h1>
 <p class="lead">Global Trends in Data Integrity (ALCOA++) — DI를 통한 품질 고도화 전략</p>
-<div class="facts"><span><b>일시</b>2024. 4. 24(수) – 25(목) · 2일</span><span><b>장소</b>킨텍스 제2전시장 · Day 1 8홀 현장세미나실 H / Day 2 3층 302호 · ICPI WEEK 2024</span><span><b>운영</b>주최 한국제약바이오협회 · 주관 ㈜경연전람 · 기획 참여 ㈜아이앤씨피</span></div>
-<img class="banner-img" src="img/ud-2024-01.jpg" alt="Update for Data Integrity 2024 현장" style="max-height:420px;object-fit:cover"></div></header>
-<main class="wrap">
-<section class="blk"><div class="sh"><h2>주요 내용 <small>Key Takeaways</small></h2></div><div class="grid g2"><div class="card mod"><b>Global Trends · ALCOA++</b><p>Global Trends in Data Integrity(ALCOA++)를 통해 DI 규제의 흐름을 정리하고, DI를 품질 고도화 전략으로 연결했습니다.</p></div><div class="card mod m2"><b>Warning Letter로 보는 DI</b><p>2020년 이후 FDA Warning Letter의 데이터 완전성 지적 사례를 짚어, 현장에서 반복되는 취약점을 확인했습니다.</p></div><div class="card mod"><b>LIMS · MES 중심 사례</b><p>LIMS와 MES를 중심으로 한 품질경영용 DI 확보 방안을 이틀에 걸쳐 나눠 소개했습니다.</p></div><div class="card mod m2"><b>지침 기반 도입 · 자동화장치</b><p>데이터 완전성 지침에 따른 시스템 도입 · 적용 사례와, 자동화장치 관리를 위한 DI가 공유되었습니다.</p></div></div><p class="note" style="margin-top:12px">첫 회는 이틀에 걸쳐 7개 파트로 진행된 'Data Integrity의 이해 및 사례' 세미나였습니다.</p></section>
+<div class="facts"><span><b>일시</b>2024. 4. 24(수) – 25(목) · 2일</span><span><b>장소</b>킨텍스 제2전시장 · Day 1 8홀 현장세미나실 H / Day 2 3층 302호 · ICPI WEEK 2024</span><span><b>운영</b>주최 한국제약바이오협회 · 주관 ㈜⁠경연전람 · 기획 참여 ㈜⁠아이앤씨피</span></div>
+<img class="banner-img" src="img/ud-2024-01.jpg" alt="Update for Data Integrity 2024 현장" style="max-height:420px;object-fit:cover"></div></div>
+<div class="wrap pbody">
+<section class="blk"><div class="sh"><h2>주요 내용 <small>Key Takeaways</small></h2></div><div class="grid g2"><div class="card mod"><b>Global Trends · ALCOA++</b><p>Global Trends in Data Integrity(ALCOA++)를 통해 DI 규제의 흐름을 정리하고, DI를 품질 고도화 전략으로 연결했습니다.</p></div><div class="card mod m2"><b>Warning Letter로 보는 DI</b><p>2020년 이후 FDA Warning Letter의 데이터 완전성 지적 사례를 짚어, 현장에서 반복되는 취약점을 확인했습니다.</p></div><div class="card mod"><b>LIMS · MES 중심 사례</b><p>LIMS와 MES를 중심으로 한 품질경영용 DI 확보 방안을 이틀에 걸쳐 나눠 소개했습니다.</p></div><div class="card mod m2"><b>지침 기반 도입 · 자동화장치</b><p>데이터 완전성 지침에 따른 시스템 도입 · 적용 사례와, 자동화장치 관리를 위한 DI가 공유되었습니다.</p></div></div><p class="note">첫 회는 이틀에 걸쳐 7개 파트로 진행된 'Data Integrity의 이해 및 사례' 세미나였습니다.</p></section>
 
-<section class="blk"><div class="sh"><h2>프로그램 <small>Program</small></h2></div><div style="overflow-x:auto"><table class="prog"><thead><tr><th>시간</th><th>프로그램</th><th>연사</th></tr></thead><tbody><tr class="mh"><td colspan="3">Day 1 · 2024. 4. 24(수) 14:00 – 16:40 · 8홀 현장세미나실 H</td></tr><tr><td class="t">14:10 – 15:00</td><td><span class="tag">Part 1</span>Data Integrity Deployment Strategy &amp; Practice</td><td class="sp">김승현 팀장 · SK바이오사이언스</td></tr><tr><td class="t">15:05 – 15:50</td><td><span class="tag">Part 2</span>LIMS · MES 중심의 DI 사례 — 품질경영을 위한 DI 확보방안 (Day 1)</td><td class="sp">김철민 팀장 · 동아ST 품질보증팀</td></tr><tr><td class="t">15:55 – 16:40</td><td><span class="tag">Part 3</span>2020년 이후 Warning Letter DI 사례 및 DI를 위한 품질 고도화 전략</td><td class="sp">김정민 대표 · ㈜아이앤씨피</td></tr><tr class="mh"><td colspan="3">Day 2 · 2024. 4. 25(목) 12:10 – 16:00 · 3층 302호</td></tr><tr><td class="t">12:40 – 13:30</td><td><span class="tag">Part 4</span>Global Trends in Data Integrity (ALCOA++) — DI를 통한 품질 고도화 전략</td><td class="sp">김정민 대표 · ㈜아이앤씨피</td></tr><tr><td class="t">13:30 – 14:15</td><td><span class="tag">Part 5</span>LIMS · MES 중심의 DI 사례 — 품질경영을 위한 DI 확보방안 (Day 2)</td><td class="sp">김철민 팀장 · 동아ST 품질보증팀</td></tr><tr class="brk"><td class="t">14:15 – 14:30</td><td colspan="2">Break Time</td></tr><tr><td class="t">14:30 – 15:15</td><td><span class="tag">Part 6</span>의약품 제조업체 데이터 완전성 지침에 따른 시스템 도입 및 적용 사례</td><td class="sp">대웅제약 품질경영팀</td></tr><tr><td class="t">15:15 – 16:00</td><td><span class="tag">Part 7</span>자동화장치 등의 관리를 위한 DI</td><td class="sp">이경호 팀장 · 갈더마코리아 품질보증팀</td></tr></tbody></table></div>
-<p style="font-size:13px;color:#6f6f7a;margin-top:8px">주최 측 안내 자료 기준이며, 현장 사정에 따라 일부 변경되었을 수 있습니다.</p></section>
-<section class="blk"><div class="sh"><h2>현장 스케치 <small>Photos</small></h2><span style="font-size:13px;color:#6f6f7a">사진을 누르면 크게 볼 수 있습니다</span></div><div class="gal" id="gal9"><a href="img/ud-2024-01.jpg" data-i="0"><img src="img/ud-2024-01.jpg" alt="Update for DI 2024 현장 사진 1" loading="lazy"></a><a href="img/ud-2024-02.jpg" data-i="1"><img src="img/ud-2024-02.jpg" alt="Update for DI 2024 현장 사진 2" loading="lazy"></a><a href="img/ud-2024-03.jpg" data-i="2"><img src="img/ud-2024-03.jpg" alt="Update for DI 2024 현장 사진 3" loading="lazy"></a><a href="img/ud-2024-04.jpg" data-i="3"><img src="img/ud-2024-04.jpg" alt="Update for DI 2024 현장 사진 4" loading="lazy"></a><a href="img/ud-2024-05.jpg" data-i="4"><img src="img/ud-2024-05.jpg" alt="Update for DI 2024 현장 사진 5" loading="lazy"></a><a href="img/ud-2024-06.jpg" data-i="5"><img src="img/ud-2024-06.jpg" alt="Update for DI 2024 현장 사진 6" loading="lazy"></a><a href="img/ud-2024-07.jpg" data-i="6"><img src="img/ud-2024-07.jpg" alt="Update for DI 2024 현장 사진 7" loading="lazy"></a><a href="img/ud-2024-08.jpg" data-i="7"><img src="img/ud-2024-08.jpg" alt="Update for DI 2024 현장 사진 8" loading="lazy"></a><a href="img/ud-2024-09.jpg" data-i="8"><img src="img/ud-2024-09.jpg" alt="Update for DI 2024 현장 사진 9" loading="lazy"></a><a href="img/ud-2024-10.jpg" data-i="9"><img src="img/ud-2024-10.jpg" alt="Update for DI 2024 현장 사진 10" loading="lazy"></a><a href="img/ud-2024-11.jpg" data-i="10"><img src="img/ud-2024-11.jpg" alt="Update for DI 2024 현장 사진 11" loading="lazy"></a><a href="img/ud-2024-12.jpg" data-i="11"><img src="img/ud-2024-12.jpg" alt="Update for DI 2024 현장 사진 12" loading="lazy"></a></div>
-<div class="lb" id="lbgal9" role="dialog" aria-label="사진 크게 보기"><button class="x" aria-label="닫기">×</button><button class="nv pv" aria-label="이전">‹</button><img alt=""><button class="nv nx" aria-label="다음">›</button></div>
-<script>(function(){var g=document.getElementById('gal9'),lb=document.getElementById('lbgal9'),im=lb.querySelector('img'),A=[].slice.call(g.querySelectorAll('a')),k=0;
-function show(i){k=(i+A.length)%A.length;im.src=A[k].getAttribute('href');im.alt=A[k].querySelector('img').alt;lb.classList.add('on')}
-A.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();show(i)})});
-lb.querySelector('.x').onclick=function(){lb.classList.remove('on')};lb.querySelector('.pv').onclick=function(){show(k-1)};lb.querySelector('.nx').onclick=function(){show(k+1)};
-lb.addEventListener('click',function(e){if(e.target===lb)lb.classList.remove('on')});
-document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});})();</script></section>
-<section class="blk"><div class="sh"><h2>기록으로 보는 2024 <small>Archive</small></h2><span style="font-size:13px;color:#6f6f7a">행사 안내 · 프로그램</span></div><div class="gal" id="gal10"><a href="img/ud-2024-a1.jpg" data-i="0"><img src="img/ud-2024-a1.jpg" alt="Update for DI 2024 기록 자료 1" loading="lazy"></a><a href="img/ud-2024-a2.jpg" data-i="1"><img src="img/ud-2024-a2.jpg" alt="Update for DI 2024 기록 자료 2" loading="lazy"></a></div>
-<div class="lb" id="lbgal10" role="dialog" aria-label="사진 크게 보기"><button class="x" aria-label="닫기">×</button><button class="nv pv" aria-label="이전">‹</button><img alt=""><button class="nv nx" aria-label="다음">›</button></div>
-<script>(function(){var g=document.getElementById('gal10'),lb=document.getElementById('lbgal10'),im=lb.querySelector('img'),A=[].slice.call(g.querySelectorAll('a')),k=0;
-function show(i){k=(i+A.length)%A.length;im.src=A[k].getAttribute('href');im.alt=A[k].querySelector('img').alt;lb.classList.add('on')}
-A.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();show(i)})});
-lb.querySelector('.x').onclick=function(){lb.classList.remove('on')};lb.querySelector('.pv').onclick=function(){show(k-1)};lb.querySelector('.nx').onclick=function(){show(k+1)};
-lb.addEventListener('click',function(e){if(e.target===lb)lb.classList.remove('on')});
-document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});})();</script></section>
-<section class="blk"><div class="sh"><h2>다른 회차 보기</h2><a class="more" href="index.html#update">전체 아카이브 →</a></div><div class="grid g2"><a class="dl" href="ud-2026.html"><span class="ic" style="background:#e6f6f6;color:#1f8f8f">2026</span><span><b>Update for DI 3차 · 데이터 거버넌스의 이해 및 사례</b><small>데이터 완전성 확립을 위한 데이터 거버넌스 — 실무 적용을 위한 접근방법</small></span><span class="ar">→</span></a><a class="dl" href="ud-2025.html"><span class="ic" style="background:#e6f6f6;color:#1f8f8f">2025</span><span><b>Update for DI 2차 · DI의 이해 및 사례</b><small>Data Governance 확립부터 Audit Trail 검토 · GMP AI 활용까지</small></span><span class="ar">→</span></a><a class="dl" href="index.html"><span class="ic" style="background:#f2f0f7;color:#685890">DIF</span><span><b>DI Forum (코엑스) 2024–2026</b><small>가을 · KOREA LIFE SCIENCE WEEK</small></span><span class="ar">→</span></a></div></section>
-<section class="blk"><div class="dif-ask" role="note" style="display:flex;gap:14px;align-items:flex-start;background:#e6f6f6;border:1px solid #bfe6e6;border-left:6px solid #1f8f8f;border-radius:12px;padding:16px 18px;margin:0 0 14px;line-height:1.6;text-align:left">
- <span aria-hidden="true" style="flex:0 0 auto;background:#1f8f8f;color:#fff;font-weight:800;font-size:12px;letter-spacing:.5px;border-radius:999px;padding:3px 11px;margin-top:2px">알림</span>
- <div><b style="display:block;font-size:16.5px;color:#0e4f4f">해석이 어려웠던 규정·가이드라인을 알려 주세요</b>
- <span style="font-size:14.5px;color:#1a1a1a">규정이나 가이드라인을 읽다가 해석이 분명하지 않았던 부분이 있다면 <a href="mailto:incp@diforum.org?subject=%5BDI%20Forum%5D%20%ED%8A%B9%EB%B3%84%ED%8C%90%20%EC%A3%BC%EC%A0%9C%20%EC%9A%94%EC%B2%AD" style="color:#685890;font-weight:700">incp@diforum.org</a>로 보내 주세요. 10명 이상이 요청해 주신 주제는 <b>특별판 뉴스레터</b>로 다루겠습니다.</span></div>
-</div>
+<section class="blk"><div class="sh"><h2>프로그램 <small>Program</small></h2></div><div class="tw" role="region" aria-label="프로그램 표"><table class="prog"><caption class="sr">프로그램</caption><thead><tr><th scope="col">시간</th><th scope="col">프로그램</th><th scope="col">연사</th></tr></thead><tbody><tr class="mh"><th scope="rowgroup" colspan="3">Day 1 · 2024. 4. 24(수) 14:00 – 16:40 · 8홀 현장세미나실 H</th></tr><tr><th scope="row" class="t">14:10 – 15:00</th><td><span class="tag">Part 1</span>Data Integrity Deployment Strategy &amp; Practice</td><td class="sp">김승현 팀장 · SK바이오사이언스</td></tr><tr><th scope="row" class="t">15:05 – 15:50</th><td><span class="tag">Part 2</span>LIMS · MES 중심의 DI 사례 — 품질경영을 위한 DI 확보방안 (Day 1)</td><td class="sp">김철민 팀장 · 동아ST 품질보증팀</td></tr><tr><th scope="row" class="t">15:55 – 16:40</th><td><span class="tag">Part 3</span>2020년 이후 Warning Letter DI 사례 및 DI를 위한 품질 고도화 전략</td><td class="sp">김정민 대표 · ㈜⁠아이앤씨피</td></tr></tbody><tbody><tr class="mh"><th scope="rowgroup" colspan="3">Day 2 · 2024. 4. 25(목) 12:10 – 16:00 · 3층 302호</th></tr><tr><th scope="row" class="t">12:40 – 13:30</th><td><span class="tag">Part 4</span>Global Trends in Data Integrity (ALCOA++) — DI를 통한 품질 고도화 전략</td><td class="sp">김정민 대표 · ㈜⁠아이앤씨피</td></tr><tr><th scope="row" class="t">13:30 – 14:15</th><td><span class="tag">Part 5</span>LIMS · MES 중심의 DI 사례 — 품질경영을 위한 DI 확보방안 (Day 2)</td><td class="sp">김철민 팀장 · 동아ST 품질보증팀</td></tr><tr class="brk"><th scope="row" class="t">14:15 – 14:30</th><td colspan="2">Break Time</td></tr><tr><th scope="row" class="t">14:30 – 15:15</th><td><span class="tag">Part 6</span>의약품 제조업체 데이터 완전성 지침에 따른 시스템 도입 및 적용 사례</td><td class="sp">대웅제약 품질경영팀</td></tr><tr><th scope="row" class="t">15:15 – 16:00</th><td><span class="tag">Part 7</span>자동화장치 등의 관리를 위한 DI</td><td class="sp">이경호 팀장 · 갈더마코리아 품질보증팀</td></tr></tbody></table></div>
+<p>주최 측 안내 자료 기준이며, 현장 사정에 따라 일부 변경되었을 수 있습니다.</p></section>
+<section class="blk"><div class="sh"><h2>현장 스케치 <small>Photos</small></h2><span>사진을 누르면 크게 볼 수 있습니다</span></div><div class="gal" id="gal9"><a href="img/ud-2024-01.jpg" data-i="0"><img src="img/ud-2024-01.jpg" alt="Update for DI 2024 현장 사진 1" loading="lazy"></a><a href="img/ud-2024-02.jpg" data-i="1"><img src="img/ud-2024-02.jpg" alt="Update for DI 2024 현장 사진 2" loading="lazy"></a><a href="img/ud-2024-03.jpg" data-i="2"><img src="img/ud-2024-03.jpg" alt="Update for DI 2024 현장 사진 3" loading="lazy"></a><a href="img/ud-2024-04.jpg" data-i="3"><img src="img/ud-2024-04.jpg" alt="Update for DI 2024 현장 사진 4" loading="lazy"></a><a href="img/ud-2024-05.jpg" data-i="4"><img src="img/ud-2024-05.jpg" alt="Update for DI 2024 현장 사진 5" loading="lazy"></a><a href="img/ud-2024-06.jpg" data-i="5"><img src="img/ud-2024-06.jpg" alt="Update for DI 2024 현장 사진 6" loading="lazy"></a><a href="img/ud-2024-07.jpg" data-i="6"><img src="img/ud-2024-07.jpg" alt="Update for DI 2024 현장 사진 7" loading="lazy"></a><a href="img/ud-2024-08.jpg" data-i="7"><img src="img/ud-2024-08.jpg" alt="Update for DI 2024 현장 사진 8" loading="lazy"></a><a href="img/ud-2024-09.jpg" data-i="8"><img src="img/ud-2024-09.jpg" alt="Update for DI 2024 현장 사진 9" loading="lazy"></a><a href="img/ud-2024-10.jpg" data-i="9"><img src="img/ud-2024-10.jpg" alt="Update for DI 2024 현장 사진 10" loading="lazy"></a><a href="img/ud-2024-11.jpg" data-i="10"><img src="img/ud-2024-11.jpg" alt="Update for DI 2024 현장 사진 11" loading="lazy"></a><a href="img/ud-2024-12.jpg" data-i="11"><img src="img/ud-2024-12.jpg" alt="Update for DI 2024 현장 사진 12" loading="lazy"></a></div></section>
+<section class="blk"><div class="sh"><h2>기록으로 보는 2024 <small>Archive</small></h2><span>행사 안내 · 프로그램</span></div><div class="gal" id="gal10"><a href="img/ud-2024-a1.jpg" data-i="0"><img src="img/ud-2024-a1.jpg" alt="Update for DI 2024 기록 자료 1" loading="lazy"></a><a href="img/ud-2024-a2.jpg" data-i="1"><img src="img/ud-2024-a2.jpg" alt="Update for DI 2024 기록 자료 2" loading="lazy"></a></div></section>
+<section class="blk"><div class="sh"><h2>다른 회차 보기</h2><a class="more" href="./#update">전체 아카이브 →</a></div><div class="grid g2"><a class="dl" href="ud-2026.html"><span class="ic">2026</span><span><b>Update for DI 3차 · 데이터 거버넌스의 이해 및 사례</b><small>데이터 완전성 확립을 위한 데이터 거버넌스 — 실무 적용을 위한 접근방법</small></span><span class="ar">→</span></a><a class="dl" href="ud-2025.html"><span class="ic">2025</span><span><b>Update for DI 2차 · DI의 이해 및 사례</b><small>Data Governance 확립부터 Audit Trail 검토 · GMP AI 활용까지</small></span><span class="ar">→</span></a><a class="dl" href="./"><span class="ic">DIF</span><span><b>DI Forum (코엑스) 2024–2026</b><small>가을 · KOREA LIFE SCIENCE WEEK</small></span><span class="ar">→</span></a></div></section>
+<section class="blk"><div class="dif-ask" role="note"><span class="stt" aria-hidden="true">알림</span><b>해석이 어려웠던 규정·가이드라인을 알려 주세요</b> <span>규정이나 가이드라인을 읽다가 해석이 분명하지 않았던 부분이 있다면 <a href="mailto:incp@diforum.org?subject=%5BDI%20Forum%5D%20%ED%8A%B9%EB%B3%84%ED%8C%90%20%EC%A3%BC%EC%A0%9C%20%EC%9A%94%EC%B2%AD">incp@diforum.org</a>로 보내 주세요. 10명 이상이 요청해 주신 주제는 <b>특별판 뉴스레터</b>로 다루겠습니다.</span></div>
 <div class="subx" id="subscribe">
  <h2>다음 Update for DI 소식 받기</h2><p>세미나 일정과 자료 공개 소식을 뉴스레터로 보내 드립니다.</p>
  <form class="dif-sub" novalidate>
@@ -45,13 +65,30 @@ document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))
    <input type="text" name="name_" placeholder="이름 (선택)" autocomplete="name" aria-label="이름"><input type="text" name="org" placeholder="소속 (선택)" autocomplete="organization" aria-label="소속">
    <button class="btn b1" type="submit">구독하기</button></div>
   <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
-  <label class="ck"><input type="checkbox" name="c1"> <span>[필수] 개인정보 수집·이용에 동의합니다. (이메일·이름·소속, 구독 해지 시까지 보관) <a href="../privacy.html" target="_blank">처리방침 보기</a></span></label>
+  <label class="ck"><input type="checkbox" name="c1"> <span>[필수] 개인정보 수집·이용에 동의합니다. (이메일·이름·소속, 구독 해지 시까지 보관) <a rel="noopener" href="../privacy.html" target="_blank">처리방침 보기</a></span></label>
   <label class="ck"><input type="checkbox" name="c2"> <span>[필수] DI Forum 뉴스레터·행사 안내 메일 수신에 동의합니다. 메일마다 수신거부 링크가 있습니다.</span></label>
   <div class="msg" role="status" aria-live="polite"></div>
  </form>
  <div class="alt">LinkedIn을 쓰신다면 → <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7487534379242577920" target="_blank" rel="noopener">LinkedIn 뉴스레터로 구독</a></div>
 </div></section>
-</main>
-<footer class="site">DI Forum · Data Integrity Forum<br>Operated by <a href="https://incpcorp.diforum.org" target="_blank" rel="noopener">㈜아이앤씨피 (i&amp;CP Co., Ltd.)</a> · <a href="../privacy.html">개인정보 처리방침</a></footer>
-<script src="../assets/config.js"></script><script src="../assets/subscribe.js"></script>
-</body></html>
+</div></main>
+
+<footer class="ft ink"><div class="wrap">
+ <span class="badge"><img src="../assets/icp-logo.png" alt="I&amp;CP 아이앤씨피" width="300" height="167"></span>
+ <div><p>DI Forum · Data Integrity Forum</p><p>Operated by ㈜⁠아이앤씨피 (I&amp;CP Co., Ltd.)</p><p>incp@diforum.org</p><p>ⓒ 2026 아이앤씨피(I&amp;CP)</p></div>
+ <div id="connect"><h2>채널</h2><ul>
+  <li><a class="ext" href="https://www.facebook.com/incpcorp" target="_blank" rel="noopener">Facebook</a></li>
+  <li><a class="ext" href="https://www.linkedin.com/company/incpcorp" target="_blank" rel="noopener">LinkedIn</a></li>
+  <li><a class="ext" href="https://www.instagram.com/incpcorp" target="_blank" rel="noopener">Instagram</a></li>
+  <li><a class="ext" href="https://www.youtube.com/@incpcorp" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+ <div><h2>안내</h2><ul>
+  <li><a href="../privacy.html">개인정보 처리방침</a></li>
+  <li><a href="../rss.xml">RSS</a></li>
+  <li><a class="ext" href="https://www.incpcorp.com/" target="_blank" rel="noopener">㈜⁠아이앤씨피 홈페이지</a></li>
+  <li><a class="ext" href="https://www.incpcorp.com/contact" target="_blank" rel="noopener">컨설팅 문의</a></li></ul></div>
+</div></footer>
+<script src="../assets/config.js"></script>
+<script src="../assets/subscribe.js?v=f5adf812"></script>
+<script src="../assets/df.js?v=30d69c8a"></script>
+</body>
+</html>
