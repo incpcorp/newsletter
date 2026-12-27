@@ -3,7 +3,7 @@
     python .github/scripts/build_seo.py           # 생성(저장소 루트에 sitemap.xml·rss.xml)
     python .github/scripts/build_seo.py --check   # 생성 결과 검증(XML 파싱·URL↔파일·robots.txt)
 
-- sitemap: 첫 화면, 루트의 뉴스레터 호별 페이지(YYYY-MM-주제.html), update/·forum/·library/ 아래 페이지.
+- sitemap: 첫 화면, 루트의 뉴스레터 호별 페이지(YYYY-MM-주제.html), know/(지식 글)·video/·update/·forum/·library/ 아래 페이지.
   lastmod는 파일의 git 마지막 커밋 시각. 허용 목록 밖·noindex·canonical이 다른 주소인 페이지는 빼고 목록을 출력한다.
 - rss: update/feed.json(DI 동향 최근 글)에서 만든다. sitemap에 실린 update/<no>.html 글만 넣는다.
   feed.json이 깨져 있으면 기존 rss.xml을 그대로 두고 sitemap은 계속 갱신한다.
@@ -34,6 +34,8 @@ INCLUDE = [
     r'forum/[^/]+\.html',
     r'library/(?:[^/]+/)?index\.html',
     r'en/index\.html',                   # 영문 소개(2026-11-27)
+    r'know/(?:[^/]+/)?index\.html',      # 지식 글(2026-12-27)
+    r'video/index\.html',                # 영상 모음(2026-12-27)
 ]
 RSS_ITEM = r'update/[0-9]{6}(?:-[0-9]+)?\.html'   # RSS에는 DI 동향 글만
 SAFE_PATH = re.compile(r'[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*')   # URL에 그대로 쓸 수 있는 경로만
@@ -198,7 +200,7 @@ def build_rss(public):
            '<channel>',
            '  <title>DI 동향 · Update for Data Integrity | DI Forum</title>',
            f'  <link>{SITE}/</link>',
-           '  <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by i&amp;CP</description>',
+           '  <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>',
            '  <language>ko</language>']
     if items:
         out.append(f'  <lastBuildDate>{format_datetime(items[0][0])}</lastBuildDate>')
@@ -241,6 +243,8 @@ def check():
             errs.append(f'sitemap lastmod 형식 오류: {lm}')
     if len(locs) != len(set(locs)):
         errs.append('sitemap에 중복 URL')
+    errs += [f'sitemap에 빠진 공개 페이지: {u}' for u in sorted(public - set(locs))]
+    errs += [f'sitemap에 공개 대상이 아닌 URL: {u}' for u in sorted(set(locs) - public)]
     for loc in locs:
         rel = rel_of(loc)
         if not rel:

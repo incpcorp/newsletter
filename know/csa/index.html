@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 0644d89ea3 -->
+<html lang="ko" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>컴퓨터 소프트웨어 보증(CSA)이란 | DI Forum 지식</title>
+<meta name="description" content="위험이 큰 기능에 검증 노력을 모으고, 나머지는 필요한 만큼 확인하고 기록한다.">
+<link rel="canonical" href="https://diforum.org/know/csa/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="DI Forum"><meta property="og:title" content="컴퓨터 소프트웨어 보증(CSA)이란 | DI Forum 지식"><meta property="og:description" content="위험이 큰 기능에 검증 노력을 모으고, 나머지는 필요한 만큼 확인하고 기록한다."><meta property="og:url" content="https://diforum.org/know/csa/"><meta property="og:image" content="https://diforum.org/icon-512.png">
+<meta name="theme-color" content="#0B1733">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="../../favicon.ico?v=2" sizes="48x48"><link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../../assets/df.css?v=cbc8ea0f">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="fam ink"><div class="wrap">
+ <ul aria-label="아이앤씨피가 운영하는 사이트">
+  <li><a class="ext" href="https://www.incpcorp.com/" target="_blank" rel="noopener">㈜⁠아이앤씨피</a></li>
+  <li><a href="../../" aria-current="true">DI Forum</a></li>
+  <li><a class="ext" href="https://campus.incpcorp.com/" target="_blank" rel="noopener">온새미로 캠퍼스</a></li>
+ </ul>
+ <ul class="lang" aria-label="언어"><li><a href="../../" aria-current="true">한국어</a></li><li><a href="../../en/" lang="en" hreflang="en">English</a></li></ul>
+</div></div>
+<header class="hd"><div class="wrap">
+ <a class="logo dlogo" href="../../" aria-label="DI Forum 첫 화면">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><rect class="bg" width="64" height="64" rx="14"/><svg x="7" y="7" width="50" height="50" viewBox="8 8 90 90"><circle cx="40" cy="62" r="19" fill="none" stroke="#fff" stroke-width="15"/><rect x="52" y="14" width="15" height="67.5" rx="7.5" fill="#fff"/><rect x="52" y="60" width="15" height="21.5" fill="#fff"/><rect x="76" y="43" width="15" height="38.5" rx="7.5" fill="#fff"/><circle class="dot" cx="83.5" cy="26.5" r="8.5"/></svg></svg>
+  <span class="wm">DI Forum</span></a>
+ <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="gnav">메뉴</button>
+ <nav aria-label="주 메뉴"><ul class="nav" id="gnav">
+  <li><a href="../../#issues">뉴스레터</a></li>
+  <li><a href="../../know/" aria-current="page">지식</a></li>
+  <li><a href="../../update/">DI 동향</a></li>
+  <li><a href="../../video/">영상</a></li>
+  <li><a href="../../forum/">포럼</a></li>
+  <li><a href="../../library/">자료실</a></li>
+  <li class="m-only"><a href="../../#subscribe">뉴스레터 구독</a></li>
+ </ul></nav>
+ <div class="hd-r">
+  <button class="sbtn" id="sopen" type="button" aria-haspopup="dialog" aria-label="검색 열기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lbl">검색</span><kbd aria-hidden="true">/</kbd></button>
+  <a class="btn pri" href="../../#subscribe">뉴스레터 구독</a>
+ </div>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="kn-hd"><div class="wrap">
+ <p class="crumb"><a href="../../">DI Forum</a> / <a href="../../know/">지식</a> / 컴퓨터 소프트웨어 보증(CSA)이란</p>
+ <h1 tabindex="-1">컴퓨터 소프트웨어 보증(CSA)이란</h1>
+ <p class="lede">컴퓨터 소프트웨어 보증(CSA, Computer Software Assurance)은 미국 식품의약국(FDA)이 의료기기 생산과 품질경영시스템에 쓰는 소프트웨어를 대상으로 낸 지침에서 나온 접근법입니다. 지침이 CSA를 어떻게 정의하는지 풀고, 제약 현장에서 ISPE(국제제약기술협회)의 가이드 GAMP(Good Automated Manufacturing Practice) 5 2nd Edition과 컴퓨터화 시스템 밸리데이션(CSV)에 어떻게 이어지는지 설명합니다.</p>
+ <dl class="docmeta"><div><dt>글 버전(Version)</dt><dd>v1.0</dd></div><div><dt>자료 확인일</dt><dd>2026-12-26~27</dd></div><div><dt>작성</dt><dd>㈜⁠아이앤씨피(I&amp;CP)</dd></div><div><dt>용어 기준</dt><dd>아이앤씨피 용어 규칙, 식약처 용어집</dd></div></dl>
+ <nav aria-label="지식 글"><ul class="ktabs"><li><a href="../../know/di/">데이터 완전성</a></li><li><a href="../../know/csv/">CSV</a></li><li><a href="../../know/csa/" aria-current="page">CSA</a></li><li><a href="../../know/ai/">AI·디지털 전환</a></li></ul></nav>
+</div></div>
+<div class="wrap kbody">
+ <nav class="toc" aria-label="이 글의 차례"><details open><summary class="h">이 글의 차례</summary><ol><li><a href="#k-one">한 문장으로</a></li><li><a href="#k-def">기관별 정의와 해석</a></li><li><a href="#k-cmp">CSV와 CSA, 같은 것과 다른 것</a></li><li><a href="#k-kr">국내 GMP 현장에서 쓸 때</a></li><li><a href="#k-ref">근거 문서</a></li><li><a href="#k-abbr">약어 풀이</a></li><li><a href="#k-rev">개정 이력</a></li><li><a href="#k-nl">이어서 읽을 뉴스레터</a></li></ol></details></nav>
+ <article class="art">
+  <div class="txt"><h2 id="k-one">한 문장으로</h2><p class="one">위험이 큰 기능에 검증 노력을 모으고, 나머지는 필요한 만큼 확인하고 기록한다.</p><p>아이앤씨피가 아래 문서의 취지를 한 문장으로 줄인 것입니다. 인용이 아닙니다.</p>
+<h2 id="k-def">기관별 정의와 해석</h2><p>FDA 지침과 ISPE 자료의 문장은 옮기지 않았습니다. 정의가 있는 위치와 발행 기관의 주소를 적고, 내용은 아이앤씨피의 글로 풀었습니다. ISPE 가이드는 아이앤씨피가 보유한 본문에서 아래에 적은 절을 찾아 대조했습니다(2026년 12월 27일). 이 FDA 지침의 대상은 의료기기 생산과 품질경영시스템에 쓰는 소프트웨어입니다. 의약품 제조 및 품질관리 기준(GMP)에 직접 적용되는 문서가 아니라는 점을 먼저 밝혀 둡니다.</p><article class="src"><header class="src-h"><h3>FDA</h3><span class="stt f">최종 2026-02-03</span></header><p class="src-m"><b class="src-t">FDA, Computer Software Assurance for Production and Quality Management System Software</b>미국 식품의약국(FDA) 의료기기·방사선보건센터(CDRH)와 생물의약품평가연구센터(CBER), 2026년 2월 3일 발행. 2025년 9월 24일 버전(제목 Computer Software Assurance for Production and Quality System Software)을 대체합니다. 정의는 V절(5쪽), 위험 구분은 V.A.2(8~11쪽), 테스트(식약처 표기: 시험) 방법은 V.A.4(12~14쪽). <a class="ext" href="https://www.fda.gov/media/188844/download" target="_blank" rel="noopener">발행 기관 문서 열기<span class="sr">: FDA</span></a></p><div class="rd"><span class="lb">해석</span><p>CSA에서 확인할 일의 양을 정하는 것은 위험입니다. 기능마다 잘못 움직였을 때 기기의 안전과 품질에 어떤 일이 생기는지를 먼저 따집니다. 영향이 큰 기능에는 확인을 더하고, 영향이 작은 기능에는 덜어 냅니다. 이렇게 해서 얻으려는 것은 이 소프트웨어를 정해 둔 용도에 써도 된다는 근거이고, 그 근거는 쓰는 동안에도 계속 유효해야 합니다.</p><p>핵심어는 셋입니다. 의도된 용도, 위험 기반, 최소 부담. 같은 절은 CSA가 소프트웨어를 전주기에 걸쳐 통제된 상태로 유지하는 일이라고 밝히고, 그 상태를 괄호 안에 「validated state」(밸리데이션된 상태)라고 적습니다.</p><p>위험은 둘로 나눕니다. 기능이 의도대로 작동하지 않을 때 안전을 해칠 수 있는 품질 문제로 이어지면 「높은 공정 위험」, 그렇지 않으면 「높지 않은 공정 위험」입니다(V.A.2). 높은 쪽에는 스크립트 테스트나 스크립트와 비스크립트를 섞은 방식을, 높지 않은 쪽에는 시나리오 테스트, 오류 추정, 탐색적 테스트 같은 비스크립트 테스트를 고려할 수 있다고 합니다(V.A.4).</p><p>비스크립트 테스트는 소프트웨어를 실제로 돌려 보되, 테스트하는 사람이 할 일을 테스트 케이스에 글로 미리 정해 두지 않는 방식입니다(V.A.4, 13쪽).</p><p>이 지침은 FDA의 「General Principles of Software Validation」을 보충하고 그 6절을 대체합니다(I절). 각주 25는 테스트 방법의 참고 자료로 GAMP 5 2nd Edition을 듭니다.</p><p>아이앤씨피의 해석: CSA는 밸리데이션을 없애는 것이 아니라 밸리데이션을 하는 방법으로 읽습니다. 제목이 2025년 9월 버전의 「Quality System」에서 「Quality Management System」으로 바뀌었으므로, 인용할 때는 발행일을 함께 적습니다. 2026년 2월 버전에는 FDA가 품질경영시스템 규정(QMSR, 21 CFR 820)을 고친 데 맞춘 수정이 들어 있습니다(발행 이력, 38쪽).</p></div></article><article class="src"><header class="src-h"><h3>ISPE, GAMP</h3><span class="stt f">가이드 2022-07, 기고문 2024-09</span></header><p class="src-m"><b class="src-t">ISPE GAMP 5 2nd Edition, ISPE GAMP RDI Good Practice Guide: Data Integrity by Design, Pharmaceutical Engineering 2024년 9·10월호 「Finding the Assurance in Computer Software Assurance」</b>ISPE(국제제약기술협회). GAMP 5 2nd Edition(2022년 7월)에서 CSA와 이어지는 곳은 1.1절(10쪽), 8.5.3절(81쪽), 부록 D5의 25.5.1~25.5.2절(220~224쪽)입니다. 실무 가이드 「Data Integrity by Design」(2020년)은 부록 S2(147쪽부터)에서 CSA만 따로 다룹니다. FDA가 첫 초안(2022년 9월)을 내기 전에 쓴 글입니다. ISPE 학술지 Pharmaceutical Engineering 2024년 9·10월호 기고문은 「Background on CSA」 절에 GAMP 실무 모임의 입장을 실었습니다. 이 기고문이 가리키는 FDA 문서는 2022년 초안입니다. <a class="ext" href="https://ispe.org/pharmaceutical-engineering/september-october-2024/finding-assurance-computer-software-assurance" target="_blank" rel="noopener">Pharmaceutical Engineering 기고문 열기</a> <a class="ext" href="https://ispe.org/publications/guidance-documents/gamp-5-guide-2nd-edition" target="_blank" rel="noopener">GAMP 5 2nd Edition 안내 쪽 열기</a></p><div class="rd"><span class="lb">해석</span><p>GAMP 5 2nd Edition은 FDA의 CSA 초안보다 두 달 먼저 나왔지만, FDA가 의료기기 품질 프로그램(Case for Quality)에서 다듬던 보증의 생각을 이미 반영했습니다(1.1절). 화면 캡처는 모든 테스트에 붙이지 않고, 손으로 적기 어려운 결과나 전후를 견주어야 할 때처럼 쓸모가 있을 때만 남기게 합니다(8.5.3절). 부록 D5는 비스크립트 테스트의 방식마다 남길 기록을 표로 정리합니다. 계획 없이 해 보는 애드혹(ad-hoc) 테스트에도 확인한 기능의 요약, 문제와 처리 결과, 결론, 수행자와 날짜가 남습니다(표 25.2, 221쪽).</p><p>「Data Integrity by Design」 부록 S2는 테스트의 목적을 결함을 찾는 데 둡니다. 그래서 세세한 테스트 문서를 미리 쓰는 시간, 통과할 때까지 되풀이하는 예행 테스트, 많은 증빙을 비효율로 꼽습니다(149~150쪽). 공급업체가 이미 한 테스트는 되풀이하지 않고 활용할 수 있다고 봅니다. 공급업체의 품질시스템을 평가한 뒤 그 테스트를 믿고 쓰거나, 테스트 결과를 직접 검토해서 씁니다(151쪽).</p><p>기고문은 CSA를 반기면서도 완전히 새로운 방법으로 보지는 않습니다. GAMP 5 2nd Edition대로 일하는 회사라면 이미 같은 길에 있다는 것이 GAMP 실무 모임의 생각입니다. 이름에 밸리데이션 대신 보증(assurance)을 쓴 까닭은 다루는 범위가 더 넓기 때문이라고 풀이합니다.</p><p>FDA 최종 지침(2026년 2월)에 대한 ISPE의 공식 입장문은 찾지 못했습니다.</p><p>아이앤씨피의 해석: 제약 현장에서 「CSA를 도입한다」는 말은, GAMP 5 2nd Edition의 비판적 사고와 위험 기반 테스트를 절차서에 반영한다는 뜻으로 쓰는 편이 정확합니다. 식약처 고시 [별표 9] 2.1도 밸리데이션 범위를 문서화된 위험평가로 정하라고 요구합니다.</p></div></article>
+<h2 id="k-cmp">CSV와 CSA, 같은 것과 다른 것</h2><p>왼쪽 칸은 아이앤씨피가 현장에서 본 관행을 정리한 것이며 규정의 요구가 아닙니다. 오른쪽 칸은 FDA 지침의 내용입니다.</p><p class="swipe">표는 옆으로 밀어 볼 수 있습니다.</p><div class="tw" role="region" aria-labelledby="kcap1"><table class="ctab"><caption id="kcap1">표 1. 문서 중심으로 굳어진 CSV 관행과 CSA의 접근</caption><thead><tr><th scope="col">구분</th><th scope="col">문서 중심으로 굳어진 CSV 관행</th><th scope="col">CSA의 접근(FDA 지침)</th></tr></thead><tbody><tr><th scope="row">출발점</th><td>모든 기능을 같은 깊이로 테스트</td><td>의도된 용도와 공정 위험부터 판단</td></tr><tr><th scope="row">테스트 방식</th><td>단계별 스크립트 테스트</td><td>위험에 따라 스크립트, 비스크립트, 둘을 섞은 방식 가운데 선택</td></tr><tr><th scope="row">기록</th><td>단계마다 증빙 첨부</td><td>확인한 위험에 견주어 필요한 만큼의 기록(V.A.6)</td></tr><tr><th scope="row">공급업체 자료</th><td>같은 테스트를 다시 수행</td><td>개발사·공급업체가 한 활동을 평가해 활용</td></tr><tr><th scope="row">목표</th><td colspan="2">같습니다. 의도된 용도에 맞고, 밸리데이션된 상태를 유지하는 것</td></tr></tbody></table></div><h2 id="k-kr">국내 GMP 현장에서 쓸 때</h2><ul><li>이 지침의 대상은 의료기기 생산과 품질경영시스템에 쓰는 소프트웨어입니다. 의약품 제조소의 기준은 식약처 고시 [별표 9]와 PIC/S(의약품실사상호협력기구) Annex 11입니다.</li><li>위험평가를 먼저 문서로 남깁니다. 테스트 방식을 고른 이유가 그 평가에서 나와야 합니다.</li><li>비스크립트 테스트를 해도 기록은 남깁니다. 무엇을 확인했고 무엇이 나왔으며 누가 언제 했는지 적습니다(지침 V.A.6과 Table 1 참조).</li><li>실태조사에서 설명할 수 있어야 합니다. 「왜 이 기능은 이 깊이로 테스트했는가」에 위험평가로 답합니다.</li></ul><p>영상으로 먼저 보기: <a class="ext" href="https://www.youtube.com/watch?v=nIbWW80Y7UA&amp;list=PLFH93vn63EVA" target="_blank" rel="noopener">「CSA란? CSV와 무엇이 다른가」(3분 38초)</a>, <a class="ext" href="https://www.youtube.com/watch?v=j-HR3VMRdTs&amp;list=PLBpy4L9TVgDo" target="_blank" rel="noopener">「CSV, 이렇게 바뀌었습니다: GAMP 5 2판과 FDA CSA 핵심」(3분 39초, 영상 제목 그대로)</a></p>
+<h2 id="k-ref">근거 문서</h2><p>2026년 12월 26일과 27일에 확인한 자료입니다.</p><p class="swipe">표는 옆으로 밀어 볼 수 있습니다.</p><div class="tw" role="region" aria-labelledby="kref"><table class="ctab reft"><caption id="kref">표 2. 근거 문서의 발행 정보</caption><thead><tr><th scope="col">문서</th><th scope="col">발행과 상태</th></tr></thead><tbody><tr><th scope="row">FDA, Computer Software Assurance for Production and Quality Management System Software</th><td>2026-02-03 최종</td></tr><tr><th scope="row">ISPE GAMP 5: A Risk-Based Approach to Compliant GxP Computerized Systems (Second Edition)</th><td>2022-07 발행, 본문 유료</td></tr><tr><th scope="row">ISPE GAMP RDI Good Practice Guide: Data Integrity by Design</th><td>2020년 발행, 본문 유료</td></tr><tr><th scope="row">Pharmaceutical Engineering 2024년 9·10월호 「Finding the Assurance in Computer Software Assurance」</th><td>2024-09</td></tr></tbody></table></div>
+<h2 id="k-abbr">약어 풀이</h2><details class="kb-d"><summary>이 글에 나오는 약어 11개</summary><p class="swipe">표는 옆으로 밀어 볼 수 있습니다.</p><div class="tw" role="region" aria-labelledby="kabb"><table class="ctab"><caption id="kabb">표 3. 이 글에 나오는 약어</caption><thead><tr><th scope="col">약어</th><th scope="col">원어</th><th scope="col">우리말 풀이</th></tr></thead><tbody><tr><th scope="row">CBER</th><td lang="en">Center for Biologics Evaluation and Research</td><td>FDA 생물의약품평가연구센터</td></tr><tr><th scope="row">CDRH</th><td lang="en">Center for Devices and Radiological Health</td><td>FDA 의료기기·방사선보건센터</td></tr><tr><th scope="row">CFR</th><td lang="en">Code of Federal Regulations</td><td>미국 연방규정집. 21 CFR은 제21편</td></tr><tr><th scope="row">CSA</th><td lang="en">Computer Software Assurance</td><td>컴퓨터 소프트웨어 보증</td></tr><tr><th scope="row">CSV</th><td lang="en">Computerized System Validation</td><td>컴퓨터화 시스템 밸리데이션</td></tr><tr><th scope="row">FDA</th><td lang="en">U.S. Food and Drug Administration</td><td>미국 식품의약국</td></tr><tr><th scope="row">GAMP</th><td lang="en">Good Automated Manufacturing Practice</td><td>컴퓨터화 시스템을 다루는 ISPE 실무 모임과 그 가이드의 이름</td></tr><tr><th scope="row">GMP</th><td lang="en">Good Manufacturing Practice</td><td>의약품 제조 및 품질관리 기준</td></tr><tr><th scope="row">ISPE</th><td lang="en">International Society for Pharmaceutical Engineering</td><td>국제제약기술협회</td></tr><tr><th scope="row">PIC/S</th><td lang="en">Pharmaceutical Inspection Co-operation Scheme</td><td>의약품실사상호협력기구</td></tr><tr><th scope="row">QMSR</th><td lang="en">Quality Management System Regulation</td><td>FDA의 의료기기 품질경영시스템 규정(21 CFR 820)</td></tr></tbody></table></div></details>
+<h2 id="k-rev">개정 이력</h2><table class="ctab i-rev"><caption>표 4. 개정 이력</caption><thead><tr><th scope="col">버전</th><th scope="col">날짜</th><th scope="col">내용</th></tr></thead><tbody><tr><th scope="row">v1.0</th><td>2026-12-27</td><td>첫 게시 버전</td></tr></tbody></table>
+<h2 id="k-nl">이어서 읽을 뉴스레터</h2><div class="nlk"><a href="../../2026-11-special-ai-2.html"><span class="mt">Special 05 · 2026.11.11</span><span class="ti">AI 도입은, 시스템 하나를 도입하는 일입니다</span></a></div></div>
+  <p class="cap cpy">ⓒ 2026 아이앤씨피(I&amp;CP) · 무단 전재·복제 금지</p><div class="next"><a class="btn pri ext" href="https://www.incpcorp.com/contact" target="_blank" rel="noopener">아이앤씨피에 컨설팅 문의</a><a class="btn ln" href="../../know/ai/">다음 글: AI·디지털 전환</a></div>
+ </article>
+</div>
+</main>
+<footer class="ft ink"><div class="wrap">
+ <span class="badge"><img src="../../assets/icp-logo.png" alt="I&amp;CP 아이앤씨피" width="300" height="167"></span>
+ <div><p>DI Forum · Data Integrity Forum</p><p>Operated by ㈜⁠아이앤씨피 (I&amp;CP Co., Ltd.)</p><p>incp@diforum.org</p><p>ⓒ 2026 아이앤씨피(I&amp;CP)</p></div>
+ <div id="connect"><h2>채널</h2><ul>
+  <li><a class="ext" href="https://www.facebook.com/incpcorp" target="_blank" rel="noopener">Facebook</a></li>
+  <li><a class="ext" href="https://www.linkedin.com/company/incpcorp" target="_blank" rel="noopener">LinkedIn</a></li>
+  <li><a class="ext" href="https://www.instagram.com/incpcorp" target="_blank" rel="noopener">Instagram</a></li>
+  <li><a class="ext" href="https://www.youtube.com/@incpcorp" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+ <div><h2>안내</h2><ul>
+  <li><a href="../../privacy.html">개인정보 처리방침</a></li>
+  <li><a href="../../rss.xml">RSS</a></li>
+  <li><a class="ext" href="https://www.incpcorp.com/" target="_blank" rel="noopener">㈜⁠아이앤씨피 홈페이지</a></li>
+  <li><a class="ext" href="https://www.incpcorp.com/contact" target="_blank" rel="noopener">컨설팅 문의</a></li></ul></div>
+</div></footer>
+<script src="../../assets/df.js?v=30d69c8a"></script>
+</body>
+</html>
