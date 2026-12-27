@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 7ff29a428a -->
+<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 37faf162c8 -->
 <html lang="ko" data-root="">
 <head>
 <meta charset="utf-8">
@@ -17,7 +17,16 @@
 --flow:linear-gradient(115deg,var(--a7),var(--b8) 48%,var(--c7));--fline:linear-gradient(90deg,var(--a5),var(--b5) 50%,var(--c5));--flite:linear-gradient(90deg,var(--a3),var(--b3) 50%,var(--c3));
 --ink9:#0E1633;--ink8:#13244B;--ink7:#183463;--brand:#4B5C90;--brand-d:#1D3566;--teal:#3BBBBC;--teal-d:#127476;--std:#1D3566;--std-l:#E6EDFB;
 --paper:#F4F6FA;--line:#D9DEE8;--line2:#BFC7D8;--tx:#141A2E;--tx2:#48516A;--tx3:#636C86;--on:#F0F3FB;--on2:#CBD3E7;--on3:#B3BDD8;
---df:1;--sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--focus:var(--teal-d)}
+--df:2;--sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--focus:var(--teal-d);
+/* gut 본문의 양옆 여백, edge 머리글의 양옆 여백, hh 위에 붙는 머리글의 높이, sg 두 칸 사이, vh 화면 높이. 여백은 아이앤씨피 홈페이지와 같은 식이다 */
+--gut:28px;--edge:28px;--hh:71px;--sg:64px;--vh0:100vh;--vh:var(--vh0)}
+@property --vh0{syntax:"<length>";inherits:true;initial-value:0px}
+@media (max-width:640px){:root{--gut:20px;--edge:20px;--hh:63px}
+}
+@media (min-width:981px){:root{--gut:36px;--edge:32px;--hh:83px}
+}
+@media (min-width:1180px){:root{--gut:max(56px + (100vw - 1180px)*.135,(100vw - 1440px)/2);--edge:clamp(32px,2.7vw,52px)}
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);font-size:17px;line-height:1.75;color:var(--tx);background:#fff;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
@@ -32,7 +41,8 @@ ul,ol{list-style:none}
 .tw,.fam .wrap,.sres,#ssug{position:relative}
 .skip{position:absolute;left:12px;top:-80px;background:var(--ink8);color:#fff;padding:10px 16px;z-index:100;border-radius:4px}
 .skip:focus{top:12px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.wrap{padding:0 var(--gut)}
+.fam .wrap,.hd .wrap{padding-left:var(--edge);padding-right:var(--edge)}
 .ext::after{content:"\2060\2197";font-size:.8em;margin-left:.25em}
 .fam{background:linear-gradient(90deg,var(--a9),var(--b9) 50%,var(--c9));color:var(--on2);font-size:13.5px}
 .fam .wrap{display:flex;justify-content:space-between;align-items:center;min-height:38px}
@@ -113,6 +123,7 @@ dialog.sd::backdrop{background:rgba(21,17,42,.6)}
 .toc a[aria-current=true]{color:var(--tx);font-weight:700;border-left-color:var(--brand-d)}
 .art{max-width:45em;min-width:0}
 .art h2{font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.35;margin-top:68px;scroll-margin-top:96px}
+.side h2{scroll-margin-top:96px}
 .art h2:first-child{margin-top:0}
 .art>p,.art>ul{margin-top:14px}
 .art>ul li{padding-left:18px;position:relative;margin-top:6px}
@@ -138,7 +149,6 @@ dialog.sd::backdrop{background:rgba(21,17,42,.6)}
 .ft .wrap{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:640px){body{font-size:16.5px}
-.wrap{padding:0 20px}
 .hd .wrap{gap:10px;min-height:60px}
 .logo img{height:32px}
 .docmeta div{border-right:0;border-bottom:1px solid var(--line);width:50%}
@@ -193,12 +203,13 @@ html:not(.mv) *,html:not(.mv) *::before,html:not(.mv) *::after{animation:none!im
 .ctab small{display:block;font-weight:400;color:var(--tx3);font-size:13px;white-space:normal}
 .art>ul.refs li{padding-left:0}
 .art>ul.refs li::before{content:none}
-.pn{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;font-size:15px;align-items:start}
+.pn{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;font-size:15px;align-items:start}
 .pn a{text-decoration:none}
 .pn .l{font-size:13px;color:var(--tx3);display:block}
 .pn .t{font-weight:600;display:block}
 .pn a:hover .t{text-decoration:underline;text-underline-offset:4px}
-.rel{margin-top:56px;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.side{margin-top:32px}
+.rel{border:1px solid var(--line2);border-radius:8px;overflow:hidden}
 .rel-h{background:var(--flow);color:var(--on);padding:18px 24px}
 .rel-h h2{letter-spacing:-.02em;font-size:21px;font-weight:700;color:#fff;margin:0}
 .rel-h p{font-size:14.5px;color:var(--on2);margin-top:2px}
@@ -284,6 +295,7 @@ html:not(.mv) *,html:not(.mv) *::before,html:not(.mv) *::after{animation:none!im
 .toc ol{margin:0 16px 14px}
 }
 .cpy{margin-top:36px}
+.side>h2{font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
 .docmeta dt{font-size:13px}
 a.ext.noar::after{content:none}
 @media (max-width:640px){.txt .i-takeaway,.txt .i-qbox,.txt .i-ct,.txt .i-sum{padding:16px 18px}
@@ -296,8 +308,6 @@ a.ext.noar::after{content:none}
 .rel-h *{color:var(--tx)!important}
 .refs,.pn{background:none;border-top:2px solid var(--tx)}
 }
-@media (min-width:981px) and (max-width:1302px){.top{right:8px}
-}
 html:not(.js) .sbtn,html:not(.js) .mbtn{display:none}
 @media (max-width:980px){html:not(.js) .hd .wrap{flex-wrap:wrap;padding-bottom:8px}
 html:not(.js) .nav{display:flex;position:static;flex-flow:row wrap;border:0;padding:0;order:3}
@@ -307,6 +317,80 @@ html:not(.js) .nav a{border:0;padding:8px 10px}
 .sres .none{padding:22px 18px;color:var(--tx2)}
 .ainote{margin-top:16px;font-size:14px;color:var(--tx3);line-height:1.7}
 .sres .none a{color:var(--teal-d);font-weight:600}
+@media screen and (min-width:981px){:root{--rc:calc((100% - var(--sg))*1.08/2.08)}
+.fam ul:first-child{margin-left:-14px}
+.fam .lang{margin-right:-14px}
+.hd .wrap{min-height:79px;align-items:stretch;gap:0;padding-right:0}
+.dlogo{align-self:center}
+.dlogo svg{width:42px;height:42px}
+.dlogo .wm{font-size:22px}
+.nav{height:100%;gap:0;margin-left:clamp(18px,3.2vw,64px)}
+.nav li:not(.m-only){display:flex}
+.nav a,.nav a[aria-current=page]{display:flex;align-items:center;padding:0 clamp(9px,1.05vw,22px);font-size:17px;white-space:nowrap;border-radius:0}
+.nav a[aria-current=page]{box-shadow:inset 0 -3px var(--brand-d)}
+.hd-r{align-items:stretch;gap:0}
+.hd .sbtn,.hd .btn.pri{border:0;border-radius:0;min-height:0}
+.hd .sbtn{border-left:1px solid var(--line);padding:0 clamp(16px,1.7vw,30px)}
+.hd .sbtn:hover{background:var(--paper);color:var(--tx)}
+.hd .btn.pri{padding:0 clamp(20px,2.7vw,48px);font-size:17px}
+.hd :focus-visible{outline-offset:-4px}
+.h2{font-size:clamp(34px,20px + 1.75vw,45px);line-height:1.27;letter-spacing:-.03em;text-wrap:balance}
+.kh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:18px var(--sg);align-items:start}
+.kh .lede{margin-top:6px;max-width:none}
+.wrap>.h2+ul{margin-top:36px}
+.cap{max-width:none}
+.toc li a{text-wrap:pretty}
+.kn-hd{padding-top:44px}
+.kn-hd.end{padding-bottom:46px}
+.kh>div:nth-child(2){align-self:end}
+.kh>nav{grid-column:1/-1}
+.kn-hd h1{font-size:clamp(34px,2.8vw,40px);line-height:1.24;text-wrap:balance}
+.kh .lede{margin-top:0}
+.kh .docmeta{width:100%;overflow:hidden}
+.kh .docmeta div{flex:1 1 auto;margin:0 -1px -1px 0;border-bottom:1px solid var(--line)}
+.kh .docmeta div:first-child:nth-last-child(5),.kh .docmeta div:first-child:nth-last-child(5)~div{flex-basis:30%}
+.kbody{grid-template-columns:220px minmax(0,1fr);column-gap:clamp(40px,3.8vw,52px);row-gap:0}
+.toc{grid-row:1/span 3;top:calc(var(--hh) + 24px);max-height:calc(var(--vh) - var(--hh) - 40px)}
+.art{max-width:none}
+.art,.side,.pn{grid-column:2}
+.art h2,.side h2{scroll-margin-top:calc(var(--hh) + 24px)}
+.txt>p,.txt>ul:not([class]),.txt>ol:not([class]){max-width:48em}
+.txt>p.i-sm,.txt>p.ainote{max-width:56em}
+.side{margin-top:56px}
+.pn{margin-top:48px}
+.ft .wrap{gap:36px clamp(40px,5vw,72px);padding:0 var(--gut)}
+.top{right:8px;bottom:14px;width:52px;min-height:52px;padding:0 9px;border-radius:50%;font-size:13px;line-height:1.3}
+}
+@media screen and (min-width:981px) and (max-width:1439px){.kh .docmeta div:first-child:nth-last-child(4),.kh .docmeta div:first-child:nth-last-child(4)~div{flex-basis:45%}
+}
+@media screen and (min-width:1180px){.top{right:min(calc((var(--gut) - 52px)/2),44px)}
+}
+@media screen and (min-width:1400px){.kbody{grid-template-columns:190px minmax(0,1fr) 246px;column-gap:40px}
+.toc{grid-row:1/span 2}
+.side{grid-column:3;grid-row:1;align-self:start;margin-top:0}
+.side.st{position:sticky;top:calc(var(--hh) + 24px)}
+.side>h2{font-size:20px}
+.side .rel-h{padding:14px 18px}
+.side .rel-h h2{font-size:17px}
+.side .rel-h p{font-size:14px;line-height:1.6}
+.side .rel ul{padding:2px 18px}
+.side .rel .acts{padding:12px 18px 18px;gap:8px}
+.side .rel li a{flex-direction:column;gap:1px;padding:11px 0;font-size:16px;line-height:1.55}
+.side .rel li a span:nth-child(2){font-size:14px;text-align:left}
+.side .acts .btn{flex:1 1 100%}
+.txt .i-tab.i-c4{min-width:0}
+}
+@media screen and (min-width:2200px) and (min-height:1150px){:root{--edge:60px}
+.fam{font-size:15px}
+.nav a,.nav a[aria-current=page],.hd .btn.pri{font-size:19px}
+.hd .sbtn{font-size:17px}
+.ft{font-size:16px}
+.ft h2{font-size:15px}
+@supports (zoom:1.4){:root{--gut:calc((100vw - 1750px)/2)}
+main{zoom:1.4;--gut:0px;--hh:calc(83px/1.4);--vh:calc(var(--vh0)/1.4)}
+main .wrap,main.wrap{max-width:1250px;margin-left:auto;margin-right:auto}
+}
+}
 </style>
 </head>
 <body>
@@ -339,13 +423,14 @@ html:not(.js) .nav a{border:0;padding:8px 10px}
  </div>
 </div></header>
 <main id="main" tabindex="-1">
-<div class="kn-hd end"><div class="wrap">
+<div class="kn-hd end"><div class="wrap kh"><div>
  <p class="crumb"><a href="./">DI Forum</a> / <a href="./#issues">뉴스레터</a> / Vol.01</p>
  <p class="kick">Data Integrity Newsletter · Vol.01 · 통산 제1호 · 2026년 7월호 · 발행일 2026-07-27 · 대상 기간 2026년 1월 ~ 7월</p>
  <h1 tabindex="-1">AI가 쓴 SOP, 칼로 뜯어낸 로그북 — 2026년 상반기 데이터 완전성 동향</h1>
+</div><div>
  <p class="lede">이번 호는 2026년 상반기 FDA Warning Letter 원문 4건을 직접 분석하고, FDA·EMA 공동 AI 원칙과 EMA RW-DQF 등 규제 프레임워크 변화, 그리고 ISPE GAMP RDI 가이드가 제시하는 대응 체계를 연결해 정리했습니다. <b>"기술이 바뀌어도 규제 조항은 바뀌지 않았다"</b>는 것이 올해 상반기의 일관된 메시지입니다.</p>
  <dl class="docmeta"><div><dt>호</dt><dd>Vol.01 · 통산 제1호</dd></div><div><dt>문서번호</dt><dd>No.260727</dd></div><div><dt>발행</dt><dd>2026.07.27</dd></div><div><dt>작성</dt><dd>㈜⁠아이앤씨피(I&amp;CP)</dd></div></dl>
-</div></div>
+</div></div></div>
 <div class="wrap kbody">
  <nav class="toc" aria-label="이 글의 차례"><details open><summary class="h">이 글의 차례</summary><ol><li><a href="#sum">이번 호 핵심 5가지</a></li><li><a href="#h1">01. 심층 분석 — AI가 만든 GMP 문서, 누가 책임지는가</a></li><li><a href="#h2">02. 심층 분석 — 국내 사업장 사례</a></li><li><a href="#h3">03. 심층 분석 — 위탁시험기관(CTL)이라는 사각지대</a></li><li><a href="#h4">04. 심층 분석 — 전자배치기록의 audit trail 우회</a></li><li><a href="#h5">05. 지속되는 이슈 — 4건에서 반복된 패턴</a></li><li><a href="#h6">06. 규제·가이던스 동향</a></li><li><a href="#h7">07. 자가진단 체크리스트</a></li><li><a href="#h8">08. 심층 논의를 위한 질문</a></li><li><a href="#h9">09. 용어 설명</a></li><li><a href="#h10">10. 출처</a></li></ol></details></nav>
  <article class="art">
@@ -1006,9 +1091,10 @@ html:not(.js) .nav a{border:0;padding:8px 10px}
     통계 수치 중 규제기관 1차 자료로 확인되지 않은 항목은 본문에 포함하지 않았습니다.<br/><b>본 버전은 사례 기업명을 A사~D사로 블랭크 처리한 배포용입니다.</b> 개별 사례에 대한 상세 문의는 ㈜⁠아이앤씨피(I&amp;CP) <a href="mailto:jmkim@incpcorp.com">jmkim@incpcorp.com</a>으로 연락해 주시기 바랍니다.
     본 자료는 정보 제공 목적이며, 개별 사안에 대한 규제 자문을 대체하지 않습니다.
   </p></div>
-  <p class="cap cpy">ⓒ 2026 아이앤씨피(I&amp;CP) · 무단 전재·복제 금지</p><section class="rel" aria-labelledby="relh"><div class="rel-h"><h2 id="relh">이 글과 이어지는 서비스</h2><p>서비스와 문의는 ㈜⁠아이앤씨피 홈페이지에서 열립니다</p></div><ul><li><a class="ext" href="https://www.incpcorp.com/business/data-integrity" target="_blank" rel="noopener"><span>데이터 완전성 진단·개선</span><span>데이터 생성부터 보관까지 전 과정 점검, 데이터 관리체계 구축</span></a></li><li><a class="ext" href="https://www.incpcorp.com/business/mock-audit" target="_blank" rel="noopener"><span>모의실사</span><span>위험 기반 점검으로 실사 대비</span></a></li><li><a href="know/di/"><span>지식: 데이터 완전성(Data Integrity)이란</span><span>기관별 정의와 해석, 근거 문서</span></a></li></ul><div class="acts"><a class="btn pri ext" href="https://www.incpcorp.com/contact" target="_blank" rel="noopener">컨설팅 문의</a><a class="btn ln ext" href="https://www.incpcorp.com/academy/inquiry" target="_blank" rel="noopener">교육·출강 문의</a></div></section>
-  <nav class="pn" aria-label="이전 호와 다음 호"><span class="l">첫 호입니다</span><a class="tl" href="./#issues">목록</a><a href="2026-08-special-forum.html"><span class="l">다음 호 → · Special 01 · 통산 제2호</span><span class="t">ALCOA++ — 열 글자, 열 개의 질문</span></a></nav>
+  <p class="cap cpy">ⓒ 2026 아이앤씨피(I&amp;CP) · 무단 전재·복제 금지</p>
  </article>
+ <div class="side"><section class="rel" aria-labelledby="relh"><div class="rel-h"><h2 id="relh">이 글과 이어지는 서비스</h2><p>서비스와 문의는 ㈜⁠아이앤씨피 홈페이지에서 열립니다</p></div><ul><li><a class="ext" href="https://www.incpcorp.com/business/data-integrity" target="_blank" rel="noopener"><span>데이터 완전성 진단·개선</span><span>데이터 생성부터 보관까지 전 과정 점검, 데이터 관리체계 구축</span></a></li><li><a class="ext" href="https://www.incpcorp.com/business/mock-audit" target="_blank" rel="noopener"><span>모의실사</span><span>위험 기반 점검으로 실사 대비</span></a></li><li><a href="know/di/"><span>지식: 데이터 완전성(Data Integrity)이란</span><span>기관별 정의와 해석, 근거 문서</span></a></li></ul><div class="acts"><a class="btn pri ext" href="https://www.incpcorp.com/contact" target="_blank" rel="noopener">컨설팅 문의</a><a class="btn ln ext" href="https://www.incpcorp.com/academy/inquiry" target="_blank" rel="noopener">교육·출강 문의</a></div></section></div>
+ <nav class="pn" aria-label="이전 호와 다음 호"><span class="l">첫 호입니다</span><a class="tl" href="./#issues">목록</a><a href="2026-08-special-forum.html"><span class="l">다음 호 → · Special 01 · 통산 제2호</span><span class="t">ALCOA++ — 열 글자, 열 개의 질문</span></a></nav>
 </div>
 </main>
 <footer class="ft ink"><div class="wrap">
@@ -1039,14 +1125,17 @@ R.classList.add('js');
 (function(){
  const bar=$('.dif-bar'),F=window.DF_FRAME;if(!bar||!F)return;
  /* 브라우저에 예전 스타일이 남아 있으면 새 것을 받아 온다 */
- if(!getComputedStyle(R).getPropertyValue('--df').trim()){const l=D.createElement('link');l.rel='stylesheet';l.href=ROOT+'assets/site.css?v='+F.v;D.head.append(l)}
+ if(getComputedStyle(R).getPropertyValue('--df').trim()!=='2'){const l=D.createElement('link');l.rel='stylesheet';l.href=ROOT+'assets/site.css?v='+F.v;D.head.append(l)}
  const put=(el,h)=>{const t=D.createElement('template');t.innerHTML=h.split('{R}').join(ROOT);el.replaceWith(t.content)};
  put(bar,F.hd);const ft=$('footer.site'),m=$('main'),hp=$('header.phero');if(ft)put(ft,F.ft);
  /* 큰 제목이 든 화면 머리(header.phero)까지 본문 자리(main)에 넣는다. 「본문으로 건너뛰기」를 누르면 제목부터 읽힌다 */
  if(m&&hp&&hp.nextElementSibling===m){const a=D.createElement('main'),p=D.createElement('div'),w=D.createElement('div');
   a.id='main';a.tabIndex=-1;p.className=hp.className;p.append(...hp.childNodes);w.className='wrap pbody';w.append(...m.childNodes);hp.replaceWith(a);m.remove();a.append(p,w);
   /* 동향 글의 소제목은 h3로만 적혀 있다. 큰 제목 바로 아래 단계로 읽히게 한다 */
-  if(!$('h2',w))$$('h3',w).forEach(h=>h.setAttribute('aria-level','2'))}
+  if(!$('h2',w))$$('h3',w).forEach(h=>h.setAttribute('aria-level','2'));
+  /* 글 옆에 세울 것(근거 문서, 이웃 글)을 한 칸으로 묶는다. 넓은 화면에서는 본문 오른쪽, 좁은 화면에서는 본문 아래에 온다 */
+  const ps=$('.ud-post',w);if(ps){const g=D.createElement('div'),s=D.createElement('aside'),src=$('.ud-src',ps);g.className='ud-g';s.className='ud-side';s.setAttribute('aria-label','근거 문서와 이웃 글');
+   const rest=[];for(let e=ps.nextElementSibling;e;e=e.nextElementSibling)rest.push(e);ps.before(g);g.append(ps,s);if(src)s.append(src);s.append(...rest)}}
  else if(m){m.id=m.id||'main';m.tabIndex=-1}
  const ph=$('.phero .kick');if(ph){const p=D.createElement('p');p.className='crumb';p.innerHTML=`<a href="${esc(ROOT||'./')}">DI Forum</a> / `+(/^No\./.test(ph.textContent.split('·').pop().trim())?`<a href="${esc(ROOT)}update/">DI 동향</a> / ${esc(ph.textContent.split('·').pop().trim())}`:'DI 동향');ph.before(p)}
 })();
@@ -1074,18 +1163,26 @@ wide.addEventListener('change',()=>{const l=$$('.toc details');if(wide.matches)l
 D.addEventListener('click',e=>{const a=e.target.closest('.toc a');if(a&&!wide.matches)a.closest('details').open=false;
  if(wide.matches&&e.target.closest('.toc summary'))e.preventDefault()});
 
+/* 글 옆 상자는 머리글 아래에 다 들어올 때만 화면에 붙어 다닌다(.st). 화면보다 길면 글 첫머리에 그대로 두어, 위쪽 링크가 머리글 뒤로 숨지 않게 한다(df.css의 .side, old.css의 .ud-side) */
+(s=>{if(!s)return;const f=()=>{const h=$('.hd');s.classList.toggle('st',(s.offsetHeight+48)*(s.currentCSSZoom||1)+(h?h.offsetHeight:0)<=innerHeight)};
+ f();addEventListener('resize',f);if(window.ResizeObserver)new ResizeObserver(f).observe(s)})($('.side,.ud-side'));
+
 /* 표가 칸보다 넓을 때만 「옆으로 밀어」 안내를 보인다 */
 function swFit(){$$('.tw').forEach(w=>{if(!w.clientWidth)return;const o=w.scrollWidth>w.clientWidth+1,p=w.previousElementSibling;if(p&&p.classList.contains('swipe'))p.hidden=!o;if(o)w.tabIndex=0;else w.removeAttribute('tabindex')})}
 addEventListener('resize',swFit);D.addEventListener('toggle',swFit,true);
+
+/* 옆으로 미는 줄(글 고르기, 차례)이 화면보다 길면 지금 자리의 이름이 보이게 민다. 화면은 위아래로 움직이지 않는다 */
+const inRow=a=>{const u=a&&a.closest('ul');if(!u||u.scrollWidth<=u.clientWidth+1)return;const r=a.getBoundingClientRect(),q=u.getBoundingClientRect();if(r.left<q.left+20||r.right>q.right-20)u.scrollLeft+=r.left-q.left-(u.clientWidth-r.width)/2};
+inRow($('.ktabs [aria-current]'));
 
 /* 지금 읽는 곳: 화면 위에서 3분의 1 지점을 지난 마지막 제목. 링크로 옮겨 온 자리는 다시 스크롤할 때까지 그 링크를 가리킨다 */
 const SP=[];let spHold=null,spTick=0,spT=0,spW=innerWidth;
 const spSet=()=>{clearTimeout(spT);spT=setTimeout(()=>{if(spHold)spHold[1]=scrollY},180)};
 const hashEl=h=>{let i=(h||'').slice(1);try{i=decodeURIComponent(i)}catch(e){}return i?D.getElementById(i):null};
 function spyAt(){const y=scrollY;if(spHold&&spHold[1]!==null&&Math.abs(spHold[1]-y)>4)spHold=null;const end=y>0&&y+innerHeight>=R.scrollHeight-2;
- SP.forEach(l=>{const v=l.map(([a,t],i)=>[i,t.getClientRects().length?t.getBoundingClientRect().top:null]).filter(x=>x[1]!==null);if(!v.length)return;
-  const up=v.filter(x=>x[1]<=innerHeight*(end?1:.35)),h=spHold?l.findIndex(x=>x[1]===spHold[0]):-1,k=h>=0?h:up.length?up[up.length-1][0]:-1;
-  l.forEach(([a],i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))})}
+ SP.forEach(l=>{const v=l.map(([a,t],i)=>[i,t.getClientRects().length&&getComputedStyle(a.parentNode).display!=='none'?t.getBoundingClientRect().top:null]).filter(x=>x[1]!==null);if(!v.length)return;
+  const up=v.filter(x=>x[1]<=innerHeight*(end?1:.35)),h=spHold?(v.find(x=>l[x[0]][1]===spHold[0])||[-1])[0]:-1,k=h>=0?h:up.length?up[up.length-1][0]:-1;
+  l.forEach(([a],i)=>{if(i!==k)a.removeAttribute('aria-current');else if(!a.hasAttribute('aria-current')){a.setAttribute('aria-current','true');inRow(a)}})})}
 function spy(sel){const l=$$(sel).map(a=>[a,hashEl(a.hash)]).filter(x=>x[1]);if(l.length){SP.push(l);spyAt()}}
 addEventListener('scroll',()=>{if(spHold&&spHold[1]===null)spSet();if(!spTick)spTick=requestAnimationFrame(()=>{spTick=0;spyAt()})},{passive:true});
 addEventListener('resize',()=>{if(innerWidth!==spW){spW=innerWidth;spHold=null}spyAt()});

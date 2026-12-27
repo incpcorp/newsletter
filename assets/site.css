@@ -1,13 +1,20 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 4c88a82743 */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 2b7847bd40 */
 /* DI Forum(diforum.org) 공통 모양. 이 파일이 원본이고, build.py가 assets/df.css와 assets/site.css, 뉴스레터 호 안에 넣는 모양을 여기서 만든다.
-   저장소의 assets/*.css를 직접 고치지 않는다(다음 빌드 때 덮어써진다). 색과 짜임은 아이앤씨피 홈페이지와 맞춘다. */
+   저장소의 assets/*.css를 직접 고치지 않는다(다음 빌드 때 덮어써진다). 색과 짜임은 아이앤씨피 홈페이지와 맞춘다.
+   폭: 맨 위 메뉴와 배경은 화면 끝까지, 본문은 양옆 여백(--gut)으로 정한다. 본문은 1440px에서 멈추고, 폭 2200px·높이 1150px부터는 노트북 화면을 같은 비율로 키운다(이 파일 끝). 981px부터의 짜임은 「넓은 화면」에 모아 둔다 */
 :root{
 /* 이어지는 세 색: a 보라, b 남색, c 청록. 숫자가 작을수록 밝다 */
 --a9:#17122F;--a7:#30265C;--a5:#6B5E93;--a3:#B9ACEF;--b9:#0B1733;--b8:#11254C;--b5:#3D5A8C;--b3:#8AB6F3;--c9:#06212B;--c7:#0F4A57;--c5:#14767E;--c3:#57D2C7;
 --flow:linear-gradient(115deg,var(--a7),var(--b8) 48%,var(--c7));--fline:linear-gradient(90deg,var(--a5),var(--b5) 50%,var(--c5));--flite:linear-gradient(90deg,var(--a3),var(--b3) 50%,var(--c3));
 --ink9:#0E1633;--ink8:#13244B;--ink7:#183463;--brand:#4B5C90;--brand-d:#1D3566;--teal:#3BBBBC;--teal-d:#127476;--std:#1D3566;--std-l:#E6EDFB;
 --paper:#F4F6FA;--line:#D9DEE8;--line2:#BFC7D8;--tx:#141A2E;--tx2:#48516A;--tx3:#636C86;--on:#F0F3FB;--on2:#CBD3E7;--on3:#B3BDD8;
---df:1;--sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--focus:var(--teal-d)}
+--df:2;--sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--focus:var(--teal-d);
+/* gut 본문의 양옆 여백, edge 머리글의 양옆 여백, hh 위에 붙는 머리글의 높이, sg 두 칸 사이, vh 화면 높이. 여백은 아이앤씨피 홈페이지와 같은 식이다 */
+--gut:28px;--edge:28px;--hh:71px;--sg:64px;--vh0:100vh;--vh:var(--vh0)}
+@property --vh0{syntax:"<length>";inherits:true;initial-value:0px}
+@media (max-width:640px){:root{--gut:20px;--edge:20px;--hh:63px}}
+@media (min-width:981px){:root{--gut:36px;--edge:32px;--hh:83px}}
+@media (min-width:1180px){:root{--gut:max(56px + (100vw - 1180px)*.135,(100vw - 1440px)/2);--edge:clamp(32px,2.7vw,52px)}}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);font-size:17px;line-height:1.75;color:var(--tx);background:#fff;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
@@ -20,7 +27,8 @@ ul,ol{list-style:none}
 .tw,.ktabs,.inpage ul,.fam .wrap,.sres,#ssug{position:relative}
 .skip{position:absolute;left:12px;top:-80px;background:var(--ink8);color:#fff;padding:10px 16px;z-index:100;border-radius:4px}
 .skip:focus{top:12px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.wrap{padding:0 var(--gut)}
+.fam .wrap,.hd .wrap{padding-left:var(--edge);padding-right:var(--edge)}
 .ext::after{content:"\2060\2197";font-size:.8em;margin-left:.25em}
 /* 시안 표시 줄 */
 /* 묶음 줄 */
@@ -56,7 +64,7 @@ ul,ol{list-style:none}
 .glow.g2{width:380px;height:380px;left:42%;bottom:-210px;background:#3D5A8C;opacity:.4;animation-delay:-6s}
 .glow.g3{width:420px;height:420px;right:-170px;top:-190px;background:#2A9D9D;opacity:.3;animation-delay:-12s}
 @keyframes float{0%,100%{transform:none}50%{transform:translate(34px,26px)}}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.2fr);gap:40px;align-items:center;padding-top:52px;padding-bottom:48px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:center;padding-top:44px;padding-bottom:40px}
 .hero h1{font-weight:800;font-size:clamp(38px,4.7vw,62px);line-height:1.18;letter-spacing:-.03em;color:#fff}
 .h1s{margin-top:18px;font-weight:700;font-size:clamp(22px,2.35vw,30px);line-height:1.42;letter-spacing:-.02em;color:var(--b3);width:fit-content;background:linear-gradient(90deg,var(--a3),var(--b3) 33%,var(--c3) 66%,var(--a3)) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 16s linear infinite}
 @keyframes shine{to{background-position:-300% 0}}
@@ -68,7 +76,7 @@ ul,ol{list-style:none}
 .ink .mo{border-color:rgba(255,255,255,.38);color:var(--on)}
 .still .hero,.still .glow,.still .h1s{animation-play-state:paused}
 /* 이 페이지에서 */
-.inpage{position:sticky;top:71px;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+.inpage{position:sticky;top:var(--hh);z-index:40;background:#fff;border-bottom:1px solid var(--line)}
 .inpage ul{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin}
 .inpage a{display:block;white-space:nowrap;padding:11px 14px;font-size:15px;color:var(--tx2);text-decoration:none;border-bottom:2px solid transparent}
 .inpage a:hover{color:var(--tx)}
@@ -155,7 +163,7 @@ dialog.sd::backdrop{background:rgba(21,17,42,.6)}
 .toc a:hover{color:var(--tx)}
 .toc a[aria-current=true]{color:var(--tx);font-weight:700;border-left-color:var(--brand-d)}
 .art{max-width:45em;min-width:0}
-.art h2{font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.35;margin-top:68px;scroll-margin-top:96px}
+.art h2{font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.35;margin-top:68px;scroll-margin-top:96px}.side h2{scroll-margin-top:96px}
 .art h2:first-child{margin-top:0}
 .art>p,.art>ul{margin-top:14px}
 .art>ul li{padding-left:18px;position:relative;margin-top:6px}
@@ -197,7 +205,6 @@ dialog.sd::backdrop{background:rgba(21,17,42,.6)}
  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:8px 20px 14px;margin:0}
  .nav.open{display:flex}.nav a{padding:12px 6px;border-bottom:1px solid var(--line)}
  .mbtn{display:block}.sbtn kbd,.sbtn .lbl{display:none}.hd .btn.pri{display:none}
- .hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:44px;padding-bottom:40px}
  .fr{grid-template-columns:minmax(0,1fr)}
  .kbody{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:28px}
  .toc{position:static;max-height:none;border:1px solid var(--line2);border-radius:4px;padding:12px 6px}
@@ -205,8 +212,8 @@ dialog.sd::backdrop{background:rgba(21,17,42,.6)}
  .kidx a{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:640px){
- body{font-size:16.5px}.wrap{padding:0 20px}.sec{padding:60px 0}
- .hd .wrap{gap:10px;min-height:60px}.inpage{top:63px}.logo img{height:32px}
+ body{font-size:16.5px}.sec{padding:60px 0}
+ .hd .wrap{gap:10px;min-height:60px}.logo img{height:32px}
  .hero .wrap{padding-top:36px;padding-bottom:36px}
  .chain .tier{grid-template-columns:minmax(0,1fr)}
  .docmeta div{border-right:0;border-bottom:1px solid var(--line);width:50%}
@@ -390,12 +397,13 @@ dl.facts .k{font-weight:700}
 .cks button[aria-pressed=true]::before{background:var(--brand-d);border-color:var(--brand-d);box-shadow:inset 0 0 0 3px #fff}
 .art>ul.refs li{padding-left:0}
 .art>ul.refs li::before{content:none}
-.pn{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;font-size:15px;align-items:start}
+.pn{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;font-size:15px;align-items:start}
 .pn a{text-decoration:none}
 .pn .l{font-size:13px;color:var(--tx3);display:block}
 .pn .t{font-weight:600;display:block}
 .pn a:hover .t{text-decoration:underline;text-underline-offset:4px}
-.rel{margin-top:56px;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.side{margin-top:32px}
+.rel{border:1px solid var(--line2);border-radius:8px;overflow:hidden}
 .rel-h{background:var(--flow);color:var(--on);padding:18px 24px}
 .rel-h h2{letter-spacing:-.02em;font-size:21px;font-weight:700;color:#fff;margin:0}
 .rel-h p{font-size:14.5px;color:var(--on2);margin-top:2px}
@@ -406,7 +414,7 @@ dl.facts .k{font-weight:700}
 .rel li a span:nth-child(2){color:var(--tx2);font-weight:400;font-size:14.5px;text-align:right}
 .rel li a.ext::after{content:none}
 .rel .acts{margin:0;padding:16px 24px 22px}
-.sub{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:start}
+.sub{display:grid;grid-template-columns:minmax(0,1fr);gap:56px;align-items:start}
 .sub .lede{color:var(--on2)}
 .ink .fl{color:var(--on2)}
 .ink .ck a{color:var(--teal)}
@@ -426,10 +434,9 @@ dl.facts .k{font-weight:700}
 .skinds{display:flex;flex-wrap:wrap;gap:6px;padding:10px 18px 0}
 .skinds button{border:1px solid var(--line2);border-radius:4px;padding:0 10px;min-height:34px;font-size:14px;color:var(--tx2)}
 .skinds button[aria-pressed=true]{background:var(--brand-d);border-color:var(--brand-d);color:#fff;font-weight:700}
-@media (min-width:981px){.hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px}}
 @media (max-width:980px){
  .m-only{display:block}
- .issue,.pp li,.sub,.ev>li,.ev>li.np{grid-template-columns:minmax(0,1fr)}
+ .issue,.pp li,.ev>li,.ev>li.np{grid-template-columns:minmax(0,1fr)}
  .who{grid-template-columns:repeat(2,minmax(0,1fr))}
  .vr{grid-template-columns:minmax(0,1fr)}
  .ft .wrap{grid-template-columns:minmax(0,1fr)}
@@ -451,12 +458,11 @@ dl.facts .k{font-weight:700}
 .cred li{padding:0 18px;border-left:1px solid rgba(255,255,255,.22)}
 .cred li:first-child{padding-left:0;border-left:0}
 .hero .h1s{max-width:19em}
-.net{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent calc(50% + 30px),#000 calc(50% + 150px)),linear-gradient(0deg,#000 112px,transparent 138px);mask-image:linear-gradient(90deg,transparent calc(50% + 30px),#000 calc(50% + 150px)),linear-gradient(0deg,#000 112px,transparent 138px)}
+.net{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(0deg,#000 380px,transparent 440px);mask-image:linear-gradient(0deg,#000 380px,transparent 440px)}
 .hero .mo{grid-column:1/-1;justify-self:end;background:var(--card);border-color:rgba(255,255,255,.6)}
 .nl,.refs{border-top:0}
 .il,.upl,.ev,.pp,.nl,.refs,.dll,dl.facts,.pn{padding-top:2px;background:var(--fline) 0 0/100% 2px no-repeat}
 .pn{padding-top:18px}
-@media (max-width:980px){.net{-webkit-mask-image:linear-gradient(0deg,#000 380px,transparent 440px);mask-image:linear-gradient(0deg,#000 380px,transparent 440px)}}
 @media (max-width:640px){.swipe{display:block}.cred li,.cred li:first-child{border-left:0;padding:0 16px 0 0}}
 /* v0.4에서 더한 것: 글 양식(지난 17개 호와 지식 글이 함께 쓴다), 지식, 영상 세 묶음 */
 .txt>*:first-child{margin-top:0}
@@ -654,6 +660,7 @@ dl.facts .k{font-weight:700}
 .kb-d[open]>summary::before{content:"−"}
 .txt .ctab.i-rev{min-width:0}
 .ctab.i-rev th[scope=row],.ctab.i-rev td:nth-child(2){white-space:nowrap}
+.side>h2{font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
 .nlk{margin-top:14px;padding-top:2px;background:var(--fline) 0 0/100% 2px no-repeat}
 .nlk a{display:grid;grid-template-columns:172px minmax(0,1fr);gap:4px 18px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline}
 .nlk .mt{font-size:14px;color:var(--tx3);font-variant-numeric:tabular-nums}
@@ -693,8 +700,6 @@ dl.facts .k{font-weight:700}
 /* 그라데이션 글자와 어두운 바탕이 사라지는 환경(고대비 설정, 인쇄)에서도 글이 보이게 */
 @media (forced-colors:active){.hero .h1s{background:none;-webkit-text-fill-color:currentColor}.net,.glow{display:none}}
 @media print{.more,.chips,.ctl,.mo,.net,.glow{display:none!important}.ink,.ink *{color:var(--tx)!important;-webkit-text-fill-color:currentColor!important}.ink,.latest,.hero .h1s,.rel-h{background:none!important}.rel-h *{color:var(--tx)!important}.latest{border:1px solid var(--line2)}.il,.upl,.ev,.pp,.nl,.refs,.dll,dl.facts,.pn{background:none;border-top:2px solid var(--tx)}}
-/* 이 폭에서는 「맨 위로」가 본문 오른쪽 끝의 글을 가려서 화면 끝으로 붙인다 */
-@media (min-width:981px) and (max-width:1302px){.top{right:8px}}
 /* 뉴스레터 목록이 좁은 화면에서 한 줄로 설 때 */
 @media (max-width:980px){.issue .ib,.issue .it,.issue .is{grid-row:auto;grid-column:1}.issue .it{margin-top:8px}}
 /* 스크립트를 쓰지 못하는 브라우저: 메뉴와 차례를 펴 둔 채로 보이고, 눌러도 되지 않는 단추는 숨긴다 */
@@ -722,6 +727,171 @@ html:not(.js) .sbtn,html:not(.js) .mbtn,html:not(.js) button.more,html:not(.js) 
 .give span{color:var(--tx2)}
 @media (max-width:980px){.vgrid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.band{padding:60px 0}.give{padding:4px 18px}.give li{grid-template-columns:minmax(0,1fr)}}
+/* ───────── 넓은 화면(981px부터) ─────────
+   맨 위 메뉴와 배경은 화면 끝까지 채우고, 본문은 보통 노트북에 맞춘 짜임을 지키며 가운데에 모은다(2026-12-27 대표 지시).
+   구역 머리(.shd)는 왼쪽에 제목, 오른쪽에 설명을 두고, 목록의 오른쪽 칸(--rc)을 그 설명과 같은 세로줄에 맞춘다. 좁은 화면(980px까지)의 짜임은 위의 규칙 그대로다 */
+@media screen and (min-width:981px){
+ :root{--rc:calc((100% - var(--sg))*1.08/2.08)}
+ /* 머리글: 검색과 구독 단추가 오른쪽 끝까지 붙는다 */
+ .fam ul:first-child{margin-left:-14px}.fam .lang{margin-right:-14px}
+ .hd .wrap{min-height:79px;align-items:stretch;gap:0;padding-right:0}
+ .dlogo{align-self:center}.dlogo svg{width:42px;height:42px}.dlogo .wm{font-size:22px}
+ .nav{height:100%;gap:0;margin-left:clamp(18px,3.2vw,64px)}
+ .nav li:not(.m-only){display:flex}
+ .nav a,.nav a[aria-current=page]{display:flex;align-items:center;padding:0 clamp(9px,1.05vw,22px);font-size:17px;white-space:nowrap;border-radius:0}
+ .nav a[aria-current=page]{box-shadow:inset 0 -3px var(--brand-d)}
+ .hd-r{align-items:stretch;gap:0}
+ .hd .sbtn,.hd .btn.pri{border:0;border-radius:0;min-height:0}
+ .hd .sbtn{border-left:1px solid var(--line);padding:0 clamp(16px,1.7vw,30px)}
+ .hd .sbtn:hover{background:var(--paper);color:var(--tx)}
+ .hd .btn.pri{padding:0 clamp(20px,2.7vw,48px);font-size:17px}
+ .hd :focus-visible,.inpage :focus-visible{outline-offset:-4px}
+ /* 차례 줄: 노트북에서는 화면 폭을 채우고, 더 넓은 화면에서는 가운데에 모인다. 영상은 항목이 아홉 개라 더 넓게 쓴다 */
+ .inpage .wrap{max-width:1440px;margin:0 auto;padding:0}
+ .inpage.vn .wrap{max-width:1900px}
+ .inpage ul{gap:0}
+ .inpage li{flex:1 0 auto}
+ .inpage a{text-align:center;padding:11px 16px}
+ .inpage.vn a{padding:11px}
+ /* 첫 화면: 왼쪽은 제목과 문장, 움직이는 점과 선, 맨 아래 한 줄 소개, 오른쪽은 최신 호. 바탕은 화면 끝까지, 글은 본문 폭 안에 둔다 */
+ .hero{--pan:calc(var(--gut) + clamp(288px,29.4vw,424px));--st:62px}
+ .hero .wrap{grid-template-columns:minmax(0,1fr) var(--pan);gap:0;align-items:stretch;padding:0 0 0 var(--gut);min-height:max(430px,min(var(--vh) - 174px,740px))}
+ .hero .wrap>div{display:flex;flex-direction:column;min-width:0;padding-top:clamp(30px,8vh,76px)}
+ .hero h1{font-size:clamp(52px,5.6vw,81px);line-height:1.12;letter-spacing:-.035em}
+ .hero .h1s{margin-top:clamp(12px,1.1vw,16px);font-size:clamp(23px,2.05vw,30px);max-width:19em}
+ .hero .acts{margin-top:clamp(20px,2vw,29px)}
+ .net{position:static;flex:1 1 0;min-height:58px;height:auto;width:calc(100% + var(--gut));max-width:none;margin:0 0 0 calc(-1*var(--gut));-webkit-mask-image:linear-gradient(0deg,#000 60%,transparent);mask-image:linear-gradient(0deg,#000 60%,transparent)}
+ .hero .cred{flex-wrap:nowrap;gap:0;min-height:var(--st);margin:0 0 0 calc(-1*var(--gut));padding:0;background:rgba(11,18,42,.5);border-top:1px solid rgba(255,255,255,.22)}
+ .hero .cred li{flex:1 1 auto;display:flex;align-items:center;padding:8px clamp(10px,1.5vw,22px);border-left:1px solid rgba(255,255,255,.2)}
+ .hero .cred li:first-child{padding-left:var(--gut);border-left:0}
+ .hero .mo{position:absolute;right:calc(var(--pan) + 16px);bottom:calc(var(--st) + 14px)}
+ .glow.g1{width:clamp(440px,34vw,900px);height:clamp(440px,34vw,900px)}.glow.g2{width:clamp(380px,30vw,800px);height:clamp(380px,30vw,800px);left:30%}
+ .latest,.latest:hover{border:0;border-radius:0}
+ .latest{grid-column:2;display:flex;flex-direction:column;justify-content:center;padding:32px var(--gut) 32px clamp(26px,3vw,43px);background:linear-gradient(180deg,var(--a3),var(--b3) 50%,var(--c3)) 0 0/3px 100% no-repeat,var(--card)}
+ .latest:hover{background:linear-gradient(180deg,var(--a3),var(--b3) 50%,var(--c3)) 0 0/3px 100% no-repeat,var(--card2)}
+ .latest:focus-visible{outline-offset:-7px}
+ .latest .tt{font-size:clamp(25px,2.2vw,32px);line-height:1.36;text-wrap:balance}
+ /* 구역 */
+ .sec,.band{padding:96px 0;scroll-margin-top:calc(var(--hh) + 41px)}
+ .h2{font-size:clamp(34px,20px + 1.75vw,45px);line-height:1.27;letter-spacing:-.03em;text-wrap:balance}
+ .shd,.sub,.kh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:18px var(--sg);align-items:start}
+ .shd .lede,.sub .lede,.kh .lede{margin-top:6px;max-width:none}.shd>div>.chips:first-child{margin-top:0}
+ .shd+*{margin-top:48px}.wrap>.h2+ul{margin-top:36px}
+ .cap,.how{max-width:none}
+ .how{padding:18px max(24px,100% - 66em) 18px 24px}
+ /* 목록 제목이 두 줄이 될 때 마지막 낱말만 떨어지지 않게 두 줄의 길이를 맞춘다 */
+ .issue .it,.upl .ti,.nl .ti,.dll .ti{text-wrap:balance}.nlk .ti,.toc li a{text-wrap:pretty}
+ /* 목록: 설명을 오른쪽 칸에 세운다 */
+ .kidx a{grid-template-columns:calc((100% - var(--sg))/2.08 + var(--sg) - 28px) minmax(0,1fr) auto;padding:26px 0}
+ .kidx .t{font-size:25px}.kidx .d{font-size:16.5px}
+ .dll a{display:grid;grid-template-columns:minmax(0,1fr) var(--rc);padding:20px 0}.dll .ds{text-align:left}
+ .pp.p3 li{grid-template-columns:minmax(0,1fr) var(--rc);padding:24px 0}
+ .pp .ti{font-size:21.5px}
+ .give{max-width:none;padding:0;display:grid;grid-template-columns:minmax(0,1fr) var(--rc);column-gap:var(--sg);background:none;border:0}
+ .give li,.give li+li{display:block;padding:22px 26px;border:1px solid var(--line2);border-radius:8px;background:var(--paper)}
+ .give b{display:block;font-size:17px;margin-bottom:4px}
+ .who{gap:0 clamp(24px,2.4vw,34px)}.who a{padding:18px 0 22px}.who b{font-size:19px}
+ /* 영상: 대상은 네 칸, 시리즈는 세 칸씩 세 줄 */
+ .vgrid{display:block;margin-top:52px}
+ .ink .who{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:20px}
+ .vlist{margin-top:34px;border-top:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,2.4vw,34px)}
+ .vlist li:nth-child(-n+3){border-top:1px solid rgba(255,255,255,.28)}
+ .vlist li{display:flex}.vlist a{flex:1;min-width:0;padding:15px 0}
+ .vcols{gap:clamp(30px,3.2vw,46px)}
+ .picks{padding:64px 0 68px}.vby{padding-top:60px;padding-bottom:56px}
+ .vs{padding:64px 0 20px;scroll-margin-top:calc(var(--hh) + 47px)}.vs h3{scroll-margin-top:calc(var(--hh) + 62px)}
+ .vs-h h2{font-size:clamp(28px,2.1vw,30px)}.vs .shd .sd{margin-top:4px;max-width:none}.vs .shd+*{margin-top:26px}
+ .vr{gap:0 34px}
+ .ev>li{grid-template-columns:150px minmax(0,1fr) minmax(300px,32%);gap:10px clamp(32px,3.6vw,52px);padding:36px 0;scroll-margin-top:calc(var(--hh) + 44px)}
+ .ev .yr{font-size:clamp(30px,2.5vw,36px)}.ev h3{font-size:clamp(23px,1.75vw,25px)}
+ /* 포럼: 노트북에서는 사진이 왼쪽 끝과 위아래를 채운다 */
+ .sec.fo{padding:0}
+ .fo>.wrap{padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(80px,1fr) auto auto auto minmax(80px,1fr)}
+ .fo .fr{display:contents}
+ .fo figure{grid-area:1/1/-1/2;position:relative;min-height:600px}
+ .fo figure img{position:absolute;inset:0;height:100%;aspect-ratio:auto;border-radius:0}
+ .fo figcaption{position:absolute;left:0;bottom:0;margin:0;padding:9px 20px;background:var(--ink9);color:#fff}
+ .fo .h2,.fo .lede,.fo .fr>div{grid-column:2;padding:0 var(--gut) 0 clamp(40px,4.6vw,66px)}
+ .fo .nl a{grid-template-columns:84px minmax(0,1fr);gap:12px}
+ .fo .h2{grid-row:2}.fo .lede{grid-row:3;max-width:none;margin-top:18px}.fo .fr>div{grid-row:4;margin-top:22px}
+ /* 화면 머리: 왼쪽에 제목, 오른쪽에 설명과 문서 정보. 문서 정보가 한 줄에 다 서지 못하면 다섯 칸은 셋과 둘, 네 칸은 둘과 둘로 나눈다 */
+ .kn-hd{padding-top:44px}.kn-hd.end{padding-bottom:46px}
+ .kh>div:nth-child(2){align-self:end}.kh>nav{grid-column:1/-1}
+ .kn-hd h1{font-size:clamp(34px,2.8vw,40px);line-height:1.24;text-wrap:balance}
+ .kh .lede{margin-top:0}.kh .docmeta{width:100%;overflow:hidden}.kh .docmeta div{flex:1 1 auto;margin:0 -1px -1px 0;border-bottom:1px solid var(--line)}
+ .kh .docmeta div:first-child:nth-last-child(5),.kh .docmeta div:first-child:nth-last-child(5)~div{flex-basis:30%}
+ .kh .docmeta.m4 div{flex-basis:45%}
+ .ktabs{margin-top:12px}.ktabs li{flex:1 0 auto}.ktabs a{text-align:center}
+ .pgend>.kidx{margin-top:44px}
+ /* 글: 차례와 본문. 1400px부터는 오른쪽에 이어지는 서비스나 글이 함께 선다 */
+ .kbody{grid-template-columns:220px minmax(0,1fr);column-gap:clamp(40px,3.8vw,52px);row-gap:0}
+ .toc{grid-row:1/span 3;top:calc(var(--hh) + 24px);max-height:calc(var(--vh) - var(--hh) - 40px)}
+ .art{max-width:none}.art,.side,.pn{grid-column:2}
+ .art h2,.side h2{scroll-margin-top:calc(var(--hh) + 24px)}
+ .txt>p,.txt>ul:not([class]),.txt>ol:not([class]),.txt>.i-plain{max-width:48em}.txt>.one{max-width:40em}
+ .txt>p.how,.txt>p.i-nt{max-width:none}.txt>p.i-sm,.txt>p.i-hint,.txt>p.i-cap,.txt>p.ainote{max-width:56em}
+ .side{margin-top:56px}.pn{margin-top:48px}
+ .ft .wrap{gap:36px clamp(40px,5vw,72px);padding:0 var(--gut)}
+ .top{right:8px;bottom:14px;width:52px;min-height:52px;padding:0 9px;border-radius:50%;font-size:13px;line-height:1.3}
+}
+@media screen and (min-width:981px) and (max-width:1439px){.kh .docmeta div:first-child:nth-last-child(4),.kh .docmeta div:first-child:nth-last-child(4)~div{flex-basis:45%}}
+@media screen and (min-width:1180px){
+ .top{right:min(calc((var(--gut) - 52px)/2),44px)}
+ .fo>.wrap{grid-template-columns:minmax(0,54fr) minmax(0,46fr)}
+}
+@media screen and (min-width:1280px){
+ .issue{grid-template-columns:190px minmax(0,1fr) var(--rc);gap:0 28px;padding:24px 0}
+ .issue .ib,.issue .it,.issue .is{grid-row:1}.issue .it{font-size:21.5px}.issue .is{grid-column:3;margin-top:3px;font-size:16px}
+ .upl a{grid-template-columns:92px 84px minmax(0,1fr) var(--rc);gap:0 18px;padding:18px 0}
+ .upl a>span:nth-child(3){display:contents}
+ .upl .dt,.upl .ct,.upl .ti{grid-row:1/3}.upl .ti{grid-column:3}
+ .upl .sm{grid-column:4;grid-row:1;margin-top:0}.upl .by{grid-column:4;grid-row:2}
+}
+@media screen and (min-width:1360px){
+ .vr{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media screen and (min-width:1400px){
+ /* 글 셋: 차례, 본문, 이어지는 것. 이어지는 상자는 머리글 아래에 다 들어올 때만 화면에 붙어 다닌다(.st는 10_core.js가 붙인다) */
+ .kbody{grid-template-columns:190px minmax(0,1fr) 246px;column-gap:40px}
+ .toc{grid-row:1/span 2}
+ .side{grid-column:3;grid-row:1;align-self:start;margin-top:0}
+ .side.st{position:sticky;top:calc(var(--hh) + 24px)}
+ .toc .nw{display:none}
+ .side>h2{font-size:20px}
+ .side .rel-h{padding:14px 18px}.side .rel-h h2{font-size:17px}.side .rel-h p{font-size:14px;line-height:1.6}
+ .side .rel ul{padding:2px 18px}.side .rel .acts{padding:12px 18px 18px;gap:8px}
+ .side .rel li a{flex-direction:column;gap:1px;padding:11px 0;font-size:16px;line-height:1.55}.side .rel li a span:nth-child(2){font-size:14px;text-align:left}
+ .side .acts .btn,.side .next .btn{flex:1 1 100%}.side .next .btn{padding:0 10px}
+ .side .nlk a{grid-template-columns:minmax(0,1fr);gap:2px}
+ .txt .i-tab.i-c4,.txt .i-tab.i-num{min-width:0}
+}
+/* 노트북보다 넓은 화면: 포럼 사진도 본문 폭 안에 둔다 */
+@media screen and (min-width:1700px){
+ .sec.fo{padding:96px 0}
+ .fo>.wrap{padding:0 var(--gut);grid-template-rows:minmax(0,1fr) auto auto auto minmax(0,1fr)}
+ .fo .h2,.fo .lede,.fo .fr>div{padding-right:0}
+ .fo figure img{border-radius:4px}.fo figcaption{border-radius:0 0 0 4px}
+}
+/* 아주 넓은 모니터(폭 2200px, 높이 1150px부터): 본문을 폭 1430px 노트북 화면과 같은 비율로 1.4배 키운다. 글자, 여백, 그림이 함께 커진다. 아이앤씨피 홈페이지와 같은 값이다(1750px은 1250px의 1.4배).
+   높이가 모자라면 키우지 않고 가운데에 모으기만 한다. 키우면 한 화면에 들어오는 내용이 너무 적어진다.
+   zoom 안에서 vw와 vh를 셈하는 방법이 브라우저마다 다를 수 있어, 폭은 vw로 셈하지 않고 1250px 상자를 가운데에 두어 정하고, 화면 높이(--vh0)는 zoom 밖에서 px로 셈해 물려준다. 머리글과 바닥글은 배율로 키우지 않고 글자만 조금 키운다 */
+@media screen and (min-width:2200px) and (min-height:1150px){
+ :root{--edge:60px}
+ .fam{font-size:15px}.nav a,.nav a[aria-current=page],.hd .btn.pri{font-size:19px}.hd .sbtn{font-size:17px}
+ .ft{font-size:16px}.ft h2{font-size:15px}
+ @supports (zoom:1.4){
+  :root{--gut:calc((100vw - 1750px)/2)}
+  main,body>.phero{zoom:1.4;--gut:0px;--hh:calc(83px/1.4);--vh:calc(var(--vh0)/1.4)}
+  main .wrap,main.wrap,body>.phero .wrap{max-width:1250px;margin-left:auto;margin-right:auto}
+  main .inpage .wrap{max-width:1430px}main .inpage.vn .wrap{max-width:1680px}main .inpage.vn a{padding:12px 5px;font-size:13px}
+  main .hero .wrap{max-width:none;grid-template-columns:minmax(0,1fr) 826px 424px minmax(0,1fr)}
+  .hero .wrap>div{grid-column:1/3}
+  .hero .wrap>div>:not(.net):not(.cred){margin-left:calc(100% - 826px)}
+  .hero .cred li:first-child{padding-left:calc(100% - 826px)}
+  .hero .latest{grid-column:3/5;padding-right:calc(100% - 424px)}
+  .hero .mo{right:calc((100% - 1250px)/2 + 440px)}
+ }
+}
 /* 예전 이름으로 된 짜임에 새 모양을 입힌다. build.py가 df.css 뒤에 붙여 assets/site.css를 만든다.
    쓰는 화면: 관리 시스템(구글 Apps Script)이 만드는 DI 동향, 포럼 회차 화면, 개인정보 처리방침, 구독 확인.
    DI 동향 화면은 이 파일 뒤에 자기 스타일(.ud-*)을 다시 적으므로 앞에 body를 붙여 이긴다 */
@@ -754,6 +924,7 @@ body .phero .btn.b1{background:linear-gradient(100deg,#453C7A,#1F3F74 50%,#12606
 body div.facts,body .ud-meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:0;width:fit-content;max-width:100%;border:1px solid var(--line2);border-radius:4px;background:#fff;font-size:14.5px}
 body div.facts span,body .ud-meta span{padding:9px 18px;border:0;border-right:1px solid var(--line);border-radius:0;background:none;color:var(--tx);font-size:14.5px;font-weight:600}
 body div.facts span:last-child,body .ud-meta span:last-child{border-right:0}
+body .ud-meta{overflow:hidden}body .ud-meta span{flex:1 1 auto;margin:0 -1px -1px 0;border-bottom:1px solid var(--line)}
 body div.facts b{display:block;font-size:13px;font-weight:400;color:var(--tx3)}
 /* 본문 구역 */
 body main.wrap,body .pbody{padding-bottom:80px}
@@ -901,3 +1072,68 @@ body .ud-old h3{margin:34px 0 0;font-size:19px;font-weight:700;color:var(--tx)}
  body .prog tr.mh{padding:0}body .prog tbody tr.mh th{padding:9px 14px}
 }
 @media print{body .dif-bar,body .subx,body .gal{display:none}body .phero{background:none}}
+/* ───────── 넓은 화면(981px부터). df.css 끝의 「넓은 화면」과 짝이다 */
+@media screen and (min-width:981px){
+ body .dif-bar .wrap{min-height:79px;padding-left:var(--edge);padding-right:var(--edge)}
+ body .dif-bar .home{font-size:22px}body .dif-bar .home svg{width:42px;height:42px}
+ body .dif-bar nav{gap:2px clamp(18px,2.1vw,44px);margin-left:clamp(0px,1.4vw,24px);font-size:17px}
+ body main.wrap,body .pbody{padding-bottom:110px}
+ body .blk{margin-top:64px}
+ body .sh h2,body #uh{font-size:clamp(27px,2vw,29px)}
+ /* 화면 머리: 왼쪽에 제목, 오른쪽에 설명과 정보 */
+ body .phero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);grid-template-rows:repeat(3,auto) 1fr;column-gap:var(--sg);padding-top:44px;padding-bottom:46px}
+ body .phero .wrap>*{grid-column:1/-1;min-width:0}
+ body .phero .wrap>.crumb{grid-row:1}
+ body .phero .wrap>.kick{grid-column:1;grid-row:2}
+ body .phero .wrap>h1{grid-column:1;grid-row:3/5}
+ body .phero .wrap>.lead{grid-column:2;grid-row:2/4;margin-top:12px;max-width:none}
+ body .phero .wrap>.ud-meta,body .phero .wrap>.facts{grid-column:2;grid-row:4;align-self:start}
+ body .phero h1:not([style]){font-size:clamp(34px,2.8vw,40px);line-height:1.24;text-wrap:balance}
+ body .phero h1[style]{font-size:clamp(32px,2.7vw,38px)!important;text-wrap:balance}
+ body .phero h1 em{display:inline-block;margin-top:.3em;font-size:.66em;line-height:1.4}
+ /* 포럼 회차: 글은 왼쪽, 대표 사진은 오른쪽 */
+ body .ban .wrap{grid-template-rows:repeat(5,auto) 1fr}
+ body .ban .wrap>h1{grid-row:3}
+ body .ban .wrap>.lead{grid-column:1;grid-row:4}
+ body .ban .wrap>.facts{grid-column:1;grid-row:5;display:grid;width:100%}
+ body .ban .facts span,body .ban .facts span:last-child{display:grid;grid-template-columns:4em minmax(0,1fr);gap:12px;border-right:0}
+ body .ban .facts span+span{border-top:1px solid var(--line)}
+ body .ban .facts b{padding-top:1px}
+ body .ban .wrap>.banner-img{grid-column:2;grid-row:2/7;margin-top:0;align-self:center;max-height:480px!important;object-fit:cover}
+ body .ban .wrap>.wd{object-fit:contain}
+ body .quote{max-width:58em;padding-left:26px;line-height:1.8}
+ body .quote cite{font-size:15px}
+ body .note{padding:18px max(22px,100% - 68em) 18px 22px}
+ body .dif-ask{padding:24px 30px}body .subx{padding:40px clamp(30px,3vw,44px)}
+ body .subx h2{font-size:clamp(23px,1.9vw,27px)}
+ /* 개인정보 처리방침: 항목 이름과 글을 나란히 */
+ body .grid:not(.g2):not(.g3):not(.g4)>.card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);column-gap:var(--sg);padding:18px 0 10px}
+ body .grid:not(.g2):not(.g3):not(.g4)>.card>p{margin-top:0}
+ body .ud-feat{max-width:none;padding:30px clamp(28px,2.4vw,34px)}
+ body .ud-feat .t{font-size:clamp(23px,1.8vw,26px)}
+ body .ud-post{max-width:48em}
+}
+@media screen and (min-width:1100px){
+ /* DI 동향 글: 왼쪽에 본문, 오른쪽에 근거 문서와 이웃 글(10_core.js가 .ud-g로 묶는다). 읽어 주는 순서와 보이는 순서가 같다 */
+ body .ud-g{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,29vw,380px);column-gap:var(--sg);align-items:start}
+ body .ud-g .ud-post>:first-child{margin-top:0}
+ body .ud-side.st{position:sticky;top:calc(var(--hh) + 28px)}
+ body .ud-side .ud-src{margin-top:0}
+ body .ud-side .ud-pn{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:30px}
+ body .ud-side .ud-pn .r{text-align:left}
+ body .ud-side>p{text-align:left!important}
+ /* DI 동향 목록의 오늘 글 */
+ body .ud-feat{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,52%);grid-template-rows:auto auto 1fr;column-gap:14px}
+ body .ud-feat .t{grid-column:1/3;grid-row:2/4}
+ body .ud-feat p,body .ud-feat .ud-by{grid-column:3;padding-left:clamp(20px,3vw,34px)}
+ body .ud-feat p{grid-row:1/3;margin-top:0}body .ud-feat .ud-by{grid-row:3}
+}
+@media screen and (min-width:1180px){
+ /* 포럼 회차: 구역 이름은 왼쪽, 내용은 오른쪽 */
+ body .spl .blk{display:grid;grid-template-columns:minmax(0,19fr) minmax(0,81fr);column-gap:clamp(36px,3.2vw,46px)}
+ body .spl .blk>*{grid-column:1/-1;min-width:0}
+ body .spl .blk>.sh{grid-column:1;grid-row:1/span 9;display:block;margin:0}
+ body .spl .blk>.sh~*{grid-column:2}
+ body .spl .sh h2 small{display:block;margin:2px 0 0}
+ body .spl .sh>*+*{display:inline-block;margin-top:8px}
+}

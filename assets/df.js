@@ -1,4 +1,4 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 054ebf3099 */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 81a2c0fe22 */
 (()=>{'use strict';
 const D=document,R=D.documentElement,$=(s,r)=>(r||D).querySelector(s),$$=(s,r)=>[...(r||D).querySelectorAll(s)];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -12,14 +12,17 @@ R.classList.add('js');
 (function(){
  const bar=$('.dif-bar'),F=window.DF_FRAME;if(!bar||!F)return;
  /* 브라우저에 예전 스타일이 남아 있으면 새 것을 받아 온다 */
- if(!getComputedStyle(R).getPropertyValue('--df').trim()){const l=D.createElement('link');l.rel='stylesheet';l.href=ROOT+'assets/site.css?v='+F.v;D.head.append(l)}
+ if(getComputedStyle(R).getPropertyValue('--df').trim()!=='2'){const l=D.createElement('link');l.rel='stylesheet';l.href=ROOT+'assets/site.css?v='+F.v;D.head.append(l)}
  const put=(el,h)=>{const t=D.createElement('template');t.innerHTML=h.split('{R}').join(ROOT);el.replaceWith(t.content)};
  put(bar,F.hd);const ft=$('footer.site'),m=$('main'),hp=$('header.phero');if(ft)put(ft,F.ft);
  /* 큰 제목이 든 화면 머리(header.phero)까지 본문 자리(main)에 넣는다. 「본문으로 건너뛰기」를 누르면 제목부터 읽힌다 */
  if(m&&hp&&hp.nextElementSibling===m){const a=D.createElement('main'),p=D.createElement('div'),w=D.createElement('div');
   a.id='main';a.tabIndex=-1;p.className=hp.className;p.append(...hp.childNodes);w.className='wrap pbody';w.append(...m.childNodes);hp.replaceWith(a);m.remove();a.append(p,w);
   /* 동향 글의 소제목은 h3로만 적혀 있다. 큰 제목 바로 아래 단계로 읽히게 한다 */
-  if(!$('h2',w))$$('h3',w).forEach(h=>h.setAttribute('aria-level','2'))}
+  if(!$('h2',w))$$('h3',w).forEach(h=>h.setAttribute('aria-level','2'));
+  /* 글 옆에 세울 것(근거 문서, 이웃 글)을 한 칸으로 묶는다. 넓은 화면에서는 본문 오른쪽, 좁은 화면에서는 본문 아래에 온다 */
+  const ps=$('.ud-post',w);if(ps){const g=D.createElement('div'),s=D.createElement('aside'),src=$('.ud-src',ps);g.className='ud-g';s.className='ud-side';s.setAttribute('aria-label','근거 문서와 이웃 글');
+   const rest=[];for(let e=ps.nextElementSibling;e;e=e.nextElementSibling)rest.push(e);ps.before(g);g.append(ps,s);if(src)s.append(src);s.append(...rest)}}
  else if(m){m.id=m.id||'main';m.tabIndex=-1}
  const ph=$('.phero .kick');if(ph){const p=D.createElement('p');p.className='crumb';p.innerHTML=`<a href="${esc(ROOT||'./')}">DI Forum</a> / `+(/^No\./.test(ph.textContent.split('·').pop().trim())?`<a href="${esc(ROOT)}update/">DI 동향</a> / ${esc(ph.textContent.split('·').pop().trim())}`:'DI 동향');ph.before(p)}
 })();
@@ -47,18 +50,26 @@ wide.addEventListener('change',()=>{const l=$$('.toc details');if(wide.matches)l
 D.addEventListener('click',e=>{const a=e.target.closest('.toc a');if(a&&!wide.matches)a.closest('details').open=false;
  if(wide.matches&&e.target.closest('.toc summary'))e.preventDefault()});
 
+/* 글 옆 상자는 머리글 아래에 다 들어올 때만 화면에 붙어 다닌다(.st). 화면보다 길면 글 첫머리에 그대로 두어, 위쪽 링크가 머리글 뒤로 숨지 않게 한다(df.css의 .side, old.css의 .ud-side) */
+(s=>{if(!s)return;const f=()=>{const h=$('.hd');s.classList.toggle('st',(s.offsetHeight+48)*(s.currentCSSZoom||1)+(h?h.offsetHeight:0)<=innerHeight)};
+ f();addEventListener('resize',f);if(window.ResizeObserver)new ResizeObserver(f).observe(s)})($('.side,.ud-side'));
+
 /* 표가 칸보다 넓을 때만 「옆으로 밀어」 안내를 보인다 */
 function swFit(){$$('.tw').forEach(w=>{if(!w.clientWidth)return;const o=w.scrollWidth>w.clientWidth+1,p=w.previousElementSibling;if(p&&p.classList.contains('swipe'))p.hidden=!o;if(o)w.tabIndex=0;else w.removeAttribute('tabindex')})}
 addEventListener('resize',swFit);D.addEventListener('toggle',swFit,true);
+
+/* 옆으로 미는 줄(글 고르기, 차례)이 화면보다 길면 지금 자리의 이름이 보이게 민다. 화면은 위아래로 움직이지 않는다 */
+const inRow=a=>{const u=a&&a.closest('ul');if(!u||u.scrollWidth<=u.clientWidth+1)return;const r=a.getBoundingClientRect(),q=u.getBoundingClientRect();if(r.left<q.left+20||r.right>q.right-20)u.scrollLeft+=r.left-q.left-(u.clientWidth-r.width)/2};
+inRow($('.ktabs [aria-current]'));
 
 /* 지금 읽는 곳: 화면 위에서 3분의 1 지점을 지난 마지막 제목. 링크로 옮겨 온 자리는 다시 스크롤할 때까지 그 링크를 가리킨다 */
 const SP=[];let spHold=null,spTick=0,spT=0,spW=innerWidth;
 const spSet=()=>{clearTimeout(spT);spT=setTimeout(()=>{if(spHold)spHold[1]=scrollY},180)};
 const hashEl=h=>{let i=(h||'').slice(1);try{i=decodeURIComponent(i)}catch(e){}return i?D.getElementById(i):null};
 function spyAt(){const y=scrollY;if(spHold&&spHold[1]!==null&&Math.abs(spHold[1]-y)>4)spHold=null;const end=y>0&&y+innerHeight>=R.scrollHeight-2;
- SP.forEach(l=>{const v=l.map(([a,t],i)=>[i,t.getClientRects().length?t.getBoundingClientRect().top:null]).filter(x=>x[1]!==null);if(!v.length)return;
-  const up=v.filter(x=>x[1]<=innerHeight*(end?1:.35)),h=spHold?l.findIndex(x=>x[1]===spHold[0]):-1,k=h>=0?h:up.length?up[up.length-1][0]:-1;
-  l.forEach(([a],i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))})}
+ SP.forEach(l=>{const v=l.map(([a,t],i)=>[i,t.getClientRects().length&&getComputedStyle(a.parentNode).display!=='none'?t.getBoundingClientRect().top:null]).filter(x=>x[1]!==null);if(!v.length)return;
+  const up=v.filter(x=>x[1]<=innerHeight*(end?1:.35)),h=spHold?(v.find(x=>l[x[0]][1]===spHold[0])||[-1])[0]:-1,k=h>=0?h:up.length?up[up.length-1][0]:-1;
+  l.forEach(([a],i)=>{if(i!==k)a.removeAttribute('aria-current');else if(!a.hasAttribute('aria-current')){a.setAttribute('aria-current','true');inRow(a)}})})}
 function spy(sel){const l=$$(sel).map(a=>[a,hashEl(a.hash)]).filter(x=>x[1]);if(l.length){SP.push(l);spyAt()}}
 addEventListener('scroll',()=>{if(spHold&&spHold[1]===null)spSet();if(!spTick)spTick=requestAnimationFrame(()=>{spTick=0;spyAt()})},{passive:true});
 addEventListener('resize',()=>{if(innerWidth!==spW){spW=innerWidth;spHold=null}spyAt()});
@@ -115,11 +126,11 @@ calm.addEventListener('change',e=>setMo(!e.matches));
 /* 첫 화면 */
 const hero=$('.hero');
 if(hero){
- /* 점과 선: 글 뒤가 아니라 아래쪽 띠와 오른쪽에 모으고, 색은 왼쪽에서 오른쪽으로 세 색이 이어지게 한다. 선을 따라 도는 점이 데이터다 */
+ /* 점과 선: 글 뒤가 아니라 넓은 화면에서는 단추와 아래 한 줄 사이의 빈자리에, 좁은 화면에서는 아래쪽에 모은다. 색은 왼쪽에서 오른쪽으로 세 색이 이어지게 한다. 선을 따라 도는 점이 데이터다 */
  const net=$('#net'),cx=net.getContext('2d'),rn=Math.random,C3=[[185,172,239],[138,182,243],[87,210,199]];let NW=0,NH=0,NL=0,ND=[],NP=[];
  const hue=x=>{const t=Math.min(1,Math.max(0,x/NW))*2,i=t<1?0:1;return C3[i].map((v,k)=>Math.round(v+(C3[i+1][k]-v)*(t-i))).join(',')};
- const netSize=()=>{NW=net.clientWidth;NH=net.clientHeight;NP=[];if(!NW)return;const d=Math.min(devicePixelRatio||1,2);net.width=NW*d;net.height=NH*d;cx.setTransform(d,0,0,d,0,0);NL=Math.min(140,Math.max(90,NW/10));
-  ND=Array.from({length:Math.round(Math.min(72,Math.max(28,NW/26)))},(_,i)=>{const low=i%4<3,b=low?[-20,NW+20,NH-126,NH-8]:NW>980?[NW/2+90,NW+20,8,NH-8]:[-20,NW+20,NH-400,NH-8];
+ const netSize=()=>{NW=net.clientWidth;NH=net.clientHeight;NP=[];if(!NW)return;const d=Math.min((devicePixelRatio||1)*(net.currentCSSZoom||1),2);net.width=NW*d;net.height=NH*d;cx.setTransform(d,0,0,d,0,0);NL=Math.min(140,Math.max(90,NW/10));
+  ND=Array.from({length:Math.round(Math.min(72,Math.max(28,NW/26)))},(_,i)=>{const low=wide.matches||i%4<3,b=wide.matches?[-20,NW+20,12,NH-10]:low?[-20,NW+20,NH-126,NH-8]:[-20,NW+20,NH-400,NH-8];
    return {b,x:b[0]+rn()*(b[1]-b[0]),y:b[2]+rn()*(b[3]-b[2]),vx:(rn()-.5)*28,vy:(rn()-.5)*(low?12:24),r:rn()*1.8+1.2,h:rn()<.16}})};
  const netDraw=dt=>{if(!NW)return;cx.clearRect(0,0,NW,NH);const E=[];
   for(const p of ND){const b=p.b;p.x+=p.vx*dt;p.y+=p.vy*dt;if(p.x<b[0])p.x=b[1];if(p.x>b[1])p.x=b[0];if((p.y<b[2]&&p.vy<0)||(p.y>b[3]&&p.vy>0))p.vy=-p.vy;p.c=hue(p.x)}
@@ -130,9 +141,11 @@ if(hero){
   NP=NP.filter(q=>(q.t+=dt*.8)<=1&&Math.hypot(q.a.x-q.b.x,q.a.y-q.b.y)<NL);
   for(const q of NP){const x=q.a.x+(q.b.x-q.a.x)*q.t,y=q.a.y+(q.b.y-q.a.y)*q.t,c=hue(x),g=cx.createRadialGradient(x,y,0,x,y,9);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.3,'rgba('+c+',.7)');g.addColorStop(1,'rgba('+c+',0)');cx.fillStyle=g;cx.beginPath();cx.arc(x,y,9,0,7);cx.fill()}};
  const nf={vis:false,draw:netDraw};MO.fig.push(nf);
- new ResizeObserver(()=>{if(net.clientWidth!==NW||net.clientHeight!==NH){netSize();netDraw(0)}}).observe(net);
+ /* 크기나 보이는지를 알려 주지 못하는 오래된 브라우저에서는 그림을 한 번만 그려 둔다. 아래 목록은 그대로 움직인다 */
+ const netFit=()=>{if(net.clientWidth!==NW||net.clientHeight!==NH){netSize();netDraw(0)}};
+ if(window.ResizeObserver)new ResizeObserver(netFit).observe(net);else{netFit();addEventListener('resize',netFit)}
  /* 화면 밖에 있으면 배경과 점을 함께 멈춘다 */
- new IntersectionObserver(es=>{nf.vis=es[es.length-1].isIntersecting;hero.classList.toggle('off',!nf.vis);kick()}).observe(hero);
+ if(window.IntersectionObserver)new IntersectionObserver(es=>{nf.vis=es[es.length-1].isIntersecting;hero.classList.toggle('off',!nf.vis);kick()}).observe(hero);
  $$('.mo').forEach(b=>b.onclick=()=>{setMo(!MO.on);$('#mosay').textContent=MO.on?'움직임을 켰습니다.':'움직임을 멈췄습니다.'});
 
  /* 뉴스레터 목록: 모든 호가 화면에 적혀 있고, 여기서는 여섯 줄만 남기고 접는다 */
@@ -168,8 +181,8 @@ if($('#vsec')){
  const sec=rec.closest('section'),CATS=[...new Set(L.map(u=>u.cat))].sort((a,b)=>{const o=['규제 동향','현장 Q&A','용어 한 줄','사례 노트','포럼 소식'],i=o.indexOf(a),j=o.indexOf(b);return (i<0?9:i)-(j<0?9:j)}),F={cat:'전체',mon:'',q:'',n:20};
  const mons=[...new Set(L.map(u=>u.no.slice(0,4)))],n=(a,b)=>`${a} <span class="n">${b}</span>`;
  const box=D.createElement('section');box.className='blk';box.setAttribute('aria-labelledby','uh');
- box.innerHTML=`<div class="sh"><h2 id="uh">모든 글에서 찾기</h2></div><div class="chips" id="uchips" role="group" aria-label="분류로 고르기">${['전체',...CATS].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c==='전체'}">${n(esc(c),c==='전체'?L.length:L.filter(u=>u.cat===c).length)}</button>`).join('')}</div>
- <div class="ctl"><div><label class="fl" for="umon">기간</label><select id="umon"><option value="">전체 기간</option>${mons.map(m=>`<option value="${m}">20${m.slice(0,2)}년 ${Number(m.slice(2))}월 (${L.filter(u=>u.no.indexOf(m)===0).length}편)</option>`).join('')}</select></div><div><label class="fl" for="uq">이 목록에서 찾기</label><input id="uq" type="search" autocomplete="off" placeholder="예: Annex 11, 점검기록 검토"></div></div>
+ box.innerHTML=`<div class="shd"><h2 class="h2" id="uh">모든 글에서 찾기</h2><div><div class="chips" id="uchips" role="group" aria-label="분류로 고르기">${['전체',...CATS].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c==='전체'}">${n(esc(c),c==='전체'?L.length:L.filter(u=>u.cat===c).length)}</button>`).join('')}</div>
+ <div class="ctl"><div><label class="fl" for="umon">기간</label><select id="umon"><option value="">전체 기간</option>${mons.map(m=>`<option value="${m}">20${m.slice(0,2)}년 ${Number(m.slice(2))}월 (${L.filter(u=>u.no.indexOf(m)===0).length}편)</option>`).join('')}</select></div><div><label class="fl" for="uq">이 목록에서 찾기</label><input id="uq" type="search" autocomplete="off" placeholder="예: Annex 11, 점검기록 검토"></div></div></div></div>
  <p class="cnt" id="ucnt" role="status"></p><ul class="upl" id="ulist"></ul><p class="cnt" id="unone" hidden>조건에 맞는 글이 없습니다. 분류를 「전체」로 바꾸거나 다른 낱말로 찾아 보십시오.</p><button class="more" id="umore" type="button" hidden></button>`;
  const LOWU=L.map(u=>(u.t+' '+u.s+' '+u.no).toLowerCase()),NZU=LOWU.map(nz);vocab(LOWU);
  const list=()=>{const q=mkQ(F.q).units;return L.filter((u,i)=>(F.cat==='전체'||u.cat===F.cat)&&(!F.mon||u.no.indexOf(F.mon)===0)&&q.every(x=>unitHit(x,LOWU[i],NZU[i])))};

@@ -1,4 +1,4 @@
-{"videos":107,"items":[
+{"videos":108,"items":[
 ["뉴스레터", "실사는 컴퓨터화 시스템 목록 한 장에서 시작합니다", "Vol.12 · 통산 제17호 · 2026.12.07", "2026-12-computerised-system-inventory.html", "", "컴퓨터화 시스템 인벤토리 — PIC/S PI 041-1·PI 011-3, EU Annex 11과 개정 초안, 식약처 별표 9·데이터 완전성 평가지침이 요구하는 목록, 넣을 칸, 빠지기 쉬운 시스템, 목록을 살아 있게 두는 법 No.261207 한눈에 보기 신호 1. 다섯 문서가 목록을 요구합니다 — 범위는 조금씩 다릅니다 신호 2. 실사관은 목록에서 표본을 고릅니다 신호 3. 목록의 칸 — 각 줄이 문서를 가리키게 신호 4. 목록에서 빠지기 쉬운 시스템 신호 5. 원본 목록을 하나로, 변경과 함께 움직이게 데이터 완전성 실무자에게 주는 시사점 다섯 가지 현장 점검 6문항 종합 메시지 English 용어 설명 참고 자료"],
 ["뉴스레터", "12월 29일, 무균 규정 개정의 마지막 단계가 시행됩니다", "Vol.11 · 통산 제16호 · 2026.11.28", "2026-11-mfds-sterile-annex1.html", "", "식약처 고시 별표 1(무균의약품 제조) — PUPSIT·동결건조기·무균 원료의약품, 시행 약 한 달 전에 나온 식약처 안내서 두 건, 그리고 배지충전·환경 모니터링 기록을 데이터 완전성으로 읽기 No.261128 한눈에 보기 무균 규정 시행 달력 신호 1. 12월 29일에 시행되는 세 가지 — PUPSIT, 동결건조기, 무균 원료의약품 신호 2. 오염관리전략은 한 장의 문서가 아니라, 근거를 잇는 지도입니다 신호 3. 배지충전은 결과보다 기록이 먼저 읽힙니다 신호 4. 환경 모니터링 데이터는 출하 판정의 기록입니다 신호 5. 해외 기준은 하나의 문안을 함께 쓰고, FDA 가이던스는 2004년 문서입니다 식약처 안내서·자료 — 함께 볼 국내 문서 데이터 완전성 실무자에게 주는 시사점 다섯 가지 현장 점검 6문항 종합 메시지 English 용어 설명 참고 자료"],
 ["뉴스레터", "올해 시행일은 이미 다섯 번 지나갔습니다", "Vol.10 · 통산 제15호 · 2026.11.21", "2026-11-eu-pics-gmp-calendar.html", "", "2026년 EU·PIC/S GMP 규정 달력 — 올해 시행된 문서 다섯 날짜(Annex 19와 PE 009-18, 「데이터 완전성」 조문), 의견을 받은 개정(Chapter 1·Annex 15), 2028년까지의 작업계획과 식약처 고시의 자리 No.261121 한눈에 보기 2026년 EU·PIC/S 규정 달력 신호 1. 사진이 실물을 대신하면, 그 사진은 기록입니다 신호 2. 「데이터 완전성」이 조문 제목이 됐습니다 신호 3. 개정 네 건이 진행 중입니다 — 고치려는 내용은 이미 적혀 있습니다 신호 4. 기다리던 세 문서는 여전히 초안 — 최종 문안 제공 목표는 2026년 4분기 신호 5. PIC/S는 57개 기관이 됐고, 「실사 신뢰」가 규약 문장이 됐습니다 데이터 완전성 실무자에게 주는 시사점 다섯 가지 국내에서는 — 식약처 고시의 자리와 두 개의 시계 현장 점검 6문항 종합 메시지 English 용어 설명 참고 자료"],
@@ -70,7 +70,7 @@
 ["영상", "실사관은 종이와 전자 사이를 봅니다: 하이브리드 시스템", "대상별 데이터 완전성 교육 · 실사 대비 3/5 · 3:11", "https://www.youtube.com/watch?v=3gF8PegAZD4&list=PLBpy4L9TVgDo", "YouTube", "실사 대비 데이터 완전성 · CSV 실무 · 재직자 영상 강의", "AI 음성"],
 ["영상", "데이터 관리체계, 무엇부터 시작할까? 첫 90일 로드맵", "대상별 데이터 완전성 교육 · 실사 대비 4/5 · 3:19", "https://www.youtube.com/watch?v=vQty03HrIbU&list=PLBpy4L9TVgDo", "YouTube", "실사 대비 데이터 완전성 · CSV 실무 · 재직자 영상 강의", "AI 음성"],
 ["영상", "우리 회사 데이터 완전성 수준은? 10문항 자가진단", "대상별 데이터 완전성 교육 · 실사 대비 5/5 · 3:27", "https://www.youtube.com/watch?v=cEiOzjjkYMM&list=PLBpy4L9TVgDo", "YouTube", "실사 대비 데이터 완전성 · CSV 실무 · 재직자 영상 강의", "AI 음성"],
-["영상", "CSV 기본강의", "묶음 · 12편", "video/#csv", "", "GAMP 5 2nd Edition을 바탕으로 컴퓨터화 시스템 밸리데이션(CSV)을 처음부터 차례로 설명합니다. 전체 16편 가운데 공개된 편을 싣습니다."],
+["영상", "CSV 기본강의", "묶음 · 13편", "video/#csv", "", "GAMP 5 2nd Edition을 바탕으로 컴퓨터화 시스템 밸리데이션(CSV)을 처음부터 차례로 설명합니다. 전체 16편 가운데 공개된 편을 싣습니다."],
 ["영상", "새 HPLC 소프트웨어, 설치만 하면 바로 써도 될까? CSV(컴퓨터화 시스템 밸리데이션)란", "CSV 기본강의 · CSV 기본 1/16 · 5:39", "https://www.youtube.com/watch?v=r1eCXBwugys&list=PLNsmkOjwNnRM", "YouTube", "영상 강의", ""],
 ["영상", "Annex 11은 유럽 규정이라 몰라도 될까? CSV 규정 지도 한 번에", "CSV 기본강의 · CSV 기본 2/16 · 5:30", "https://www.youtube.com/watch?v=YJPKMCCPXKs&list=PLNsmkOjwNnRM", "YouTube", "영상 강의", ""],
 ["영상", "GAMP 5 2판 핵심 정리, 이것만 알면 됩니다", "CSV 기본강의 · CSV 기본 3/16 · 5:22", "https://www.youtube.com/watch?v=z5ciJ_a9ND8&list=PLNsmkOjwNnRM", "YouTube", "영상 강의", "AI 음성"],
@@ -83,6 +83,7 @@
 ["영상", "CSV 시험 기록, 합격만 적으면 될까요? IQ OQ PQ 정리", "CSV 기본강의 · CSV 기본 10/16 · 3:27", "https://www.youtube.com/watch?v=o7YkDEVP5RE&list=PLNsmkOjwNnRM", "YouTube", "영상 강의", "AI 음성"],
 ["영상", "데이터 이관과 밸리데이션 보고서, 시험 끝나면 바로 써도 될까요?", "CSV 기본강의 · CSV 기본 11/16 · 3:16", "https://www.youtube.com/watch?v=09PQCWCA0DM&list=PLNsmkOjwNnRM", "YouTube", "영상 강의", "AI 음성"],
 ["영상", "CSV 변경관리, 설정 하나 바꿔도 다시 밸리데이션?", "CSV 기본강의 · CSV 기본 12/16 · 3:07", "https://www.youtube.com/watch?v=cibnQq6xpy0&list=PLNsmkOjwNnRM", "YouTube", "영상 강의", "AI 음성"],
+["영상", "백업은 매일 하는데 복구해 본 적은? CSV 보안과 백업", "CSV 기본강의 · CSV 기본 13/16 · 2:54", "https://www.youtube.com/watch?v=7l-XPta8zCg&list=PLNsmkOjwNnRM", "YouTube", "영상 강의", "AI 음성"],
 ["영상", "21 CFR Part 11 원문으로 읽는 특강", "묶음 · 12편", "video/#part11", "", "미국 FDA 전자기록·전자서명 규정 21 CFR Part 11을 조항 순서대로 읽으며, 현장에서 자주 생기는 장면으로 해석합니다. 영어 버전(English)은 공개되는 대로 더합니다."],
 ["영상", "종이에 서명하면 Part 11은 끝일까? 동등성과 적용 범위", "21 CFR Part 11 원문으로 읽는 특강 · Part 11 1/8 · 8:56", "https://www.youtube.com/watch?v=o5DIR4cfa1g&list=PLWhw3fSJtO1c", "YouTube", "한국어 영상 강의", "AI 음성"],
 ["영상", "누구에게, 무엇에 적용되나 · 폐쇄형 시스템과 정의 9개", "21 CFR Part 11 원문으로 읽는 특강 · Part 11 2/8 · 9:40", "https://www.youtube.com/watch?v=erKrmarzME8&list=PLWhw3fSJtO1c", "YouTube", "한국어 영상 강의", "AI 음성"],
