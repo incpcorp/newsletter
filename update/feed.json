@@ -1,5 +1,14 @@
 [
  {
+  "no": "261228",
+  "date": "2026-12-28",
+  "category": "용어 한 줄",
+  "title": "외부업체(Third Party) — 현장에서 헷갈리는 지점",
+  "summary": "외부업체는 제조·수입업자가 직접 관리하지 않는 대상이며, 핵심은 컴퓨터화 시스템·데이터와 얽힌 외부업체를 어떻게 관리하느냐다.",
+  "url": "https://diforum.org/update/261228.html",
+  "ai": true
+ },
+ {
   "no": "261227-3",
   "date": "2026-12-27",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "데이터 교환(Data Migration and Transfer) — 옮긴 뒤에 남아야 할 것",
   "summary": "데이터 교환은 이관과 전송을 아우르는 말이며, 옮긴 뒤에도 기록의 의미와 이력이 그대로 남아야 한다.",
   "url": "https://diforum.org/update/261216-5.html",
-  "ai": true
- },
- {
-  "no": "261216-4",
-  "date": "2026-12-16",
-  "category": "사례 노트",
-  "title": "개인 계정 없음·점검기록 미검토, 반복 지적 — 12월 FDA 경고장",
-  "summary": "2024년 경고장을 받고도 같은 전자기록 통제 결함이 다시 지적된 미국 제조소 사례, #211.68(b)",
-  "url": "https://diforum.org/update/261216-4.html",
   "ai": true
  }
 ]
