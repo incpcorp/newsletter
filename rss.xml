@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:30:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:53:14 +0900</lastBuildDate>
+  <item>
+    <title>외부업체(Third Party) — 현장에서 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261228.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261228.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:53:14 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>외부업체는 제조·수입업자가 직접 관리하지 않는 대상이며, 핵심은 컴퓨터화 시스템·데이터와 얽힌 외부업체를 어떻게 관리하느냐다.</description>
+  </item>
   <item>
     <title>상용 소프트웨어(COTS) — 시판품이라 검증이 끝났다는 착각</title>
     <link>https://diforum.org/update/261227-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Wed, 16 Dec 2026 08:29:34 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>데이터 교환은 이관과 전송을 아우르는 말이며, 옮긴 뒤에도 기록의 의미와 이력이 그대로 남아야 한다.</description>
-  </item>
-  <item>
-    <title>개인 계정 없음·점검기록 미검토, 반복 지적 — 12월 FDA 경고장</title>
-    <link>https://diforum.org/update/261216-4.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261216-4.html</guid>
-    <pubDate>Wed, 16 Dec 2026 08:28:33 +0900</pubDate>
-    <category>사례 노트</category>
-    <description>2024년 경고장을 받고도 같은 전자기록 통제 결함이 다시 지적된 미국 제조소 사례, #211.68(b)</description>
   </item>
 </channel>
 </rss>
