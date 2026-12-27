@@ -1,4 +1,4 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 81a2c0fe22 */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 2f8fb138e4 */
 (()=>{'use strict';
 const D=document,R=D.documentElement,$=(s,r)=>(r||D).querySelector(s),$$=(s,r)=>[...(r||D).querySelectorAll(s)];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -126,14 +126,17 @@ calm.addEventListener('change',e=>setMo(!e.matches));
 /* 첫 화면 */
 const hero=$('.hero');
 if(hero){
- /* 점과 선: 글 뒤가 아니라 넓은 화면에서는 단추와 아래 한 줄 사이의 빈자리에, 좁은 화면에서는 아래쪽에 모은다. 색은 왼쪽에서 오른쪽으로 세 색이 이어지게 한다. 선을 따라 도는 점이 데이터다 */
+ /* 점과 선: 글 뒤가 아니라 넓은 화면에서는 제목 위의 빈자리에(창이 낮아 자리가 없으면 머리말 오른쪽에), 좁은 화면에서는 아래쪽에 모은다. 색은 왼쪽에서 오른쪽으로 세 색이 이어지게 한다. 선을 따라 도는 점이 데이터다 */
  const net=$('#net'),cx=net.getContext('2d'),rn=Math.random,C3=[[185,172,239],[138,182,243],[87,210,199]];let NW=0,NH=0,NL=0,ND=[],NP=[];
  const hue=x=>{const t=Math.min(1,Math.max(0,x/NW))*2,i=t<1?0:1;return C3[i].map((v,k)=>Math.round(v+(C3[i+1][k]-v)*(t-i))).join(',')};
- const netSize=()=>{NW=net.clientWidth;NH=net.clientHeight;NP=[];if(!NW)return;const d=Math.min((devicePixelRatio||1)*(net.currentCSSZoom||1),2);net.width=NW*d;net.height=NH*d;cx.setTransform(d,0,0,d,0,0);NL=Math.min(140,Math.max(90,NW/10));
-  ND=Array.from({length:Math.round(Math.min(72,Math.max(28,NW/26)))},(_,i)=>{const low=wide.matches||i%4<3,b=wide.matches?[-20,NW+20,12,NH-10]:low?[-20,NW+20,NH-126,NH-8]:[-20,NW+20,NH-400,NH-8];
+ const netSize=()=>{NW=net.clientWidth;NH=net.clientHeight;NP=[];if(!NW||!NH)return;const d=Math.min((devicePixelRatio||1)*(net.currentCSSZoom||1),2);net.width=NW*d;net.height=NH*d;cx.setTransform(d,0,0,d,0,0);NL=Math.min(140,Math.max(90,NW/10));
+  const R=e=>e.getBoundingClientRect(),n=R(net),k=R($('.kick',hero)),q=NH/n.height,up=(k.top-n.top)*q-12,tight=up<60,T=tight?40:up,X=tight?(k.right-n.left)*q+24:-20;
+  /* 점이 다니는 자리. check.py가 이 자리를 흰색으로 칠해 글자가 가려지지 않는지 잰다 */
+  const at=wide.matches?[X,12,NW+20,T].map(Math.round):null;net.dataset.at=at||'';
+  ND=Array.from({length:Math.round(Math.min(72,wide.matches?Math.max(tight?18:30,Math.sqrt(NW*T)/11):Math.max(28,NW/26)))},(_,i)=>{const low=wide.matches||i%4<3,b=at?[at[0],at[2],at[1],at[3]]:low?[-20,NW+20,NH-126,NH-8]:[-20,NW+20,NH-400,NH-8];
    return {b,x:b[0]+rn()*(b[1]-b[0]),y:b[2]+rn()*(b[3]-b[2]),vx:(rn()-.5)*28,vy:(rn()-.5)*(low?12:24),r:rn()*1.8+1.2,h:rn()<.16}})};
  const netDraw=dt=>{if(!NW)return;cx.clearRect(0,0,NW,NH);const E=[];
-  for(const p of ND){const b=p.b;p.x+=p.vx*dt;p.y+=p.vy*dt;if(p.x<b[0])p.x=b[1];if(p.x>b[1])p.x=b[0];if((p.y<b[2]&&p.vy<0)||(p.y>b[3]&&p.vy>0))p.vy=-p.vy;p.c=hue(p.x)}
+  for(const p of ND){const b=p.b;p.x+=p.vx*dt;p.y+=p.vy*dt;if(p.x<b[0])p.x=b[1];if(p.x>b[1])p.x=b[0];if((p.y<b[2]&&p.vy<0)||(p.y>b[3]&&p.vy>0))p.vy=-p.vy;p.y=Math.min(b[3],Math.max(b[2],p.y));p.c=hue(p.x)}
   for(let i=0;i<ND.length;i++)for(let j=i+1;j<ND.length;j++){const a=ND[i],b=ND[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<NL){if(d<NL*.75)E.push([a,b]);cx.strokeStyle='rgba('+a.c+','+(.42*(1-d/NL)).toFixed(3)+')';cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
   for(const p of ND){if(p.h){cx.beginPath();for(let k=0;k<6;k++){const g=Math.PI/3*k+Math.PI/6;cx.lineTo(p.x+7*Math.cos(g),p.y+7*Math.sin(g))}cx.closePath();cx.strokeStyle='rgba('+p.c+',.6)';cx.lineWidth=1.2;cx.stroke()}
    cx.fillStyle='rgba('+p.c+',.9)';cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill()}
@@ -142,8 +145,10 @@ if(hero){
   for(const q of NP){const x=q.a.x+(q.b.x-q.a.x)*q.t,y=q.a.y+(q.b.y-q.a.y)*q.t,c=hue(x),g=cx.createRadialGradient(x,y,0,x,y,9);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.3,'rgba('+c+',.7)');g.addColorStop(1,'rgba('+c+',0)');cx.fillStyle=g;cx.beginPath();cx.arc(x,y,9,0,7);cx.fill()}};
  const nf={vis:false,draw:netDraw};MO.fig.push(nf);
  /* 크기나 보이는지를 알려 주지 못하는 오래된 브라우저에서는 그림을 한 번만 그려 둔다. 아래 목록은 그대로 움직인다 */
- const netFit=()=>{if(net.clientWidth!==NW||net.clientHeight!==NH){netSize();netDraw(0)}};
- if(window.ResizeObserver)new ResizeObserver(netFit).observe(net);else{netFit();addEventListener('resize',netFit)}
+ /* 글꼴이 늦게 오거나 글이 길어져 머리말의 자리만 달라져도 점의 자리를 다시 잡는다 */
+ const hk=$('.kick',hero);let seat='';
+ const netFit=()=>{const a=net.getBoundingClientRect(),b=hk.getBoundingClientRect(),v=[net.clientWidth,net.clientHeight,Math.round(b.top-a.top),Math.round(b.right-a.left)].join();if(v!==seat){seat=v;netSize();netDraw(0)}};
+ if(window.ResizeObserver){const o=new ResizeObserver(netFit);[net,hk,$('h1',hero),$('.hx',hero),$('.latest',hero)].forEach(e=>e&&o.observe(e))}else{netFit();addEventListener('resize',netFit)}
  /* 화면 밖에 있으면 배경과 점을 함께 멈춘다 */
  if(window.IntersectionObserver)new IntersectionObserver(es=>{nf.vis=es[es.length-1].isIntersecting;hero.classList.toggle('off',!nf.vis);kick()}).observe(hero);
  $$('.mo').forEach(b=>b.onclick=()=>{setMo(!MO.on);$('#mosay').textContent=MO.on?'움직임을 켰습니다.':'움직임을 멈췄습니다.'});

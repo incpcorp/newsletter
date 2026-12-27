@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 dbfe9b2758 -->
+<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 78592b4b25 -->
 <html lang="ko" data-root="">
 <head>
 <meta charset="utf-8">
@@ -18,14 +18,14 @@
 --ink9:#0E1633;--ink8:#13244B;--ink7:#183463;--brand:#4B5C90;--brand-d:#1D3566;--teal:#3BBBBC;--teal-d:#127476;--std:#1D3566;--std-l:#E6EDFB;
 --paper:#F4F6FA;--line:#D9DEE8;--line2:#BFC7D8;--tx:#141A2E;--tx2:#48516A;--tx3:#636C86;--on:#F0F3FB;--on2:#CBD3E7;--on3:#B3BDD8;
 --df:2;--sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--focus:var(--teal-d);
-/* gut 본문의 양옆 여백, edge 머리글의 양옆 여백, hh 위에 붙는 머리글의 높이, sg 두 칸 사이, vh 화면 높이. 여백은 아이앤씨피 홈페이지와 같은 식이다 */
---gut:28px;--edge:28px;--hh:71px;--sg:64px;--vh0:100vh;--vh:var(--vh0)}
+/* gut 본문의 양옆 여백, edge 머리글의 양옆 여백, side 포럼 사진이 본문 밖으로 나가는 폭(바닥글의 글은 거기서 edge만큼 안쪽), hh 위에 붙는 머리글의 높이, ib 차례 줄의 높이, sg 두 칸 사이, vh 화면 높이. 아이앤씨피 홈페이지와 같은 식이다 */
+--gut:28px;--edge:28px;--side:var(--gut);--hh:71px;--ib:45px;--sg:64px;--vh0:100vh;--vh:var(--vh0)}
 @property --vh0{syntax:"<length>";inherits:true;initial-value:0px}
 @media (max-width:640px){:root{--gut:20px;--edge:20px;--hh:63px}
 }
 @media (min-width:981px){:root{--gut:36px;--edge:32px;--hh:83px}
 }
-@media (min-width:1180px){:root{--gut:max(56px + (100vw - 1180px)*.135,(100vw - 1440px)/2);--edge:clamp(32px,2.7vw,52px)}
+@media (min-width:1180px){:root{--gut:max(56px + (100vw - 1180px)*.135,(100vw - 1440px)/2);--side:min(var(--gut),125px);--edge:clamp(32px,2.7vw,52px)}
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -385,7 +385,6 @@ html:not(.js) .nav a{border:0;padding:8px 10px}
 .h2{font-size:clamp(34px,20px + 1.75vw,45px);line-height:1.27;letter-spacing:-.03em;text-wrap:balance}
 .kh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:18px var(--sg);align-items:start}
 .kh .lede{margin-top:6px;max-width:none}
-.wrap>.h2+ul{margin-top:36px}
 .cap,.how{max-width:none}
 .how{padding:18px max(24px,100% - 66em) 18px 24px}
 .toc li a{text-wrap:pretty}
@@ -408,7 +407,7 @@ html:not(.js) .nav a{border:0;padding:8px 10px}
 .txt>p.i-sm,.txt>p.i-hint,.txt>p.ainote{max-width:56em}
 .side{margin-top:56px}
 .pn{margin-top:48px}
-.ft .wrap{gap:36px clamp(40px,5vw,72px);padding:0 var(--gut)}
+.ft .wrap{gap:36px clamp(40px,5vw,72px);padding:0 calc(var(--gut) - var(--side) + var(--edge))}
 .top{right:8px;bottom:14px;width:52px;min-height:52px;padding:0 9px;border-radius:50%;font-size:13px;line-height:1.3}
 }
 @media screen and (min-width:981px) and (max-width:1439px){.kh .docmeta div:first-child:nth-last-child(4),.kh .docmeta div:first-child:nth-last-child(4)~div{flex-basis:45%}
@@ -430,14 +429,18 @@ html:not(.js) .nav a{border:0;padding:8px 10px}
 .side .acts .btn{flex:1 1 100%}
 .txt .i-tab.i-c4{min-width:0}
 }
-@media screen and (min-width:2200px) and (min-height:1150px){:root{--edge:60px}
+@media screen and (min-width:1500px) and (max-width:2199.98px),screen and (min-width:1500px) and (max-height:1149.98px){:root{--sg:72px}
+body{font-size:18px}
+.h2{font-size:48px}
+}
+@media screen and (min-width:2200px) and (min-height:1150px){:root{--edge:60px;--side:125px}
 .fam{font-size:15px}
 .nav a,.nav a[aria-current=page],.hd .btn.pri{font-size:19px}
 .hd .sbtn{font-size:17px}
 .ft{font-size:16px}
 .ft h2{font-size:15px}
 @supports (zoom:1.4){:root{--gut:calc((100vw - 1750px)/2)}
-main{zoom:1.4;--gut:0px;--hh:calc(83px/1.4);--vh:calc(var(--vh0)/1.4)}
+main{zoom:1.4;--gut:0px;--side:calc(125px/1.4);--hh:calc(83px/1.4);--ib:calc(54px/1.4);--vh:calc(var(--vh0)/1.4)}
 main .wrap,main.wrap{max-width:1250px;margin-left:auto;margin-right:auto}
 }
 }
