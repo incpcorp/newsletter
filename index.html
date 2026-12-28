@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 b6d28dfb54 -->
+<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 cc68c70425 -->
 <html lang="ko" data-root="">
 <head>
 <meta charset="utf-8">
@@ -14,7 +14,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <script>{const l=document.createElement("link");l.rel="stylesheet";l.crossOrigin="anonymous";l.href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css";document.head.appendChild(l)}</script><noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin></noscript>
 <script>if(location.hash)document.documentElement.style.scrollBehavior="auto"</script>
-<link rel="stylesheet" href="assets/df.css?v=32643a23">
+<link rel="stylesheet" href="assets/df.css?v=9ebc0e00">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -24,7 +24,8 @@
   <li><a href="./" aria-current="true">DI Forum</a></li>
   <li><a class="ext" href="https://campus.incpcorp.com/" target="_blank" rel="noopener">온새미로 캠퍼스</a></li>
  </ul>
- <ul class="lang" aria-label="언어"><li><a href="./" aria-current="true">한국어</a></li><li><a href="en/" lang="en" hreflang="en">English</a></li></ul>
+ <div class="f-sub"><a href="#subscribe">뉴스레터 구독</a></div>
+ <ul class="lang" aria-label="언어"><li class="me"><a href="#main" aria-current="true">한국어</a></li><li><a href="en/" lang="en" hreflang="en">English</a></li></ul>
 </div></div>
 <header class="hd"><div class="wrap">
  <a class="logo dlogo" href="./" aria-label="DI Forum 첫 화면">
@@ -42,6 +43,7 @@
  </ul></nav>
  <div class="hd-r">
   <button class="sbtn" id="sopen" type="button" aria-haspopup="dialog" aria-label="검색 열기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lbl">검색</span><kbd aria-hidden="true">/</kbd></button>
+  <div class="lang" role="group" aria-label="언어"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.7 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.7-3.9-9.2s1.3-6.6 3.9-9.2z"/></svg><a href="#main" aria-current="true">한국어</a><a href="en/" lang="en" hreflang="en">English</a></div>
   <a class="btn pri" href="#subscribe">뉴스레터 구독</a>
  </div>
 </div></header>
@@ -55,7 +57,7 @@
   <div class="hx"><p class="h1s">Pharma 4.0 시대, 신뢰할 수 있는 데이터가 품질과 지속가능성을 만듭니다.</p>
   <div class="acts"><a class="btn tl" href="2026-12-mfds-investigational-gmp.html">최신 호 읽기</a><a class="btn gh" href="#subscribe">이메일로 구독</a></div></div>
   <canvas class="net" id="net" aria-hidden="true"></canvas>
-  <ul class="cred"><li>뉴스레터 통산 18호</li><li>DI 동향 180편 이상</li><li>영상 108편</li><li>포럼 2024~2026</li></ul>
+  <ul class="cred"><li>뉴스레터 통산 18호</li><li>DI 동향 190편 이상</li><li>영상 108편</li><li>포럼 2024~2026</li></ul>
  </div>
  <a class="latest" href="2026-12-mfds-investigational-gmp.html"><span class="lb">최신 호 · Vol.13 · 통산 제18호</span><span class="tt">임상시험용의약품 GMP는 임상 데이터의 신뢰성에서 출발합니다</span><span class="sb">식약처 고시 제2026-89호 별표 11(임상시험용의약품 제조) — 행정예고안과 달라진 문장, 기준 자료집·기록 보관·무작위배정코드·공급망을 데이터 완전성으로 읽고, 함께 제정된 표시 고시(제2026-88호)까지</span><span class="mt">No.261228 · 2026.12.28</span><span class="go">읽기 →</span></a>
  <button class="mo" type="button">움직임 멈추기</button><span class="sr" role="status" id="mosay"></span>
@@ -163,7 +165,7 @@
 <section class="sec full" id="di-update"><div class="wrap">
  <div class="shd"><h2 class="h2">DI 동향</h2>
   <p class="lede">규제 동향, 현장 Q&amp;A, 용어 한 줄, 사례 노트, 포럼 소식을 짧게 올립니다. 한 편에 1분이면 읽습니다.</p></div>
- <ul class="upl" id="hup"><li><a href="update/261228.html"><span class="dt">2026.12.28</span><span class="ct">용어 한 줄</span><span><span class="ti">외부업체(Third Party) — 현장에서 헷갈리는 지점</span><span class="sm">외부업체는 제조·수입업자가 직접 관리하지 않는 대상이며, 핵심은 컴퓨터화 시스템·데이터와 얽힌 외부업체를 어떻게 관리하느냐다.</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li><li><a href="update/261227-3.html"><span class="dt">2026.12.27</span><span class="ct">용어 한 줄</span><span><span class="ti">상용 소프트웨어(COTS) — 시판품이라 검증이 끝났다는 착각</span><span class="sm">시판 소프트웨어는 여러 사용자가 적합성을 입증했지만, 우리 현장의 설정과 용도까지 대신 입증하지는 않는다.</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li><li><a href="update/261227-2.html"><span class="dt">2026.12.27</span><span class="ct">규제 동향</span><span><span class="ti">식약처 회수 보고 가이드라인 개정, 회수 절차와 기록을 재점검하세요</span><span class="sm">회수대상 판단기준과 단계별 체크리스트가 바뀌었으니, 우리 회수 절차와 점검기록이 맞는지 확인하세요.</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li><li><a href="update/261227.html"><span class="dt">2026.12.27</span><span class="ct">용어 한 줄</span><span><span class="ti">시스템 관리자(System Administrator) — 시스템 책임자와 헷갈리는 지점</span><span class="sm">시스템 관리자는 시스템 운영을 맡는 사람이고, 시스템 책임자와는 역할이 다르다. 두 역할을 나눠 적어야 한다.</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li><li><a href="update/261225-5.html"><span class="dt">2026.12.25</span><span class="ct">용어 한 줄</span><span><span class="ti">시스템·공정 책임자(System/Process Owner) — 헷갈리는 지점</span><span class="sm">시스템 책임자는 시스템의 가용성·유지보수·데이터 보안을, 공정 책임자는 업무 공정을 책임진다. 맡는 대상이 다르다.</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li></ul>
+ <ul class="upl" id="hup"><li><a href="update/261228-5.html"><span class="dt">2026.12.28</span><span class="ct">용어 한 줄</span><span><span class="ti">IT 기반 시설(IT Infrastructure) — 앱 밖의 기반을 놓치는 지점</span><span class="sm">IT 기반 시설은 응용프로그램을 받쳐 주는 하드웨어와 소프트웨어이며, 데이터 완전성은 이 기반까지 관리해야 지켜진다.</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li><li><a href="update/261228-4.html"><span class="dt">2026.12.28</span><span class="ct">규제 동향</span><span><span class="ti">GMP 부속서 14 개정 개념 문서, 2월 11일까지 의견 내세요</span><span class="sm">혈액·혈장 유래 의약품 부속서 14 개정 개념 문서의 의견수렴이 2027년 2월 11일까지다. 개정 방향을 확인하세요.</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li><li><a href="update/261228-3.html"><span class="dt">2026.12.28</span><span class="ct">규제 동향</span><span><span class="ti">니트로사민 변경평가, 결론보다 근거 이력을 남기세요</span><span class="sm">WHO의 2026년 12월 21일 니트로사민 관리정책 갱신을 바탕으로 변경평가·확인시험·통보·LTL 근거의 추적성을 점검합니다.</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li><li><a href="update/261228-2.html"><span class="dt">2026.12.28</span><span class="ct">규제 동향</span><span><span class="ti">백업본도 지울 수 없어야 합니다 — PI 041-1 #9.9 저장·보존·폐기</span><span class="sm">휴대용 하드에 받은 백업에서 삭제가 되면 원본 통제는 거기서 끝납니다 — 보존기간 내내 읽히고, 폐기도 절차로</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li><li><a href="update/261228.html"><span class="dt">2026.12.28</span><span class="ct">용어 한 줄</span><span><span class="ti">외부업체(Third Party) — 현장에서 헷갈리는 지점</span><span class="sm">외부업체는 제조·수입업자가 직접 관리하지 않는 대상이며, 핵심은 컴퓨터화 시스템·데이터와 얽힌 외부업체를 어떻게 관리하느냐다.</span><span class="by">AI 초안 · 검토 김정민</span></span></a></li></ul>
  <div class="next"><a class="btn ln" href="update/">DI 동향 전체 보기</a></div>
 </div></section>
 
@@ -247,7 +249,7 @@
   <li><a class="ext" href="https://www.incpcorp.com/contact" target="_blank" rel="noopener">컨설팅 문의</a></li></ul></div>
 </div></footer>
 <script src="assets/config.js"></script>
-<script src="assets/subscribe.js?v=a8e355b8"></script>
-<script src="assets/df.js?v=c1398e48"></script>
+<script src="assets/subscribe.js?v=f4a58ff5"></script>
+<script src="assets/df.js?v=b3570788"></script>
 </body>
 </html>

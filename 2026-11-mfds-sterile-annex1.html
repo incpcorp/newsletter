@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 78592b4b25 -->
+<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 97d0a9ca21 -->
 <html lang="ko" data-root="">
 <head>
 <meta charset="utf-8">
@@ -50,6 +50,9 @@ ul,ol{list-style:none}
 .fam a{display:block;padding:8px 14px;text-decoration:none}
 .fam a[aria-current]{color:#fff;box-shadow:inset 0 -2px var(--teal)}
 .fam a:hover{color:#fff}
+.fam .f-sub,.hd-r .lang{display:none}
+@media (max-width:359px){.fam .lang .me{display:none}
+}
 .hd{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 .hd::before{content:"";display:block;height:3px;background:var(--fline)}
 .hd .wrap{display:flex;align-items:center;gap:22px;min-height:68px}
@@ -182,7 +185,7 @@ html:not(.mv) *,html:not(.mv) *::before,html:not(.mv) *::after{animation:none!im
 .swipe{display:none;margin-top:18px;font-size:14px;color:var(--tx3)}
 @media (min-width:641px) and (max-width:940px){.swipe{display:block}
 }
-@media (max-width:374px){.fam{font-size:12px}
+@media (max-width:389px){.fam{font-size:12px}
 .fam a{padding:8px 4px}
 }
 :root{--card:#12204A;--card2:#172A5C;--kick:#8BE3DA}
@@ -190,8 +193,7 @@ html:not(.mv) *,html:not(.mv) *::before,html:not(.mv) *::after{animation:none!im
 [hidden]{display:none!important}
 .swipe+.tw{margin-top:10px}
 [tabindex="-1"]:focus:not(:focus-visible),#main:focus{outline:0}
-@media (max-width:640px){.fam .lang li:first-child{display:none}
-}
+#main{scroll-margin-top:calc(var(--hh) + 44px)}
 .ctab caption{caption-side:top;text-align:left;font-size:14px;color:var(--tx3);padding-bottom:10px}
 .dlogo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx)}
 .dlogo svg{width:38px;height:38px;flex:none}
@@ -367,7 +369,8 @@ html:not(.js) .nav a{border:0;padding:8px 10px}
 .how a{color:var(--teal-d);font-weight:600}
 @media screen and (min-width:981px){:root{--rc:calc((100% - var(--sg))*1.08/2.08)}
 .fam ul:first-child{margin-left:-14px}
-.fam .lang{margin-right:-14px}
+.fam .f-sub{display:flex;margin-right:-14px}
+.fam .lang{display:none}
 .hd .wrap{min-height:79px;align-items:stretch;gap:0;padding-right:0}
 .dlogo{align-self:center}
 .dlogo svg{width:42px;height:42px}
@@ -381,6 +384,12 @@ html:not(.js) .nav a{border:0;padding:8px 10px}
 .hd .sbtn{border-left:1px solid var(--line);padding:0 clamp(16px,1.7vw,30px)}
 .hd .sbtn:hover{background:var(--paper);color:var(--tx)}
 .hd .btn.pri{padding:0 clamp(20px,2.7vw,48px);font-size:17px}
+.hd-r .lang{display:flex;align-items:center;gap:4px;border-left:1px solid var(--line);padding:0 clamp(16px,1.7vw,30px);color:var(--tx2)}
+.hd-r .lang a{padding:10px 7px;font-size:15px;text-decoration:none;white-space:nowrap}
+.hd-r .lang a:hover{color:var(--tx)}
+.hd-r .lang a[aria-current]{color:var(--tx);font-weight:700}
+.hd .sbtn,.hd .btn.pri{white-space:nowrap}
+.hd-r svg{flex:none}
 .hd :focus-visible{outline-offset:-4px}
 .h2{font-size:clamp(34px,20px + 1.75vw,45px);line-height:1.27;letter-spacing:-.03em;text-wrap:balance}
 .kh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:18px var(--sg);align-items:start}
@@ -410,6 +419,14 @@ html:not(.js) .nav a{border:0;padding:8px 10px}
 .ft .wrap{gap:36px clamp(40px,5vw,72px);padding:0 calc(var(--gut) - var(--side) + var(--edge))}
 .top{right:8px;bottom:14px;width:52px;min-height:52px;padding:0 9px;border-radius:50%;font-size:13px;line-height:1.3}
 }
+@media screen and (min-width:981px) and (max-width:1149px){.hd .sbtn,.hd-r .lang{padding:0 12px}
+.hd .btn.pri{padding:0 18px}
+}
+@media screen and (min-width:981px) and (max-width:1099px){.hd .sbtn kbd{display:none}
+}
+@media screen and (min-width:981px) and (max-width:1049px){.hd .sbtn .lbl{display:none}
+.nav a,.nav a[aria-current=page]{padding:0 8px}
+}
 @media screen and (min-width:981px) and (max-width:1439px){.kh .docmeta div:first-child:nth-last-child(4),.kh .docmeta div:first-child:nth-last-child(4)~div{flex-basis:45%}
 }
 @media screen and (min-width:1180px){.top{right:min(calc((var(--gut) - 52px)/2),44px)}
@@ -436,7 +453,7 @@ body{font-size:18px}
 @media screen and (min-width:2200px) and (min-height:1150px){:root{--edge:60px;--side:125px}
 .fam{font-size:15px}
 .nav a,.nav a[aria-current=page],.hd .btn.pri{font-size:19px}
-.hd .sbtn{font-size:17px}
+.hd .sbtn,.hd-r .lang a{font-size:17px}
 .ft{font-size:16px}
 .ft h2{font-size:15px}
 @supports (zoom:1.4){:root{--gut:calc((100vw - 1750px)/2)}
@@ -454,7 +471,8 @@ main .wrap,main.wrap{max-width:1250px;margin-left:auto;margin-right:auto}
   <li><a href="./" aria-current="true">DI Forum</a></li>
   <li><a class="ext" href="https://campus.incpcorp.com/" target="_blank" rel="noopener">온새미로 캠퍼스</a></li>
  </ul>
- <ul class="lang" aria-label="언어"><li><a href="./" aria-current="true">한국어</a></li><li><a href="en/" lang="en" hreflang="en">English</a></li></ul>
+ <div class="f-sub"><a href="./#subscribe">뉴스레터 구독</a></div>
+ <ul class="lang" aria-label="언어"><li class="me"><a href="#main" aria-current="true">한국어</a></li><li><a href="en/" lang="en" hreflang="en">English</a></li></ul>
 </div></div>
 <header class="hd"><div class="wrap">
  <a class="logo dlogo" href="./" aria-label="DI Forum 첫 화면">
@@ -472,6 +490,7 @@ main .wrap,main.wrap{max-width:1250px;margin-left:auto;margin-right:auto}
  </ul></nav>
  <div class="hd-r">
   <button class="sbtn" id="sopen" type="button" aria-haspopup="dialog" aria-label="검색 열기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lbl">검색</span><kbd aria-hidden="true">/</kbd></button>
+  <div class="lang" role="group" aria-label="언어"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.7 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.7-3.9-9.2s1.3-6.6 3.9-9.2z"/></svg><a href="#main" aria-current="true">한국어</a><a href="en/" lang="en" hreflang="en">English</a></div>
   <a class="btn pri" href="./#subscribe">뉴스레터 구독</a>
  </div>
 </div></header>
