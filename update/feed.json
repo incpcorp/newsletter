@@ -1,5 +1,14 @@
 [
  {
+  "no": "261228-2",
+  "date": "2026-12-28",
+  "category": "규제 동향",
+  "title": "백업본도 지울 수 없어야 합니다 — PI 041-1 #9.9 저장·보존·폐기",
+  "summary": "휴대용 하드에 받은 백업에서 삭제가 되면 원본 통제는 거기서 끝납니다 — 보존기간 내내 읽히고, 폐기도 절차로",
+  "url": "https://diforum.org/update/261228-2.html",
+  "ai": true
+ },
+ {
   "no": "261228",
   "date": "2026-12-28",
   "category": "용어 한 줄",
@@ -258,15 +267,6 @@
   "title": "PMDA 항암제 내약성 판단, 데이터 시점을 먼저 고정하세요",
   "summary": "시험 생략 판단도 자료 기준시점·DLT 기준·재평가 이력이 연결돼야 합니다.",
   "url": "https://diforum.org/update/261217.html",
-  "ai": true
- },
- {
-  "no": "261216-5",
-  "date": "2026-12-16",
-  "category": "용어 한 줄",
-  "title": "데이터 교환(Data Migration and Transfer) — 옮긴 뒤에 남아야 할 것",
-  "summary": "데이터 교환은 이관과 전송을 아우르는 말이며, 옮긴 뒤에도 기록의 의미와 이력이 그대로 남아야 한다.",
-  "url": "https://diforum.org/update/261216-5.html",
   "ai": true
  }
 ]
