@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 28 Dec 2026 22:28:50 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 22:31:29 +0900</lastBuildDate>
+  <item>
+    <title>IT 기반 시설(IT Infrastructure) — 앱 밖의 기반을 놓치는 지점</title>
+    <link>https://diforum.org/update/261228-5.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261228-5.html</guid>
+    <pubDate>Mon, 28 Dec 2026 22:31:29 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>IT 기반 시설은 응용프로그램을 받쳐 주는 하드웨어와 소프트웨어이며, 데이터 완전성은 이 기반까지 관리해야 지켜진다.</description>
+  </item>
   <item>
     <title>GMP 부속서 14 개정 개념 문서, 2월 11일까지 의견 내세요</title>
     <link>https://diforum.org/update/261228-4.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Fri, 18 Dec 2026 01:12:55 +0900</pubDate>
     <category>규제 동향</category>
     <description>제출 대상이 아니어도 운송 적격성평가 기록은 보존하고 실사 때 제시해야 합니다.</description>
-  </item>
-  <item>
-    <title>말라붙은 배지에 '발육 없음' — 기록은 관찰을 대신 못 합니다</title>
-    <link>https://diforum.org/update/261218.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261218.html</guid>
-    <pubDate>Fri, 18 Dec 2026 01:11:49 +0900</pubDate>
-    <category>사례 노트</category>
-    <description>12/9 FDA 경고장: 건조된 배지를 '발육 없음'으로 기록해 출하, 시험 기록은 보존기간 전에 사라졌습니다</description>
   </item>
 </channel>
 </rss>
