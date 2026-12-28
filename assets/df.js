@@ -1,4 +1,4 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 2f8fb138e4 */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 da47d050bc */
 (()=>{'use strict';
 const D=document,R=D.documentElement,$=(s,r)=>(r||D).querySelector(s),$$=(s,r)=>[...(r||D).querySelectorAll(s)];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -283,6 +283,12 @@ if($('#vsec')){
  d.addEventListener('click',e=>{if(e.target===d)d.close()});
  d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});
  d.addEventListener('close',()=>{im.removeAttribute('src');if(from)from.focus()})})();
+
+/* 주소(#자리)로 처음 찾아오면 미끄러지지 않고 곧바로 그 자리로 간다(화면 머리의 한 줄이 그렇게 정해 둔다. build.py). 화면을 만지면 그때부터 다시 부드럽게 움직인다.
+   글꼴은 화면이 뜬 뒤에 와서 글의 높이를 바꾸므로, 만지기 전이면 자리를 한 번 다시 맞춘다. 새로 고침과 뒤로 가기는 보던 자리로 돌아가므로 맞추지 않는다 */
+if(location.hash){let own=!!(performance.navigation&&performance.navigation.type);
+ ['wheel','touchstart','pointerdown','keydown','click'].forEach(k=>addEventListener(k,()=>{own=true;R.style.scrollBehavior=''},{once:true,passive:true,capture:true}));
+ if(D.fonts&&D.fonts.addEventListener)D.fonts.addEventListener('loadingdone',()=>{if(!own){R.style.scrollBehavior='auto';toHash(true)}},{once:true})}
 
 setMo(MO.on);extMark();tocFit();$$('.toc').forEach(t=>t.classList.add('rdy'));swFit();
 ['.inpage a','.toc a'].forEach(spy);
