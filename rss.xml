@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 28 Dec 2026 22:28:15 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 22:28:50 +0900</lastBuildDate>
+  <item>
+    <title>GMP 부속서 14 개정 개념 문서, 2월 11일까지 의견 내세요</title>
+    <link>https://diforum.org/update/261228-4.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261228-4.html</guid>
+    <pubDate>Mon, 28 Dec 2026 22:28:50 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>혈액·혈장 유래 의약품 부속서 14 개정 개념 문서의 의견수렴이 2027년 2월 11일까지다. 개정 방향을 확인하세요.</description>
+  </item>
   <item>
     <title>니트로사민 변경평가, 결론보다 근거 이력을 남기세요</title>
     <link>https://diforum.org/update/261228-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Fri, 18 Dec 2026 01:11:49 +0900</pubDate>
     <category>사례 노트</category>
     <description>12/9 FDA 경고장: 건조된 배지를 '발육 없음'으로 기록해 출하, 시험 기록은 보존기간 전에 사라졌습니다</description>
-  </item>
-  <item>
-    <title>데이터 품질(Data Quality) — 완전성과 헷갈리는 지점</title>
-    <link>https://diforum.org/update/261217-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261217-2.html</guid>
-    <pubDate>Thu, 17 Dec 2026 17:10:04 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>데이터 품질은 데이터가 의도한 대로 만들어졌고 쓰려는 목적에 맞는지를 보증하는 개념이다.</description>
   </item>
 </channel>
 </rss>
