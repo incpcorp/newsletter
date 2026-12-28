@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 28 Dec 2026 00:53:14 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 22:27:37 +0900</lastBuildDate>
+  <item>
+    <title>백업본도 지울 수 없어야 합니다 — PI 041-1 #9.9 저장·보존·폐기</title>
+    <link>https://diforum.org/update/261228-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261228-2.html</guid>
+    <pubDate>Mon, 28 Dec 2026 22:27:37 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>휴대용 하드에 받은 백업에서 삭제가 되면 원본 통제는 거기서 끝납니다 — 보존기간 내내 읽히고, 폐기도 절차로</description>
+  </item>
   <item>
     <title>외부업체(Third Party) — 현장에서 헷갈리는 지점</title>
     <link>https://diforum.org/update/261228.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 17 Dec 2026 14:22:02 +0900</pubDate>
     <category>규제 동향</category>
     <description>시험 생략 판단도 자료 기준시점·DLT 기준·재평가 이력이 연결돼야 합니다.</description>
-  </item>
-  <item>
-    <title>데이터 교환(Data Migration and Transfer) — 옮긴 뒤에 남아야 할 것</title>
-    <link>https://diforum.org/update/261216-5.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261216-5.html</guid>
-    <pubDate>Wed, 16 Dec 2026 08:29:34 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>데이터 교환은 이관과 전송을 아우르는 말이며, 옮긴 뒤에도 기록의 의미와 이력이 그대로 남아야 한다.</description>
   </item>
 </channel>
 </rss>
