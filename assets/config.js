@@ -7,10 +7,12 @@ window.DIF_CONFIG = {
 };
 
 /* 방문 통계(2026-11-24 대표 승인): 본 페이지 경로와 들어오기 직전 사이트만 홈페이지(incpcorp.com) 기록 창구로 보낸다.
-   쿠키를 쓰지 않고, IP 주소는 저장하지 않는다. 처리방침 11항. */
+   쿠키를 쓰지 않고, IP 주소는 저장하지 않는다. 처리방침 11항.
+   브라우저에서 「추적 안 함」(DNT, GPC)을 켠 분은 세지 않는다. 처리방침 5항·11항의 「막을 수 있다」를 지키는 줄이므로 지우지 않는다. */
 (function () {
   try {
     if (window.__difVisitSent || !/^(www\.)?diforum\.org$/.test(location.hostname)) return;
+    if (navigator.globalPrivacyControl || navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
     window.__difVisitSent = true;
     var ref = "";
     try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
