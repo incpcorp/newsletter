@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 29 Dec 2026 22:29:49 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 22:30:14 +0900</lastBuildDate>
+  <item>
+    <title>밸리데이션 종합계획서(VMP) — 현장에서 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261229-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261229-3.html</guid>
+    <pubDate>Tue, 29 Dec 2026 22:30:14 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>밸리데이션 종합계획서는 전체 계획의 틀이다. 개별 계획서와 연결되지 않으면 컴퓨터화 시스템이 빠진다.</description>
+  </item>
   <item>
     <title>PMDA GMP 조사결과, 공개 범위와 빈칸까지 보존하세요</title>
     <link>https://diforum.org/update/261229-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Fri, 18 Dec 2026 08:34:39 +0900</pubDate>
     <category>규제 동향</category>
     <description>표준품 교체 때 기존 연구·추가 안정성자료·단위 연속성을 함께 입증해야 합니다.</description>
-  </item>
-  <item>
-    <title>MHRA 포장 혼입 방지 기대사항 — 대조는 수율이 아니라 탐지 기록입니다</title>
-    <link>https://diforum.org/update/261218-4.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261218-4.html</guid>
-    <pubDate>Fri, 18 Dec 2026 08:34:04 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>영국 MHRA가 11월 26일 게시한 포장 작업 혼입 방지 기대사항. 인쇄 자재 버전 관리·라인 클리어런스·대조의 목적을 데이터 완전성으로 읽습니다.</description>
   </item>
 </channel>
 </rss>
