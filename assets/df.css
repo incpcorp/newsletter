@@ -1,4 +1,4 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 9b41c08936 */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 52c36099cf */
 /* DI Forum(diforum.org) 공통 모양. 이 파일이 원본이고, build.py가 assets/df.css와 assets/site.css, 뉴스레터 호 안에 넣는 모양을 여기서 만든다.
    저장소의 assets/*.css를 직접 고치지 않는다(다음 빌드 때 덮어써진다). 색과 짜임은 아이앤씨피 홈페이지와 맞춘다.
    폭과 비율은 공개된 아이앤씨피 홈페이지의 첫 화면에 맞춘다(2026-12-28 대표 지시). 맨 위 메뉴와 배경은 화면 끝까지, 본문은 양옆 여백(--gut)으로 정한다. 본문은 1440px에서 멈추고, 폭 2200px·높이 1150px부터는 노트북 화면을 같은 비율로 키운다(이 파일 끝). 981px부터의 짜임은 「넓은 화면」에 모아 둔다 */
@@ -863,6 +863,7 @@ html:not(.js) .sbtn,html:not(.js) .mbtn,html:not(.js) button.more,html:not(.js) 
 @media screen and (min-width:981px) and (max-width:1099px){.hd .sbtn kbd{display:none}}
 @media screen and (min-width:981px) and (max-width:1049px){.hd .sbtn .lbl{display:none}.nav a,.nav a[aria-current=page]{padding:0 8px}}
 @media screen and (min-width:981px) and (max-width:1439px){.kh .docmeta div:first-child:nth-last-child(4),.kh .docmeta div:first-child:nth-last-child(4)~div{flex-basis:45%}}
+@media screen and (min-width:641px) and (max-width:980px){.kn-hd:not(.end) .docmeta{overflow:hidden}.kn-hd:not(.end) .docmeta div{flex:1 1 auto;margin:0 -1px -1px 0;border-bottom:1px solid var(--line)}}
 @media screen and (min-width:1180px){
  .top{right:min(calc((var(--gut) - 52px)/2),44px)}
  .fo>.wrap{margin:0 calc(var(--gut) - var(--side));grid-template-columns:minmax(0,54fr) minmax(0,46fr)}
