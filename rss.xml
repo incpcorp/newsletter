@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 28 Dec 2026 22:31:29 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 22:13:10 +0900</lastBuildDate>
+  <item>
+    <title>오늘부터 PUPSIT·동결건조 기준 시행 — 통과 여부보다 기록을 보세요</title>
+    <link>https://diforum.org/update/261229.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261229.html</guid>
+    <pubDate>Tue, 29 Dec 2026 22:13:10 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>식약처 [별표 1] 무균의약품 제조 #8.10·#8.13이 12월 29일부터 무균 원료·PUPSIT·동결건조에 적용됩니다. 시험은 값이 남아야 증거가 됩니다.</description>
+  </item>
   <item>
     <title>IT 기반 시설(IT Infrastructure) — 앱 밖의 기반을 놓치는 지점</title>
     <link>https://diforum.org/update/261228-5.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Fri, 18 Dec 2026 01:13:23 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>타임 스탬프는 데이터가 그 시점에 존재했음을 보이는 시간 표시로, 자동 수집과 표준시계 동기화가 핵심이다.</description>
-  </item>
-  <item>
-    <title>FDA 안정성 초안, 운송 적격성평가 기록을 남기세요</title>
-    <link>https://diforum.org/update/261218-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261218-2.html</guid>
-    <pubDate>Fri, 18 Dec 2026 01:12:55 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>제출 대상이 아니어도 운송 적격성평가 기록은 보존하고 실사 때 제시해야 합니다.</description>
   </item>
 </channel>
 </rss>
