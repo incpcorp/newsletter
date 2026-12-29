@@ -1,4 +1,4 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 21a57f6f34 */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 5b384b819a */
 /* DI Forum(diforum.org) 공통 모양. 이 파일이 원본이고, build.py가 assets/df.css와 assets/site.css, 뉴스레터 호 안에 넣는 모양을 여기서 만든다.
    저장소의 assets/*.css를 직접 고치지 않는다(다음 빌드 때 덮어써진다). 색과 짜임은 아이앤씨피 홈페이지와 맞춘다.
    폭과 비율은 공개된 아이앤씨피 홈페이지의 첫 화면에 맞춘다(2026-12-28 대표 지시). 맨 위 메뉴와 배경은 화면 끝까지, 본문은 양옆 여백(--gut)으로 정한다. 본문은 1440px에서 멈추고, 폭 2200px·높이 1150px부터는 노트북 화면을 같은 비율로 키운다(이 파일 끝). 981px부터의 짜임은 「넓은 화면」에 모아 둔다 */
@@ -379,6 +379,14 @@ ol.vl .t::before{content:counter(v) ". ";color:var(--teal);font-weight:700}
 .ink .err{color:#FFC9C2}
 .msg{margin-top:14px;font-size:15px;min-height:1.6em}
 .hp{position:absolute;left:-9999px}
+/* 정책서 요약본 고르기: 이름 한 줄에 한국어와 영문 */
+.f .pk{margin:0 0 26px}.pk legend span{font-weight:400;font-size:14.5px;color:var(--on2)}
+.pk ul{border-top:1px solid rgba(255,255,255,.24)}
+.pk li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;column-gap:26px;align-items:center;border-bottom:1px solid rgba(255,255,255,.24)}
+.pk label{display:flex;align-items:center;gap:10px;min-height:48px;cursor:pointer;white-space:nowrap}
+.pk input{width:24px;height:24px}.ink .f input[type=checkbox]{accent-color:var(--c3)}
+.pk p{margin-top:10px;font-size:14.5px;line-height:1.7;color:var(--on2)}
+@media (max-width:480px){.pk li{grid-template-columns:auto minmax(0,1fr);padding:10px 0 2px}.pk li>span{grid-column:1/-1;font-weight:600}}
 .dll{margin-top:16px}
 .dll a{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .dll .ti{font-weight:600}
@@ -977,6 +985,12 @@ body .mod p{margin-top:4px;font-size:15px;color:var(--tx2)}
 body .note{margin-top:14px;border:1px solid var(--line2);border-radius:4px;background:var(--paper);padding:14px 18px;font-size:15px;line-height:1.75;color:var(--tx2)}
 body .note a{color:var(--teal-d);font-weight:600}
 body .note:empty{display:none}
+/* 확인 창: 고르신 요약본의 목록과 단추 */
+body .cf-l{margin-top:22px;max-width:46em;border-top:1px solid var(--line2)}
+body .cf-l li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 20px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line2)}
+body .cf-l b{font-size:17px;line-height:1.6}body .cf-l li>span{grid-column:1;font-size:14.5px;color:var(--tx2)}body .cf-l .btn{grid-column:2;grid-row:1/3}
+body .cf-a{margin-top:24px}body .cf-a #cf-home{margin-top:0}body .cf-s:not(:empty){margin-top:16px;color:var(--tx2)}
+body .cf-l .btn:disabled,body .btn[aria-disabled=true]{opacity:.5;cursor:default}
 body .blk>p:not([class]){margin-top:10px;font-size:14.5px;color:var(--tx2)}
 body .card>b{display:block;font-size:17.5px;line-height:1.5}
 body .card>p{margin-top:4px;color:var(--tx2)}

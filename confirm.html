@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 45142a43c8 -->
+<!-- 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 dc5b7639af -->
 <html lang="ko" data-root="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>구독 확인 | DI Forum</title>
-<meta name="description" content="DI Forum 뉴스레터 구독 확인 · 수신거부 처리">
+<title>신청 확인 | DI Forum</title>
+<meta name="description" content="DI Forum 뉴스레터 구독 확인, 정책서 요약본 받기, 수신거부 처리">
 <meta name="robots" content="noindex">
-<meta property="og:type" content="website"><meta property="og:site_name" content="DI Forum"><meta property="og:title" content="구독 확인 | DI Forum"><meta property="og:description" content="DI Forum 뉴스레터 구독 확인 · 수신거부 처리"><meta property="og:url" content="https://diforum.org/confirm.html"><meta property="og:image" content="https://diforum.org/icon-512.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="DI Forum"><meta property="og:title" content="신청 확인 | DI Forum"><meta property="og:description" content="DI Forum 뉴스레터 구독 확인, 정책서 요약본 받기, 수신거부 처리"><meta property="og:url" content="https://diforum.org/confirm.html"><meta property="og:image" content="https://diforum.org/icon-512.png">
 <meta name="theme-color" content="#0B1733">
 <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="favicon.ico?v=2" sizes="48x48"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <script>document.documentElement.classList.add('js')</script>
 <script>{const l=document.createElement("link");l.rel="stylesheet";l.crossOrigin="anonymous";l.href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css";document.head.appendChild(l)}</script><noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin></noscript>
 <script>if(location.hash)document.documentElement.style.scrollBehavior="auto"</script>
-<link rel="stylesheet" href="assets/site.css?v=58c3eace">
+<link rel="stylesheet" href="assets/site.css?v=fb812aaa">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -43,26 +43,65 @@
  <div class="hd-r">
   <button class="sbtn" id="sopen" type="button" aria-haspopup="dialog" aria-label="검색 열기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lbl">검색</span><kbd aria-hidden="true">/</kbd></button>
   <div class="lang" role="group" aria-label="언어"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.7 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.7-3.9-9.2s1.3-6.6 3.9-9.2z"/></svg><a href="#main" aria-current="true">한국어</a><a href="en/" lang="en" hreflang="en">English</a></div>
-  <a class="btn pri" href="./#subscribe">뉴스레터 구독</a>
+  <a class="btn pri" href="./#subscribe">요약본 신청</a>
  </div>
 </div></header>
 <main id="main" tabindex="-1">
-<div class="phero"><div class="wrap"><p class="crumb"><a href="./">DI Forum</a> / 구독 확인</p><span class="kick">DI FORUM · NEWSLETTER</span>
+<div class="phero"><div class="wrap"><p class="crumb"><a href="./">DI Forum</a> / 신청 확인</p><span class="kick">DI FORUM · NEWSLETTER</span>
 <div aria-live="polite" aria-atomic="true"><h1 id="cf-title">처리 중입니다…</h1><p class="lead" id="cf-msg">잠시만 기다려 주세요.</p></div>
-<p><a class="btn b1" href="./" id="cf-home" style="display:none">DI Forum 첫 화면으로 →</a></p></div></div>
+<ul class="cf-l" id="cf-docs" aria-label="고르신 정책서 요약본" hidden></ul>
+<p class="cf-s" id="cf-say" role="status"></p>
+<p class="cf-a"><button class="btn b1" type="button" id="cf-send" hidden>고른 요약본 메일로 받기</button><a class="btn b1" href="./" id="cf-home" style="display:none">DI Forum 첫 화면으로 →</a></p>
+<noscript><p class="lead">이 화면은 자바스크립트를 켜야 쓸 수 있습니다. 켜기 어려우시면 incp@diforum.org로 알려 주세요.</p></noscript></div></div>
 <div class="wrap pbody"><section class="blk"><p class="note" id="cf-help" style="display:none">문제가 계속되면 <a href="mailto:incp@diforum.org">incp@diforum.org</a> 로 알려 주세요. 바로 처리해 드립니다.</p></section></div></main>
 <script>(function(){
-var q=new URLSearchParams(location.search),a=q.get('a')||'',t=q.get('t')||'';
-var T=document.getElementById('cf-title'),M=document.getElementById('cf-msg'),H=document.getElementById('cf-home'),P=document.getElementById('cf-help');
-function show(title,msg,ok){T.textContent=title;M.textContent=msg;H.style.display='inline-block';if(!ok)P.style.display='block';document.title=title+' | DI Forum';}
+var q=new URLSearchParams(location.search),a=q.get('a')||'',t=q.get('t')||'',ep='';
+function $(id){return document.getElementById('cf-'+id);}
+var T=$('title'),M=$('msg'),H=$('home'),P=$('help'),L=$('docs'),B=$('send'),S=$('say');
+function show(title,msg,ok){T.textContent=title;M.textContent=msg;H.style.display='inline-flex';if(!ok)P.style.display='block';document.title=title+' | DI Forum';}
+function post(d){return fetch(ep,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)}).then(function(r){return r.json();});}
+/* 다시 신청하는 링크: 전에 고른 것을 골라 둔 신청란으로 */
+function again(p){H.textContent='요약본 다시 신청하기';H.className='btn b1';H.href='index.html'+(/^[1-9]-(ko|en)(,[1-9]-(ko|en))*$/.test(p||'')?'?pick='+p:'')+'#subscribe';}
+function row(name,meta){var li=document.createElement('li'),b=document.createElement('b');b.textContent=name;li.appendChild(b);if(meta!==undefined){var m=document.createElement('span');m.textContent=meta;li.appendChild(m);}L.appendChild(li);return li;}
+/* 요약본: ready 확인됨(단추를 눌러야 보낸다) · sent 보냄 · queued 곧 보냄 · over 기한 지남 · open 내려받기 */
+function docs(j){
+ var s=j.state;show(j.title||'처리되었습니다',j.message||'',j.ok!==false);
+ L.textContent='';L.hidden=!(j.docs&&j.docs.length);B.hidden=s!=='ready';
+ if(s==='ready')H.style.display='none';
+ H.className=s==='open'?'btn ln':'btn b1';
+ if(s==='over'||s==='none')again(j.pick);
+ function spent(){if(s==='open'&&j.docs.every(function(d){return !d.left;}))again(j.docs.map(function(d){return d.k;}).join(','));}
+ spent();
+ (j.docs||[]).forEach(function(d){
+  if(typeof d==='string'){row(d);return;}
+  var name=d.name+' ('+d.lang+')',kb='PDF '+Math.round(d.size/1024)+'KB, ',li=row(name,kb+d.left+'번 남음'),b=document.createElement('button'),x=document.createElement('span');
+  b.type='button';b.className='btn b1';b.textContent='내려받기';x.className='sr';x.textContent=': '+name;b.appendChild(x);b.disabled=!d.left;li.appendChild(b);
+  b.addEventListener('click',function(){
+   if(b.getAttribute('aria-disabled'))return;b.setAttribute('aria-disabled','true');S.textContent=name+' 파일을 준비하고 있습니다. 몇 초 걸립니다.';
+   post({act:'file',t:t,k:d.k}).then(function(f){
+    if(f.state==='over'||f.state==='none'){S.textContent='';docs(f);H.focus();return;}
+    if(typeof f.left==='number'){d.left=f.left;li.children[1].textContent=kb+f.left+'번 남음';if(!f.left)b.disabled=true;spent();}
+    if(!f.ok||!f.data){S.textContent=f.message||'파일을 받지 못했습니다. 잠시 후 다시 눌러 주세요.';return;}
+    var s=atob(f.data),n=s.length,u=new Uint8Array(n);while(n--)u[n]=s.charCodeAt(n);
+    var url=URL.createObjectURL(new Blob([u],{type:'application/pdf'})),k=document.createElement('a');k.href=url;k.download=f.name;k.textContent='여기를 눌러 주세요';
+    S.textContent=name+' 내려받기를 시작했습니다. 파일이 보이지 않으면 ';S.appendChild(k);S.appendChild(document.createTextNode('. 그래도 안 되면 크롬이나 사파리에서 메일의 링크를 열어 주세요.'));k.click();if(!f.left)k.focus();
+   }).catch(function(){S.textContent='파일을 받지 못했습니다. 잠시 후 다시 눌러 주세요.';}).then(function(){b.removeAttribute('aria-disabled');});
+  });
+ });
+}
+B.addEventListener('click',function(){
+ if(B.getAttribute('aria-disabled'))return;B.setAttribute('aria-disabled','true');S.textContent='메일을 보내고 있습니다. 몇 초 걸립니다.';
+ post({act:'send',t:t}).then(function(j){S.textContent='';if(j.state){docs(j);H.focus();}else S.textContent=j.message||'보내지 못했습니다. 잠시 후 다시 눌러 주세요.';})
+  .catch(function(){S.textContent='결과를 확인하지 못했습니다. 메일함을 먼저 보시고, 메일이 없으면 다시 눌러 주세요.';}).then(function(){B.removeAttribute('aria-disabled');});
+});
 function go(){
- var ep=(window.DIF_CONFIG||{}).endpoint;
+ ep=(window.DIF_CONFIG||{}).endpoint;
  if(!ep){return show('잠시 후 다시 시도해 주세요','구독 시스템에 연결하지 못했습니다.',false);}
  if(t==='TEST'){return show('테스트 메일의 링크입니다','실제 발송 메일에서는 이 링크로 수신거부가 처리됩니다.',true);}
- if(!/^[0-9a-f]{32}$/.test(t)||(a!=='confirm'&&a!=='unsub')){return show('링크가 올바르지 않습니다','메일에 있는 링크를 다시 눌러 주세요.',false);}
+ if(!/^[0-9a-f]{32}$/.test(t)||!/^(confirm|unsub|docs|get)$/.test(a)){return show('링크가 올바르지 않습니다','메일에 있는 링크를 다시 눌러 주세요.',false);}
  fetch(ep+'?a='+encodeURIComponent(a)+'&t='+encodeURIComponent(t)+'&f=json').then(function(r){return r.json();})
-  .then(function(j){show(j.title||'처리되었습니다',j.message||'',j.ok!==false);})
-  .catch(function(){show('처리 결과를 확인하지 못했습니다','잠시 후 메일의 버튼을 다시 눌러 주세요.',false);});
+  .then(function(j){if(j.state)docs(j);else show(j.title||'처리되었습니다',j.message||'',j.ok!==false);})
+  .catch(function(){show('처리 결과를 확인하지 못했습니다','잠시 후 메일의 단추를 다시 눌러 주세요.',false);});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();</script>
@@ -82,7 +121,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <li><a class="ext" href="https://www.incpcorp.com/contact" target="_blank" rel="noopener">컨설팅 문의</a></li></ul></div>
 </div></footer>
 <script src="assets/config.js"></script>
-<script src="assets/subscribe.js?v=f4a58ff5"></script>
-<script src="assets/df.js?v=b3570788"></script>
+<script src="assets/subscribe.js?v=4f6d35bf"></script>
+<script src="assets/df.js?v=83d2bd37"></script>
 </body>
 </html>
