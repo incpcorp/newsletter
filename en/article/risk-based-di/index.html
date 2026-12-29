@@ -176,7 +176,7 @@ dialog.sd::backdrop{background:rgba(21,17,42,.6)}
 .refs{margin-top:16px;border-top:2px solid var(--tx)}
 .refs a{color:var(--teal-d);font-weight:600}
 @media (max-width:980px){.nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:8px 20px 14px;margin:0}
-.nav.open{display:flex}
+.nav.open{display:flex;max-height:calc(100vh - var(--hh) - 40px);overflow-y:auto;overscroll-behavior:contain;scroll-padding:8px}@supports (height:100dvh){.nav.open{max-height:calc(100dvh - var(--hh) - 40px)}}
 .nav a{padding:12px 6px;border-bottom:1px solid var(--line)}
 .mbtn{display:block}
 .sbtn kbd,.sbtn .lbl{display:none}
