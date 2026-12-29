@@ -1,4 +1,4 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 c6f42700bc */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 9f2c22e84f */
 /* DI Forum 구독 양식과, 관리 시스템(구글 Apps Script)이 만드는 DI 동향 화면의 새 머리글·바닥글.
    원본은 _site-tools/v2/src/subscribe.js다. 저장소에서 직접 고치지 않는다(다음 빌드 때 덮어써진다).
    틀린 칸 바로 아래에 까닭을 적고 그 칸으로 옮겨 간다. 정책서 요약본을 고르는 칸(name=docs)이 있는 양식은 고른 것도 함께 보낸다. */
@@ -7,8 +7,10 @@
   D.querySelectorAll('form.dif-sub').forEach(function (f, n) {
     var msg = f.querySelector('.msg'), em = f.email, c1 = f.c1, c2 = f.c2, p = 'dfs' + n;
     /* 요약본: 주소의 ?pick=3-ko,4-en 이면 미리 골라 둔다(자료실과 기한이 지난 링크에서 온다) */
-    var docs = [].slice.call(f.querySelectorAll('input[name=docs]')), want = ((/[?&]pick=([^&#]*)/.exec(location.search) || [])[1] || '').split(/,|%2C/i);
-    docs.forEach(function (c) { if (want.indexOf(c.value) >= 0) c.checked = true; });
+    var docs = [].slice.call(f.querySelectorAll('input[name=docs]')), want = ((/[?&]pick=([^&#]*)/.exec(location.search) || [])[1] || '').split(/%23/)[0].split(/,|%2C/i), hit = false;
+    docs.forEach(function (c) { if (want.indexOf(c.value) >= 0) c.checked = hit = true; });
+    /* 메일 서비스를 거치며 주소 끝의 #subscribe가 떨어지거나 뒤에 글자가 붙어도, 미리 고른 것이 있으면 신청란으로 간다 */
+    if (hit && /^(#subscribe[^\w-].*)?$/.test(location.hash)) { D.documentElement.style.scrollBehavior = 'auto'; location.replace('#subscribe'); }
     function say(t, err) { msg.textContent = t; msg.className = 'msg' + (err ? ' err' : ''); }
     /* 칸마다 오류 글을 둘 자리. 화면에 이미 있으면 그것을 쓴다 */
     function slot(el, id, after) {
