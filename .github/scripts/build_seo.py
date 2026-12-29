@@ -34,7 +34,7 @@ INCLUDE = [
     r'forum/[^/]+\.html',
     r'library/(?:[^/]+/)?index\.html',
     r'en/index\.html',                   # 영문 소개(2026-11-27)
-    r'article/[^/]+/index\.html',         # Article(외부 전문가 글, 2026-12-30)
+    r'(?:en/)?article/[^/]+/index\.html',         # Article(외부 전문가 글, 2026-12-30)
     r'know/(?:[^/]+/)?index\.html',      # 지식 글(2026-12-27)
     r'video/index\.html',                # 영상 모음(2026-12-27)
 ]

@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>If a system is critical, do we have to review every audit trail every time? | DI Forum Article</title>
+<meta name="description" content="An introduction to Mark Vogels&#x27; article on risk-based data integrity, published with the author&#x27;s permission, with I&amp;CP&#x27;s view and five questions to check on site.">
+<link rel="canonical" href="https://diforum.org/en/article/risk-based-di/">
+<link rel="alternate" hreflang="ko" href="https://diforum.org/article/risk-based-di/"><link rel="alternate" hreflang="en" href="https://diforum.org/en/article/risk-based-di/"><link rel="alternate" hreflang="x-default" href="https://diforum.org/article/risk-based-di/"><meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:type" content="article"><meta property="og:site_name" content="DI Forum"><meta property="og:title" content="If a system is critical, do we have to review every audit trail every time? | DI Forum Article"><meta property="og:description" content="An introduction to Mark Vogels&#x27; article on risk-based data integrity, published with the author&#x27;s permission, with I&amp;CP&#x27;s view and five questions to check on site."><meta property="og:url" content="https://diforum.org/en/article/risk-based-di/"><meta property="og:image" content="https://diforum.org/icon-512.png">
+<meta name="theme-color" content="#0B1733">
+<link rel="icon" href="../../../favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="../../../favicon.ico?v=2" sizes="48x48"><link rel="apple-touch-icon" href="../../../apple-touch-icon.png?v=2">
+<script>document.documentElement.classList.add('js')</script>
+<script>{const l=document.createElement("link");l.rel="stylesheet";l.crossOrigin="anonymous";l.href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css";document.head.appendChild(l)}</script><noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin></noscript>
+<script>if(location.hash)document.documentElement.style.scrollBehavior="auto"</script>
+<link rel="stylesheet" href="../../../assets/df.css?v=37e91573">
+<style>
+@media (max-width:640px){
+ .in-ko{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media (min-width:981px) and (max-width:1409px){html[lang=en] .hd .sbtn kbd{display:none}html[lang=en] .hd .nav a{padding-left:10px;padding-right:10px}}
+@media (min-width:981px) and (max-width:1309px){html[lang=en] .hd .sbtn .lbl{display:none}html[lang=en] .hd .nav a{padding-left:8px;padding-right:8px}html[lang=en] .hd :is(.sbtn,.lang){padding:0 12px}html[lang=en] .hd .btn.pri{padding:0 18px}}
+@media (min-width:981px) and (max-width:1139px){html[lang=en] :is(.hd .lang,.fam .f-sub){display:none}html[lang=en] .fam .lang{display:flex;margin-right:-14px}}
+html[lang=en] .hero .h1s{max-width:22em;text-wrap:balance}
+@media (min-width:981px){html[lang=en] .latest{margin-top:16px;padding-top:14px;padding-bottom:12px}html[lang=en] .latest :is(.mt,.go){margin-top:8px}html[lang=en] .latest .tt.lg{font-size:clamp(18px,1.42vw,21px)}}
+@media (min-width:981px) and (max-height:700px){html[lang=en] .latest{padding-top:12px;padding-bottom:9px}html[lang=en] .latest .tt{line-height:1.27}html[lang=en] .latest :is(.mt,.go){margin-top:6px}}
+.v-n{margin-top:6px;color:var(--on2)}
+.v-h+.vlist{margin-top:14px}
+@media screen and (min-width:981px){.v-h{margin-top:34px}}
+.evs details{border-bottom:1px solid var(--line);scroll-margin-top:calc(var(--hh) + var(--ib) + 8px)}
+.evs summary{display:grid;grid-template-columns:108px minmax(0,1fr) 20px;gap:4px 12px;padding:14px 0;cursor:pointer;list-style:none;align-items:baseline}
+.evs summary::-webkit-details-marker{display:none}
+.evs summary::after{content:"+";content:"+"/"";font-size:22px;line-height:1;color:var(--teal-d);text-align:center}
+.evs [open]>summary::after{content:"−";content:"−"/""}
+.evs summary:hover .ti{text-decoration:underline;text-underline-offset:4px}
+.evs .no{white-space:nowrap}
+.evs details>div{padding:0 0 18px;font-size:15.5px;line-height:1.7;color:var(--tx2)}
+.evs details b{color:var(--tx)}
+.evs details p+p{margin-top:8px}
+.evs details a{display:inline-block;padding:0;border:0;text-decoration:underline}
+@media (max-width:640px){.evs summary{grid-template-columns:minmax(0,1fr) 20px}.evs .no{grid-column:1/-1}}
+.abt .lede+.lede{margin-top:14px}
+#publish{scroll-margin-top:calc(var(--hh) + var(--ib) + 20px)}
+#publish h3{font-size:20px;line-height:1.4}
+@media (max-width:980px){#publish{margin-top:34px}}
+.sub-r .acts{margin-top:8px}
+</style>
+<style>
+:root{/* 이어지는 세 색: a 보라, b 남색, c 청록. 숫자가 작을수록 밝다 */
+--a9:#17122F;--a7:#30265C;--a5:#6B5E93;--a3:#B9ACEF;--b9:#0B1733;--b8:#11254C;--b5:#3D5A8C;--b3:#8AB6F3;--c9:#06212B;--c7:#0F4A57;--c5:#14767E;--c3:#57D2C7;
+--flow:linear-gradient(115deg,var(--a7),var(--b8) 48%,var(--c7));--fline:linear-gradient(90deg,var(--a5),var(--b5) 50%,var(--c5));--flite:linear-gradient(90deg,var(--a3),var(--b3) 50%,var(--c3));
+--ink9:#0E1633;--ink8:#13244B;--ink7:#183463;--brand:#4B5C90;--brand-d:#1D3566;--teal:#3BBBBC;--teal-d:#127476;--std:#1D3566;--std-l:#E6EDFB;
+--paper:#F4F6FA;--line:#D9DEE8;--line2:#BFC7D8;--tx:#141A2E;--tx2:#48516A;--tx3:#636C86;--on:#F0F3FB;--on2:#CBD3E7;--on3:#B3BDD8;
+--df:2;--sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--focus:var(--teal-d);
+/* gut 본문의 양옆 여백, edge 머리글의 양옆 여백, side 포럼 사진이 본문 밖으로 나가는 폭(바닥글의 글은 거기서 edge만큼 안쪽), hh 위에 붙는 머리글의 높이, ib 차례 줄의 높이, sg 두 칸 사이, vh 화면 높이. 아이앤씨피 홈페이지와 같은 식이다 */
+--gut:28px;--edge:28px;--side:var(--gut);--hh:71px;--ib:45px;--sg:64px;--vh0:100vh;--vh:var(--vh0)}
+@property --vh0{syntax:"<length>";inherits:true;initial-value:0px}
+@media (max-width:640px){:root{--gut:20px;--edge:20px;--hh:63px}
+}
+@media (min-width:981px){:root{--gut:36px;--edge:32px;--hh:83px}
+}
+@media (min-width:1180px){:root{--gut:max(56px + (100vw - 1180px)*.135,(100vw - 1440px)/2);--side:min(var(--gut),125px);--edge:clamp(32px,2.7vw,52px)}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:17px;line-height:1.75;color:var(--tx);background:#fff;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+img{height:auto}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
+.ink{--teal:var(--c3);--focus:var(--c3)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tw,.fam .wrap,.sres,#ssug{position:relative}
+.skip{position:absolute;left:12px;top:-80px;background:var(--ink8);color:#fff;padding:10px 16px;z-index:100;border-radius:4px}
+.skip:focus{top:12px}
+.wrap{padding:0 var(--gut)}
+.fam .wrap,.hd .wrap{padding-left:var(--edge);padding-right:var(--edge)}
+.ext::after{content:"\2060\2197";font-size:.8em;margin-left:.25em}
+.fam{background:linear-gradient(90deg,var(--a9),var(--b9) 50%,var(--c9));color:var(--on2);font-size:13.5px}
+.fam .wrap{display:flex;justify-content:space-between;align-items:center;min-height:38px}
+.fam ul{display:flex}
+.fam a{display:block;padding:8px 14px;text-decoration:none}
+.fam a[aria-current]{color:#fff;box-shadow:inset 0 -2px var(--teal)}
+.fam a:hover{color:#fff}
+.fam .f-sub,.hd-r .lang{display:none}
+@media (max-width:359px){.fam .lang .me{display:none}
+}
+.hd{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.hd::before{content:"";display:block;height:3px;background:var(--fline)}
+.hd .wrap{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo img{height:38px;width:auto}
+.nav{display:flex;gap:2px;margin-left:6px}
+.nav a{display:block;padding:10px 12px;font-size:16px;font-weight:700;text-decoration:none;border-radius:4px}
+.nav a:hover{background:var(--paper)}
+.hd-r{margin-left:auto;display:flex;align-items:center;gap:10px}
+.sbtn{display:flex;align-items:center;gap:8px;padding:0 12px;border:1px solid var(--line2);border-radius:4px;color:var(--tx2);font-size:15px;min-height:44px}
+.sbtn:hover{border-color:var(--tx2)}
+.sbtn kbd{font:inherit;font-size:13px;border:1px solid var(--line2);border-radius:3px;padding:0 6px;color:var(--tx3)}
+.mbtn{display:none;min-height:44px;padding:0 12px;border:1px solid var(--line2);border-radius:4px;font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:4px;font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid transparent}
+.btn.pri{background:linear-gradient(100deg,#453C7A,#1F3F74 50%,#12606C);color:#fff}
+.btn.pri:hover{background:#13244B}
+.btn.tl{background:var(--teal);color:var(--ink9)}
+.btn.tl:hover{background:#fff}
+.btn.ln{border-color:var(--line2);color:var(--tx)}
+.btn.ln:hover{border-color:var(--tx)}
+.acts{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+.h2{font-weight:800;font-size:clamp(26px,2.9vw,38px);line-height:1.32;letter-spacing:-.025em}
+.lede{margin-top:16px;max-width:40em;color:var(--tx2)}
+.ink .lede{color:var(--on2)}
+.cap{margin-top:14px;font-size:14px;color:var(--tx3)}
+.ink .cap{color:var(--on3)}
+.tl{color:var(--teal-d);font-weight:600;text-underline-offset:4px}
+.ink .tl{color:var(--teal)}
+.ft{background:linear-gradient(115deg,var(--a9),var(--b9) 48%,var(--c9));color:var(--on2);font-size:14.5px;padding:44px 0 56px}
+.ft .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:36px;align-items:start}
+.badge{background:#fff;border-radius:8px;padding:8px 14px;display:inline-block;justify-self:start}
+.badge img{height:34px;width:auto}
+.ft a{text-decoration:none}
+.ft a:hover{color:#fff;text-decoration:underline}
+.ft ul{display:grid;gap:4px}
+.top{position:fixed;right:20px;bottom:20px;z-index:45;background:var(--ink8);color:#fff;border-radius:4px;padding:0 14px;min-height:44px;font-size:14.5px;font-weight:600;display:none}
+.top.on{display:block}
+dialog.sd{border:0;padding:0;width:min(720px,calc(100vw - 24px));margin:9vh auto 0;border-radius:8px;background:#fff;color:var(--tx);overflow:hidden}
+dialog.sd::backdrop{background:rgba(21,17,42,.6)}
+.sd form{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line)}
+.sd form:focus-within{box-shadow:inset 0 -2px var(--brand-d)}
+.sd input{flex:1;min-width:0;font:inherit;font-size:19px;border:0;outline:0;padding:8px 0;background:transparent;color:var(--tx)}
+.sd .x{font-size:14px;color:var(--tx2);border:1px solid var(--line2);border-radius:4px;padding:0 12px;min-height:38px}
+.snote{padding:10px 18px;font-size:14.5px;background:#EDF2FC;color:#24344F}
+.sres{max-height:54vh;overflow:auto;padding:4px 0 10px}
+.sd h3{font-size:13px;color:var(--tx3);padding:12px 18px 4px;font-weight:600}
+.sres a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:9px 18px;text-decoration:none}
+.sres a[aria-selected=true],.sres a:hover{background:var(--paper);box-shadow:inset 3px 0 var(--brand)}
+.sres .rt{font-weight:600}
+.sres .rd{padding:0;grid-column:1;font-size:14.5px;color:var(--tx2)}
+.sres .rs{grid-row:1/3;grid-column:2;align-self:center;font-size:13px;color:var(--teal-d);font-weight:600;white-space:nowrap}
+#ssug{max-height:54vh;overflow:auto;padding:4px 0 6px}
+.sq{display:flex;flex-wrap:wrap;gap:8px;padding:6px 18px 12px}
+.sq button{border:1px solid var(--line2);border-radius:4px;padding:2px 12px;font-size:14.5px;min-height:34px}
+.sq button:hover{border-color:var(--tx)}
+.shint{padding:9px 18px;border-top:1px solid var(--line);font-size:13px;color:var(--tx3);display:flex;gap:18px;flex-wrap:wrap}
+.kn-hd{background:linear-gradient(100deg,#F5F3FB,#F2F6FC 50%,#ECF6F6);border-bottom:1px solid var(--line);padding-top:36px}
+.crumb{font-size:14.5px;color:var(--tx2)}
+.crumb a{text-underline-offset:3px}
+.kn-hd h1{font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1.25;margin-top:12px;letter-spacing:-.03em}
+.docmeta{margin-top:24px;display:flex;flex-wrap:wrap;border:1px solid var(--line2);border-radius:4px;background:#fff;font-size:14.5px;width:fit-content;max-width:100%}
+.docmeta div{padding:9px 18px;border-right:1px solid var(--line)}
+.docmeta div:last-child{border-right:0}
+.docmeta dt{color:var(--tx3);font-size:12.5px}
+.docmeta dd{font-weight:600}
+.kbody{display:grid;grid-template-columns:220px minmax(0,1fr);gap:60px;padding-top:48px;padding-bottom:96px}
+.toc{position:sticky;top:92px;align-self:start;font-size:15px;max-height:calc(100vh - 110px);overflow:auto}
+.toc .h{font-size:13px;color:var(--tx3);font-weight:600;padding:0 0 8px 14px}
+.toc ol{border-left:1px solid var(--line2)}
+.toc a{display:block;padding:6px 14px;color:var(--tx2);text-decoration:none;margin-left:-1px;border-left:2px solid transparent;line-height:1.5}
+.toc a:hover{color:var(--tx)}
+.toc a[aria-current=true]{color:var(--tx);font-weight:700;border-left-color:var(--brand-d)}
+.art{max-width:45em;min-width:0}
+.art h2{font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.35;margin-top:68px;scroll-margin-top:96px}
+.side h2{scroll-margin-top:96px}
+.art h2:first-child{margin-top:0}
+.art>p,.art>ul{margin-top:14px}
+.art>ul li{padding-left:18px;position:relative;margin-top:6px}
+.art>ul li::before{content:"";position:absolute;left:2px;top:.82em;width:8px;height:2px;background:var(--brand)}
+.rd{padding:16px 22px}
+.rd p{margin-top:6px;font-size:16.5px}
+.tw{overflow-x:auto;margin-top:22px}
+.ctab{border-collapse:collapse;width:100%;min-width:620px;font-size:15px;border-top:2px solid var(--tx)}
+.ctab th,.ctab td{text-align:left;padding:10px 16px 10px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+.ctab thead th{font-size:13.5px;color:var(--tx3);font-weight:600}
+.ctab tbody th{font-weight:700;white-space:nowrap}
+.refs li{font-size:15px;padding:8px 0;border-bottom:1px solid var(--line);line-height:1.6}
+.refs{margin-top:16px;border-top:2px solid var(--tx)}
+.refs a{color:var(--teal-d);font-weight:600}
+@media (max-width:980px){.nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:8px 20px 14px;margin:0}
+.nav.open{display:flex}
+.nav a{padding:12px 6px;border-bottom:1px solid var(--line)}
+.mbtn{display:block}
+.sbtn kbd,.sbtn .lbl{display:none}
+.hd .btn.pri{display:none}
+.kbody{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:28px}
+.toc{position:static;max-height:none;border:1px solid var(--line2);border-radius:4px;padding:12px 6px}
+.ft .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){body{font-size:16.5px}
+.hd .wrap{gap:10px;min-height:60px}
+.logo img{height:32px}
+.docmeta div{border-right:0;border-bottom:1px solid var(--line);width:50%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+html:not(.mv) *,html:not(.mv) *::before,html:not(.mv) *::after{animation:none!important;transition:none!important}
+}
+.art h2:focus{outline:none}
+@media print{.fam,.hd,.top,.toc{display:none!important}
+.kbody{display:block}
+}
+.ink .btn.tl{color:var(--ink9)}
+.ink .btn.tl:hover{color:var(--ink9)}
+.art>ol{margin-top:14px;counter-reset:n}
+.art>ol li{counter-increment:n;padding-left:30px;position:relative;margin-top:8px}
+.art>ol li::before{content:counter(n);position:absolute;left:0;top:.28em;width:20px;height:20px;border-radius:50%;background:var(--brand-d);color:#fff;font-size:12.5px;font-weight:700;line-height:20px;text-align:center}
+.art>p a,.art>ul a,.art>ol a{color:var(--teal-d);font-weight:600;text-underline-offset:4px}
+@media (max-width:640px){.fam{font-size:12.5px}
+.fam .wrap{overflow-x:auto;scrollbar-width:none;gap:6px}
+.fam .wrap::-webkit-scrollbar{display:none}
+.fam a{white-space:nowrap;padding:8px 6px}
+.fam a.ext::after{content:none}
+}
+.swipe{display:none;margin-top:18px;font-size:14px;color:var(--tx3)}
+@media (min-width:641px) and (max-width:940px){.swipe{display:block}
+}
+@media (max-width:389px){.fam{font-size:12px}
+.fam a{padding:8px 4px}
+}
+:root{--card:#12204A;--card2:#172A5C;--kick:#8BE3DA}
+.ext{position:relative}
+[hidden]{display:none!important}
+.swipe+.tw{margin-top:10px}
+[tabindex="-1"]:focus:not(:focus-visible),#main:focus{outline:0}
+#main{scroll-margin-top:calc(var(--hh) + 44px)}
+.ctab caption{caption-side:top;text-align:left;font-size:14px;color:var(--tx3);padding-bottom:10px}
+.dlogo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx)}
+.dlogo svg{width:38px;height:38px;flex:none}
+.dlogo .bg{fill:var(--ink8)}
+.dlogo .dot{fill:var(--teal)}
+.dlogo .wm{font-weight:800;font-size:21px;letter-spacing:-.01em;white-space:nowrap}
+.nav a[aria-current=page]{box-shadow:inset 0 -2px var(--brand-d);border-radius:4px 4px 0 0}
+.m-only{display:none}
+.n{font-variant-numeric:tabular-nums}
+.kick{font-size:14px;letter-spacing:.06em;font-weight:600;color:var(--kick);margin-bottom:16px}
+.kn-hd .kick{color:var(--teal-d);margin:14px 0 0}
+.kn-hd .lede{padding-bottom:4px}
+.kn-hd.end{padding-bottom:36px}
+.cnt{margin-top:14px;font-size:14.5px;color:var(--tx2)}
+.how{margin-top:22px;border:1px solid var(--line2);border-radius:4px;background:var(--paper);padding:14px 18px;font-size:15px;line-height:1.75;color:var(--tx2)}
+.art h3{margin-top:28px;font-size:19px;line-height:1.5}
+.art .tw p{margin:0}
+.ctab small{display:block;font-weight:400;color:var(--tx3);font-size:13px;white-space:normal}
+.cks{margin-top:14px;display:grid;gap:8px}
+.cks button{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;text-align:left;border:1px solid var(--line2);border-radius:4px;padding:12px 14px;min-height:48px;background:#fff;line-height:1.6}
+.cks button::before{content:"";width:20px;height:20px;border:1.5px solid var(--tx3);border-radius:3px;margin-top:3px}
+.cks button[aria-pressed=true]{border-color:var(--brand-d);background:var(--paper)}
+.cks button[aria-pressed=true]::before{background:var(--brand-d);border-color:var(--brand-d);box-shadow:inset 0 0 0 3px #fff}
+.art>ul.refs li{padding-left:0}
+.art>ul.refs li::before{content:none}
+.pn{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;font-size:15px;align-items:start}
+.pn a{text-decoration:none}
+.pn .l{font-size:13px;color:var(--tx3);display:block}
+.pn .t{font-weight:600;display:block}
+.pn a:hover .t{text-decoration:underline;text-underline-offset:4px}
+.side{margin-top:32px}
+.rel{border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.rel-h{background:var(--flow);color:var(--on);padding:18px 24px}
+.rel-h h2{letter-spacing:-.02em;font-size:21px;font-weight:700;color:#fff;margin:0}
+.rel-h p{font-size:14.5px;color:var(--on2);margin-top:2px}
+.rel ul{padding:6px 24px}
+.rel li{border-bottom:1px solid var(--line)}
+.rel li:last-child{border-bottom:0}
+.rel li a{display:flex;justify-content:space-between;gap:16px;padding:13px 0;text-decoration:none;font-weight:600}
+.rel li a span:nth-child(2){color:var(--tx2);font-weight:400;font-size:14.5px;text-align:right}
+.rel li a.ext::after{content:none}
+.rel .acts{margin:0;padding:16px 24px 22px}
+.ft .wrap{grid-template-columns:auto minmax(0,1fr) auto auto}
+.ft h2{font-size:13px;color:var(--on3);font-weight:600;margin-bottom:6px}
+.sres .sgh{font-size:13px;color:var(--tx3);padding:12px 18px 4px;font-weight:600}
+.sgh .n{font-weight:400;margin-left:6px}
+.smore{padding:8px 18px 4px}
+.smore p{font-size:14px;color:var(--tx2)}
+.smore .btn{min-height:40px;font-size:15px}
+.ft li a{display:inline-flex;align-items:center;min-height:24px}
+.skinds{display:flex;flex-wrap:wrap;gap:6px;padding:10px 18px 0}
+.skinds button{border:1px solid var(--line2);border-radius:4px;padding:0 10px;min-height:34px;font-size:14px;color:var(--tx2)}
+.skinds button[aria-pressed=true]{background:var(--brand-d);border-color:var(--brand-d);color:#fff;font-weight:700}
+@media (max-width:980px){.m-only{display:block}
+.ft .wrap{grid-template-columns:minmax(0,1fr)}
+.pn{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){.dlogo .wm{font-size:19px}
+.rel li a{flex-direction:column;gap:2px}
+.rel li a span:nth-child(2){text-align:left}
+.docmeta div{padding:9px 14px}
+.docmeta div:last-child:nth-child(odd){width:100%;border-bottom:0}
+}
+.refs{border-top:0}
+.refs,.pn{padding-top:2px;background:var(--fline) 0 0/100% 2px no-repeat}
+.pn{padding-top:18px}
+@media (max-width:640px){.swipe{display:block}
+}
+.txt>*:first-child{margin-top:0}
+.txt p,.txt ul,.txt ol,.txt dl{margin-top:12px}
+.txt a:not(.btn){color:var(--teal-d);font-weight:600;text-underline-offset:4px}
+.txt h2 .i-no{color:var(--brand);margin-right:.4em;font-variant-numeric:tabular-nums}
+.txt h3{margin-top:30px;font-size:19px;font-weight:700;line-height:1.5}
+.txt h4{margin-top:22px;font-size:16.5px;font-weight:700;line-height:1.5}
+.txt h2+h3,.txt h3+h4{margin-top:14px}
+.txt ul:not([class])>li{position:relative;padding-left:18px;margin-top:6px}
+.txt ul:not([class])>li::before{content:"";position:absolute;left:2px;top:.82em;width:8px;height:2px;background:var(--brand)}
+.txt ol:not([class]){counter-reset:n}
+.txt ol:not([class])>li{counter-increment:n;position:relative;padding-left:32px;margin-top:8px}
+.txt ol:not([class])>li::before{content:counter(n);position:absolute;left:0;top:.28em;width:21px;height:21px;border-radius:50%;background:var(--brand-d);color:#fff;font-size:12.5px;font-weight:700;line-height:21px;text-align:center}
+.txt .i-opn>b:first-child{display:block;font-size:13.5px;color:var(--teal-d)}
+.txt .i-sm,.txt .i-hint{font-size:14.5px;color:var(--tx2)}
+.txt .i-punch,.txt .i-ban{letter-spacing:-.015em;margin-top:24px;font-size:21px;font-weight:700;line-height:1.55}
+.txt .i-q{margin-top:26px;border-top:1px solid var(--line2);padding-top:18px}
+.txt .i-q p{margin-top:4px;font-size:18.5px;font-weight:700;line-height:1.6}
+.txt .swipe{display:block}
+.txt .i-tab tbody th{white-space:normal;width:24%}
+.txt .i-tab.i-c2{min-width:0}
+.txt .i-tab.i-c2 tbody th{width:34%}
+.txt .i-tab.i-c3{min-width:600px}
+.txt .i-tab.i-c4{min-width:740px}
+.txt .i-tab ul{margin-top:0}
+.txt .i-rtl,.txt .i-gl,.txt .i-quiz{margin-top:18px;padding-top:2px;background:var(--fline) 0 0/100% 2px no-repeat}
+.txt .i-kind{display:inline-block;font-size:13px;font-weight:700;line-height:1.55;border:1px solid currentColor;border-radius:2px;padding:0 7px;margin-right:8px;white-space:nowrap;color:var(--brand-d);vertical-align:1px}
+.txt .i-kind.i-ind{color:var(--tx2)}
+.txt .i-kind.i-view{color:var(--teal-d)}
+.txt .i-rtl>li{position:relative;padding:13px 0 13px 172px;border-bottom:1px solid var(--line)}
+.txt .i-rtl time{position:absolute;left:0;top:15px;width:156px;font-size:14.5px;font-weight:600;line-height:1.55;color:var(--tx2)}
+.txt .i-st{font-size:15.5px;color:var(--tx2)}
+.txt .i-gl>li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.7}
+.txt dd>ul:first-child{margin-top:0}
+.txt .i-ex{margin-top:20px;background:var(--paper);border-radius:8px;padding:18px 22px}
+.txt .i-vs,.txt .i-ax{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px;align-items:start}
+.txt .i-card,.txt .i-box{border-top:2px solid var(--tx);padding-top:12px}
+.txt .i-card h3,.txt .i-card h4{margin:0;font-size:18px}
+.txt .i-card small{font-size:13.5px;font-weight:700;color:var(--teal-d)}
+.txt .i-card.i-ag{border-top-color:var(--teal-d)}
+.txt .i-box>b{display:block;font-size:17.5px}
+.txt .i-box>b small{font-size:14px;font-weight:400;color:var(--tx3)}
+.txt .i-lad{margin-top:8px}
+.txt .i-lad>div{padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.65;color:var(--tx2)}
+.txt .i-lad b{display:block;font-size:16px;color:var(--tx)}
+.txt .i-lad.seq{border-left:2px solid var(--brand);padding-left:18px}
+.txt img{max-width:100%;height:auto}
+.txt .i-en{margin-top:68px;border-top:1px solid var(--line2);padding-top:26px}
+.txt .i-en .i-enk{margin-top:0;font-size:13.5px;font-weight:700;color:var(--teal-d)}
+.txt .i-en h2{margin-top:4px;font-size:23px}
+.txt .i-res b{font-variant-numeric:tabular-nums}
+.txt .cnt.i-res,.txt .cnt.i-score{font-size:15.5px;min-height:1.8em}
+.txt .i-qz{padding:16px 0;border-bottom:1px solid var(--line)}
+.txt .i-qn{font-size:13.5px;font-weight:700;color:var(--teal-d)}
+.txt .i-qt{margin-top:2px;font-weight:600}
+.txt .i-bt{margin-top:10px;display:flex;gap:8px}
+.txt .i-bt button{width:58px;min-height:44px;border:1px solid var(--line2);border-radius:4px;background:#fff;font-size:17px;font-weight:700}
+.txt .i-bt button:hover{border-color:var(--tx)}
+.txt .i-bt button[aria-pressed=true]{background:var(--brand-d);border-color:var(--brand-d);color:#fff}
+.txt .i-bt button[aria-disabled=true]{cursor:default}
+.txt .i-bt button[aria-disabled=true]:not([aria-pressed=true]){border-color:var(--line);color:var(--tx3)}
+.txt .i-ans:not(:empty){margin-top:12px;font-size:15.5px;line-height:1.7;color:var(--tx2)}
+.txt .i-ans .ok{color:var(--teal-d)}
+.txt .i-ans .ng{color:#A4262C}
+.txt .i-ans small{display:block;margin-top:4px;font-size:13.5px;color:var(--tx3)}
+.toc summary{list-style:none;cursor:pointer}
+.toc summary::-webkit-details-marker{display:none}
+@media (min-width:981px){.toc summary{pointer-events:none}
+}
+@media (max-width:980px){.wrap.kbody{padding-top:22px;padding-bottom:64px}
+.toc{padding:0}
+.toc summary.h{display:flex;justify-content:space-between;padding:13px 16px;font-size:15px;color:var(--tx)}
+.toc summary.h::after{content:"Open";font-weight:600;color:var(--teal-d)}
+.toc [open] summary.h::after{content:"Close"}
+.toc ol{margin:0 16px 14px}
+}
+.cpy{margin-top:36px}
+.art .rel{margin-top:28px}
+.side>h2{font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
+.docmeta dt{font-size:13px}
+a.ext.noar::after{content:none}
+@media (max-width:640px){.txt .i-vs,.txt .i-ax{grid-template-columns:minmax(0,1fr)}
+.txt .i-rtl>li{padding-left:0}
+.txt .i-rtl time{position:static;display:block;width:auto}
+.txt .i-ex{padding:16px 18px}
+}
+@media print{.txt .i-bt,.toc{display:none!important}
+.txt .i-rtl,.txt .i-gl,.txt .i-quiz{background:none;border-top:2px solid var(--tx)}
+}
+@media print{.ink,.ink *{color:var(--tx)!important;-webkit-text-fill-color:currentColor!important}
+.ink,.rel-h{background:none!important}
+.rel-h *{color:var(--tx)!important}
+.refs,.pn{background:none;border-top:2px solid var(--tx)}
+}
+html:not(.js) .sbtn,html:not(.js) .mbtn,html:not(.js) .i-bt{display:none}
+@media (max-width:980px){html:not(.js) .hd .wrap{flex-wrap:wrap;padding-bottom:8px}
+html:not(.js) .nav{display:flex;position:static;flex-flow:row wrap;border:0;padding:0;order:3}
+html:not(.js) .nav a{border:0;padding:8px 10px}
+.js .toc:not(.rdy) ol{display:none}
+}
+.sres .none{padding:22px 18px;color:var(--tx2)}
+.ainote{margin-top:16px;font-size:14px;color:var(--tx3);line-height:1.7}
+.sres .none a{color:var(--teal-d);font-weight:600}
+.how a{color:var(--teal-d);font-weight:600}
+@media screen and (min-width:981px){:root{--rc:calc((100% - var(--sg))*1.08/2.08)}
+.fam ul:first-child{margin-left:-14px}
+.fam .f-sub{display:flex;margin-right:-14px}
+.fam .lang{display:none}
+.hd .wrap{min-height:79px;align-items:stretch;gap:0;padding-right:0}
+.dlogo{align-self:center}
+.dlogo svg{width:42px;height:42px}
+.dlogo .wm{font-size:22px}
+.nav{height:100%;gap:0;margin-left:clamp(18px,3.2vw,64px)}
+.nav li:not(.m-only){display:flex}
+.nav a,.nav a[aria-current=page]{display:flex;align-items:center;padding:0 clamp(9px,1.05vw,22px);font-size:17px;white-space:nowrap;border-radius:0}
+.nav a[aria-current=page]{box-shadow:inset 0 -3px var(--brand-d)}
+.hd-r{align-items:stretch;gap:0}
+.hd .sbtn,.hd .btn.pri{border:0;border-radius:0;min-height:0}
+.hd .sbtn{border-left:1px solid var(--line);padding:0 clamp(16px,1.7vw,30px)}
+.hd .sbtn:hover{background:var(--paper);color:var(--tx)}
+.hd .btn.pri{padding:0 clamp(20px,2.7vw,48px);font-size:17px}
+.hd-r .lang{display:flex;align-items:center;gap:4px;border-left:1px solid var(--line);padding:0 clamp(16px,1.7vw,30px);color:var(--tx2)}
+.hd-r .lang a{padding:10px 7px;font-size:15px;text-decoration:none;white-space:nowrap}
+.hd-r .lang a:hover{color:var(--tx)}
+.hd-r .lang a[aria-current]{color:var(--tx);font-weight:700}
+.hd .sbtn,.hd .btn.pri{white-space:nowrap}
+.hd-r svg{flex:none}
+.hd :focus-visible{outline-offset:-4px}
+.h2{font-size:clamp(34px,20px + 1.75vw,45px);line-height:1.27;letter-spacing:-.03em;text-wrap:balance}
+.kh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:18px var(--sg);align-items:start}
+.kh .lede{margin-top:6px;max-width:none}
+.cap,.how{max-width:none}
+.how{padding:18px max(24px,100% - 66em) 18px 24px}
+.toc li a{text-wrap:pretty}
+.kn-hd{padding-top:44px}
+.kn-hd.end{padding-bottom:46px}
+.kh>div:nth-child(2){align-self:end}
+.kh>nav{grid-column:1/-1}
+.kn-hd h1{font-size:clamp(34px,2.8vw,40px);line-height:1.24;text-wrap:balance}
+.kh .lede{margin-top:0}
+.kh .docmeta{width:100%;overflow:hidden}
+.kh .docmeta div{flex:1 1 auto;margin:0 -1px -1px 0;border-bottom:1px solid var(--line)}
+.kh .docmeta div:first-child:nth-last-child(5),.kh .docmeta div:first-child:nth-last-child(5)~div{flex-basis:30%}
+.kbody{grid-template-columns:220px minmax(0,1fr);column-gap:clamp(40px,3.8vw,52px);row-gap:0}
+.toc{grid-row:1/span 3;top:calc(var(--hh) + 24px);max-height:calc(var(--vh) - var(--hh) - 40px)}
+.art{max-width:none}
+.art,.side,.pn{grid-column:2}
+.art h2,.side h2{scroll-margin-top:calc(var(--hh) + 24px)}
+.txt>p,.txt>ul:not([class]),.txt>ol:not([class]){max-width:48em}
+.txt>p.how{max-width:none}
+.txt>p.i-sm,.txt>p.i-hint,.txt>p.ainote{max-width:56em}
+.side{margin-top:56px}
+.pn{margin-top:48px}
+.ft .wrap{gap:36px clamp(40px,5vw,72px);padding:0 calc(var(--gut) - var(--side) + var(--edge))}
+.top{right:8px;bottom:14px;width:52px;min-height:52px;padding:0 9px;border-radius:50%;font-size:13px;line-height:1.3}
+}
+@media screen and (min-width:981px) and (max-width:1149px){.hd .sbtn,.hd-r .lang{padding:0 12px}
+.hd .btn.pri{padding:0 18px}
+}
+@media screen and (min-width:981px) and (max-width:1099px){.hd .sbtn kbd{display:none}
+}
+@media screen and (min-width:981px) and (max-width:1049px){.hd .sbtn .lbl{display:none}
+.nav a,.nav a[aria-current=page]{padding:0 8px}
+}
+@media screen and (min-width:981px) and (max-width:1439px){.kh .docmeta div:first-child:nth-last-child(4),.kh .docmeta div:first-child:nth-last-child(4)~div{flex-basis:45%}
+}
+@media screen and (min-width:1180px){.top{right:min(calc((var(--gut) - 52px)/2),44px)}
+}
+@media screen and (min-width:1400px){.kbody{grid-template-columns:190px minmax(0,1fr) 246px;column-gap:40px}
+.toc{grid-row:1/span 2}
+.side{grid-column:3;grid-row:1;align-self:start;margin-top:0}
+.side.st{position:sticky;top:calc(var(--hh) + 24px)}
+.side>h2{font-size:20px}
+.side .rel-h{padding:14px 18px}
+.side .rel-h h2{font-size:17px}
+.side .rel-h p{font-size:14px;line-height:1.6}
+.side .rel ul{padding:2px 18px}
+.side .rel .acts{padding:12px 18px 18px;gap:8px}
+.side .rel li a{flex-direction:column;gap:1px;padding:11px 0;font-size:16px;line-height:1.55}
+.side .rel li a span:nth-child(2){font-size:14px;text-align:left}
+.side .acts .btn{flex:1 1 100%}
+.txt .i-tab.i-c4{min-width:0}
+}
+@media screen and (min-width:1500px) and (max-width:2199.98px),screen and (min-width:1500px) and (max-height:1149.98px){:root{--sg:72px}
+body{font-size:18px}
+.h2{font-size:48px}
+}
+@media screen and (min-width:2200px) and (min-height:1150px){:root{--edge:60px;--side:125px}
+.fam{font-size:15px}
+.nav a,.nav a[aria-current=page],.hd .btn.pri{font-size:19px}
+.hd .sbtn,.hd-r .lang a{font-size:17px}
+.ft{font-size:16px}
+.ft h2{font-size:15px}
+@supports (zoom:1.4){:root{--gut:calc((100vw - 1750px)/2)}
+main{zoom:1.4;--gut:0px;--side:calc(125px/1.4);--hh:calc(83px/1.4);--ib:calc(54px/1.4);--vh:calc(var(--vh0)/1.4)}
+main .wrap,main.wrap{max-width:1250px;margin-left:auto;margin-right:auto}
+}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="fam ink"><div class="wrap">
+ <ul aria-label="Sites run by I&amp;CP">
+  <li><a class="ext" href="https://www.incpcorp.com/en" target="_blank" rel="noopener">I&amp;CP</a></li>
+  <li><a href="../../" aria-current="true">DI Forum</a></li>
+  <li><a class="ext" href="https://campus.incpcorp.com/" target="_blank" rel="noopener" hreflang="ko">Onsaemiro Campus<span class="in-ko"> (Korean)</span></a></li>
+ </ul>
+ <div class="f-sub"><a href="../../#subscribe">Subscribe to the newsletter</a></div>
+ <ul class="lang" aria-label="Language"><li><a href="../../../article/risk-based-di/" lang="ko" hreflang="ko">한국어</a></li><li class="me"><a href="#main" aria-current="true">English</a></li></ul>
+</div></div>
+<header class="hd"><div class="wrap">
+ <a class="logo dlogo" href="../../" aria-label="DI Forum home">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><rect class="bg" width="64" height="64" rx="14"/><svg x="7" y="7" width="50" height="50" viewBox="8 8 90 90"><circle cx="40" cy="62" r="19" fill="none" stroke="#fff" stroke-width="15"/><rect x="52" y="14" width="15" height="67.5" rx="7.5" fill="#fff"/><rect x="52" y="60" width="15" height="21.5" fill="#fff"/><rect x="76" y="43" width="15" height="38.5" rx="7.5" fill="#fff"/><circle class="dot" cx="83.5" cy="26.5" r="8.5"/></svg></svg>
+  <span class="wm">DI Forum</span></a>
+ <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="gnav">Menu</button>
+ <nav aria-label="Main menu"><ul class="nav" id="gnav">
+  <li><a href="../../#issues">Newsletter</a></li>
+  <li><a href="../../#knowledge" aria-current="page">Knowledge</a></li>
+  <li><a href="../../#mfds">Korean regulation</a></li>
+  <li><a href="../../#video">Videos</a></li>
+  <li><a href="../../#forum">Forum</a></li>
+  <li><a href="../../#about">About</a></li>
+  <li class="m-only"><a href="../../#subscribe">Subscribe</a></li>
+ </ul></nav>
+ <div class="hd-r">
+  <button class="sbtn" id="sopen" type="button" aria-haspopup="dialog" aria-label="Open search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lbl">Search</span><kbd aria-hidden="true">/</kbd></button>
+  <div class="lang" role="group" aria-label="Language"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.7 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.7-3.9-9.2s1.3-6.6 3.9-9.2z"/></svg><a href="../../../article/risk-based-di/" lang="ko" hreflang="ko">한국어</a><a href="#main" aria-current="true">English</a></div>
+  <a class="btn pri" href="../../#subscribe">Subscribe</a>
+ </div>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="kn-hd end"><div class="wrap kh"><div>
+ <p class="crumb"><a href="../../">DI Forum</a> / <a href="../../#knowledge">Knowledge</a> / Article</p>
+ <p class="kick">DI FORUM · ARTICLE</p>
+ <h1 tabindex="-1">If a system is critical, do we have to review every audit trail every time?</h1>
+</div><div>
+ <p class="lede">Risk-based data integrity, seen through an environmental monitoring system. We introduce an article by Mark Vogels.</p>
+ <dl class="docmeta m4"><div><dt>Author of the original</dt><dd>Mark Vogels (GxP Integrity Solutions)</dd></div><div><dt>Original published</dt><dd>3 December 2026</dd></div><div><dt>Summary and views</dt><dd>I&amp;CP Co., Ltd.</dd></div><div><dt>On DI Forum</dt><dd>30 December 2026</dd></div></dl>
+</div></div></div>
+<div class="wrap kbody">
+ <nav class="toc" aria-label="On this page"><details open><summary class="h">On this page</summary><ol><li><a href="#h1">The case: monitoring cold storage temperatures</a></li><li><a href="#h2">Starting from what can go wrong</a></li><li><a href="#h3">The order of controls the author recommends</a></li><li><a href="#h4">Applying this at your own site</a></li><li><a href="#h5">Tell us what you think</a></li><li><a href="#refs">Original article and references</a></li></ol></details></nav>
+ <article class="art"><div class="txt" id="iart"><p>A system used for batch release is critical. Some companies therefore decide to review its audit trail and access rights in full for every release. Mark Vogels, a data integrity and CSV consultant and the founder of GxP Integrity Solutions, explains why this is not the same as a risk-based approach. This page introduces his article <a class="ext" href="https://gxpintegrity.com/risk-based-data-integrity.php" rel="noopener" target="_blank">Risk-Based Data Integrity</a> (3 December 2026) in summary, with his permission.</p>
+<p class="how"><b>How to read this page</b> — The case and its figures are summarised from the original. Text marked <span class="i-kind i-view">I&amp;CP view</span> or <span class="i-kind i-view">I&amp;CP suggestion</span> is our own reading, not the position of the author or of any regulator.</p>
+<h2 id="h1">The case: monitoring cold storage temperatures</h2>
+<p>An environmental monitoring system (EMS) watches the temperature of a cold storage area and a −30 °C freezer that hold biological products. If the storage temperature cannot be demonstrated, the product cannot be released, so the system is classed as critical.</p>
+<p>When criticality alone decides the controls, the strictest option tends to win: about 4 hours of audit trail review and 2.5 hours of access review every week, plus a redundant copy of the temperature data at another site.</p>
+<h2 id="h2">Starting from what can go wrong</h2>
+<p>The author first looks at what the system is used for and how its data flow, and then lists what is already in place.</p>
+<ul>
+<li>Alarm limits and report settings have been validated, and changing them requires change control.</li>
+<li>Only engineers can configure the system, and they have no access once it is in operation.</li>
+<li>Ordinary users can only view values and print reports. Administrators cannot alter data or settings either.</li>
+<li>The product may stay out of refrigeration (TOR) for 96 hours or more, so a data gap of up to 8 hours remains within the approved conditions.</li>
+<li>If the system stops, a chart recorder keeps monitoring the temperature.</li>
+</ul>
+<p>With these conditions as the basis, the controls change as follows.</p>
+<div aria-labelledby="itb1" class="tw" role="region" tabindex="0"><table class="ctab i-tab i-c3"><caption class="sr" id="itb1">Table: controls based on criticality alone and controls based on assessed risk</caption>
+<thead><tr><th scope="col">Control</th><th scope="col">Criticality alone</th><th scope="col">Risk assessed</th></tr></thead>
+<tbody><tr><th scope="row">Audit trail review</th><td>208 hours a year</td><td>2 hours a year (two reviews of 1 hour)</td></tr><tr><th scope="row">Access rights review</th><td>130 hours a year</td><td>0.5 hours a year (two reviews of 15 minutes)</td></tr><tr><th scope="row">Data redundancy and backup</th><td>EUR 21,490 a year</td><td>A backup every 8 hours with the existing backup solution, at no extra cost</td></tr></tbody></table></div>
+<p>"The criticality of the system hasn't changed," the author writes. What changed is how well the risk is understood and how it is controlled.</p>
+<h2 id="h3">The order of controls the author recommends</h2>
+<p>Prevent or restrict the unwanted action first, then detect it automatically, and leave manual checks until last. The author's point is that this gives better control of the process than having someone read the audit trail after production has finished.</p>
+<p>He also notes that the example is a very simple one, and that a risk rationale does not replace the regulatory requirements that apply.</p>
+<h2 id="h4">Applying this at your own site</h2>
+<p class="i-opn"><b>I&amp;CP view</b>We see the drop from 208 hours to 2 as a result of the conditions in this case. Where configuration rights are not separated, or an administrator can change data, we see no basis for applying the same review interval.</p>
+<p>Regulatory documents also treat risk assessment and requirements together.</p>
+<ul>
+<li><b>FDA, data integrity questions and answers (December 2018)</b> — Where the CGMP regulations set a review frequency for the data, the audit trail follows the same frequency. Data review before batch release (#211.22) is an example. Where they set none, the frequency is decided from process knowledge and a risk assessment that covers data criticality, control mechanisms and the impact on product quality. (<a class="ext" href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers" rel="noopener" target="_blank">Question 8</a>)</li>
+<li><b>PIC/S PI 041-1</b> — Critical audit trails are to be reviewed before the review of the completed operation, for example before batch release. The guide adds that a well-designed system, in which permissions prevent changes to data and settings, may not need a detailed review of the related audit trail. (<a class="ext" href="https://picscheme.org/docview/4234" rel="noopener" target="_blank">#9.6</a>)</li>
+<li><b>Korea MFDS, data integrity assessment guideline for pharmaceutical manufacturers</b> — The assessment asks whether audit trails are reviewed periodically under the company's procedures, and whether a department not involved in the work does the review. (Items 9-na and 9-da of section 2.2, <a href="../../../2026-10-mfds-di-guideline.html#english">Vol.04</a>)</li>
+</ul>
+<p class="i-opn"><b>I&amp;CP view</b>For a system that supports batch release decisions, we therefore think the documented justification should come before any reduction in review. Even with a longer audit trail review interval, we think the temperature record and alarm history of the batch should still be checked for release.</p>
+<p class="i-opn"><b>I&amp;CP suggestion · on site</b>Choose one system and check these five questions.</p>
+<ol><li>Which quality decision do these data support?</li><li>Who can change or delete the data and the settings?</li><li>Is there a function that prevents this or raises an automatic alert, and is there evidence that it works?</li><li>If data are missing, is there other evidence for judging product quality?</li><li>Is the reason for the chosen review interval written in the risk assessment, and does it meet the regulations and MFDS criteria that apply?</li></ol>
+<h2 id="h5">Tell us what you think</h2>
+<p>Mark Vogels would like to hear how readers in Korea see this approach and whether they face similar difficulties. Readers elsewhere are welcome to write as well.</p>
+<ol><li>How do you see an approach that sets controls by what can go wrong, not by criticality alone?</li><li>Does your organisation face similar difficulties, such as a long-standing practice that is hard to change, or a shorter review that is hard to justify?</li><li>What is your current audit trail review interval based on?</li></ol>
+<p>Please write to <a href="mailto:incp@diforum.org?subject=Article%20feedback">incp@diforum.org</a>. We will pass a summary on to the author without company or personal names. If you do not want your comments passed on, please say so in your message.</p>
+<h2 id="refs">Original article and references</h2><ul class="refs">
+<li>Original: Mark Vogels, <a class="ext" href="https://gxpintegrity.com/risk-based-data-integrity.php" rel="noopener" target="_blank">Risk-Based Data Integrity</a>, GxP Integrity Solutions, 3 December 2026. Please read the original for the full article.</li>
+<li>US FDA, <a class="ext" href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers" rel="noopener" target="_blank">Data Integrity and Compliance With Drug CGMP: Questions and Answers</a> (December 2018), question 8, PDF page 12.</li>
+<li>PIC/S, <a class="ext" href="https://picscheme.org/docview/4234" rel="noopener" target="_blank">PI 041-1 Good Practices for Data Management and Integrity in Regulated GMP/GDP Environments</a> (1 July 2021), #9.6, PDF pages 45–46.</li>
+<li>Korea MFDS, data integrity assessment guideline for pharmaceutical manufacturers (29 October 2020), as covered in <a href="../../../2026-10-mfds-di-guideline.html#english">DI Forum Newsletter Vol.04</a>. The English title is I&amp;CP's translation.</li>
+</ul><p class="ainote">This page is I&amp;CP's summary, published with the author's permission. It is not the original article. It was prepared with the help of AI from the Korean page approved by I&amp;CP.</p></div>
+ <p class="cap cpy">© 2026 I&amp;CP</p></article>
+ <nav class="pn" aria-label="Continue"><a href="../../#article"><span class="l">DI Forum in English</span><span class="t">All articles</span></a><span></span><span></span></nav>
+</div>
+</main>
+<footer class="ft ink"><div class="wrap">
+ <span class="badge"><img src="../../../assets/icp-logo.png" alt="I&amp;CP" width="300" height="167"></span>
+ <div><p>DI Forum · Data Integrity Forum</p><p>Operated by I&amp;CP Co., Ltd.</p><p>incp@diforum.org</p><p>© 2026 I&amp;CP</p></div>
+ <div id="channels"><h2>Channels (mostly in Korean)</h2><ul>
+  <li><a class="ext" href="https://www.facebook.com/incpcorp" target="_blank" rel="noopener">Facebook</a></li>
+  <li><a class="ext" href="https://www.linkedin.com/company/incpcorp" target="_blank" rel="noopener">LinkedIn</a></li>
+  <li><a class="ext" href="https://www.instagram.com/incpcorp" target="_blank" rel="noopener">Instagram</a></li>
+  <li><a class="ext" href="https://www.youtube.com/@incpcorp" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+ <div><h2>Information</h2><ul>
+  <li><a href="../../../privacy.html" hreflang="ko">Privacy policy (Korean)</a></li>
+  <li><a href="../../../rss.xml" hreflang="ko">RSS (Korean)</a></li>
+  <li><a class="ext" href="https://www.incpcorp.com/en" target="_blank" rel="noopener">I&amp;CP homepage</a></li>
+  <li><a class="ext" href="https://www.incpcorp.com/en/contact" target="_blank" rel="noopener">Contact I&amp;CP</a></li></ul></div>
+</div></footer>
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/df-en.js?v=2de4b800"></script>
+</body>
+</html>
