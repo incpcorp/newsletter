@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 29 Dec 2026 22:30:14 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 12:06:01 +0900</lastBuildDate>
+  <item>
+    <title>하이브리드 시스템은 '권장되지 않음' — PI 041-1 #9.10 경계 통제</title>
+    <link>https://diforum.org/update/261230.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261230.html</guid>
+    <pubDate>Wed, 30 Dec 2026 12:06:01 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>종이와 전자가 만나는 세 지점의 절차·기록, 전사 후 원본 보존, 하이브리드 검토 절차를 PI 041-1 #9.10으로 점검합니다</description>
+  </item>
   <item>
     <title>밸리데이션 종합계획서(VMP) — 현장에서 헷갈리는 지점</title>
     <link>https://diforum.org/update/261229-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Sat, 19 Dec 2026 21:26:55 +0900</pubDate>
     <category>규제 동향</category>
     <description>식약처가 별표 11을 개정하고 표시기재를 별도 고시로 분리했으니, 품질시스템·문서·위탁제조·재표시 절차를 확인하세요.</description>
-  </item>
-  <item>
-    <title>WHO 표준품 개정, 교체 전후 단위의 연결을 남기세요</title>
-    <link>https://diforum.org/update/261218-5.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261218-5.html</guid>
-    <pubDate>Fri, 18 Dec 2026 08:34:39 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>표준품 교체 때 기존 연구·추가 안정성자료·단위 연속성을 함께 입증해야 합니다.</description>
   </item>
 </channel>
 </rss>
