@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 30 Dec 2026 12:06:01 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 12:06:44 +0900</lastBuildDate>
+  <item>
+    <title>EMA PMS 데이터 품질, 사용목적부터 잇기</title>
+    <link>https://diforum.org/update/261230-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261230-2.html</guid>
+    <pubDate>Wed, 30 Dec 2026 12:06:44 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>EMA가 PMS 구조화 의약품 데이터 품질 프레임워크를 공개해 사용목적·출처·변경 이력의 연결을 요구합니다.</description>
+  </item>
   <item>
     <title>하이브리드 시스템은 '권장되지 않음' — PI 041-1 #9.10 경계 통제</title>
     <link>https://diforum.org/update/261230.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Sat, 19 Dec 2026 21:27:26 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>기준일탈은 시험 결과가 미리 정한 시험기준을 벗어난 경우로, 절차 전반의 일탈과는 구분해 기록해야 합니다.</description>
-  </item>
-  <item>
-    <title>임상시험용의약품 GMP 별표 11 개정, 품질시스템·문서·표시를 점검하세요</title>
-    <link>https://diforum.org/update/261219.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261219.html</guid>
-    <pubDate>Sat, 19 Dec 2026 21:26:55 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>식약처가 별표 11을 개정하고 표시기재를 별도 고시로 분리했으니, 품질시스템·문서·위탁제조·재표시 절차를 확인하세요.</description>
   </item>
 </channel>
 </rss>
