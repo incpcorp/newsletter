@@ -1,5 +1,14 @@
 [
  {
+  "no": "261231",
+  "date": "2026-12-31",
+  "category": "용어 한 줄",
+  "title": "밸리데이션 실시계획서(Validation Protocol) — 현장에서 헷갈리는 지점",
+  "summary": "실시 방법과 허용 기준을 미리 정해 두는 계획 문서로, 결과 기록을 기준과 대조하는 출발점이다.",
+  "url": "https://diforum.org/update/261231.html",
+  "ai": true
+ },
+ {
   "no": "261230-2",
   "date": "2026-12-30",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "품질위험관리(QRM) — 평가표 한 장으로 끝나지 않는 지점",
   "summary": "품질위험관리는 평가에서 끝나지 않고 관리·공유·검토까지 이어지며, 판단 근거가 기록으로 남아야 한다.",
   "url": "https://diforum.org/update/261221.html",
-  "ai": true
- },
- {
-  "no": "261219-2",
-  "date": "2026-12-19",
-  "category": "용어 한 줄",
-  "title": "기준일탈(OOS) — 일탈(Deviation)과 헷갈리는 지점",
-  "summary": "기준일탈은 시험 결과가 미리 정한 시험기준을 벗어난 경우로, 절차 전반의 일탈과는 구분해 기록해야 합니다.",
-  "url": "https://diforum.org/update/261219-2.html",
   "ai": true
  }
 ]
