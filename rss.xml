@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 31 Dec 2026 21:47:56 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 21:49:49 +0900</lastBuildDate>
+  <item>
+    <title>바이오의약품 적합인증, 제출 증거를 한 흐름으로</title>
+    <link>https://diforum.org/update/261231-3.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261231-3.html</guid>
+    <pubDate>Thu, 31 Dec 2026 21:49:49 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>식약처가 위탁개발생산 적합인증 평가 절차를 제정해 제조소 총람·제품표준서·밸리데이션 자료의 제출과 평가 흐름을 명확히 했습니다.</description>
+  </item>
   <item>
     <title>LIMS 결함 1건 뒤에 106건 — 조사 범위를 되묻는 12월 FDA 경고장</title>
     <link>https://diforum.org/update/261231-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 21 Dec 2026 21:48:13 +0900</pubDate>
     <category>규제 동향</category>
     <description>제정된 고시 기준으로 임상시험용의약품 라벨, 사용기한 변경 표시, 추가 표시 부착 절차를 확인하세요.</description>
-  </item>
-  <item>
-    <title>시정 및 예방 조치(CAPA) — 현장에서 헷갈리는 지점</title>
-    <link>https://diforum.org/update/261221-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261221-2.html</guid>
-    <pubDate>Mon, 21 Dec 2026 01:13:03 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>시정은 이미 난 문제의 재발을 막고, 예방은 아직 없는 문제의 발생을 막는다. 둘은 계획과 기록으로 이어져야 한다.</description>
   </item>
 </channel>
 </rss>
