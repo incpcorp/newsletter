@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 30 Dec 2026 12:06:44 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 21:47:24 +0900</lastBuildDate>
+  <item>
+    <title>밸리데이션 실시계획서(Validation Protocol) — 현장에서 헷갈리는 지점</title>
+    <link>https://diforum.org/update/261231.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/261231.html</guid>
+    <pubDate>Thu, 31 Dec 2026 21:47:24 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>실시 방법과 허용 기준을 미리 정해 두는 계획 문서로, 결과 기록을 기준과 대조하는 출발점이다.</description>
+  </item>
   <item>
     <title>EMA PMS 데이터 품질, 사용목적부터 잇기</title>
     <link>https://diforum.org/update/261230-2.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 21 Dec 2026 01:12:31 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>품질위험관리는 평가에서 끝나지 않고 관리·공유·검토까지 이어지며, 판단 근거가 기록으로 남아야 한다.</description>
-  </item>
-  <item>
-    <title>기준일탈(OOS) — 일탈(Deviation)과 헷갈리는 지점</title>
-    <link>https://diforum.org/update/261219-2.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261219-2.html</guid>
-    <pubDate>Sat, 19 Dec 2026 21:27:26 +0900</pubDate>
-    <category>용어 한 줄</category>
-    <description>기준일탈은 시험 결과가 미리 정한 시험기준을 벗어난 경우로, 절차 전반의 일탈과는 구분해 기록해야 합니다.</description>
   </item>
 </channel>
 </rss>
