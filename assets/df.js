@@ -1,4 +1,4 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 da47d050bc */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 f7c30f7dd8 */
 (()=>{'use strict';
 const D=document,R=D.documentElement,$=(s,r)=>(r||D).querySelector(s),$$=(s,r)=>[...(r||D).querySelectorAll(s)];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -126,6 +126,13 @@ calm.addEventListener('change',e=>setMo(!e.matches));
 /* 첫 화면 */
 const hero=$('.hero');
 if(hero){
+ /* 오른쪽의 이동 점: 어두운 구역 위에 있는 점은 흰색으로 바꾼다. 색을 정한 뒤에 보이고(rdy), 목록을 펼쳐 구역의 높이가 바뀌어도 다시 정한다. 지금 자리는 위쪽 차례와 함께 10_core.js의 spy가 적는다 */
+ const dn=$('.dots'),dl=$$('.dots a'),da=$$('main>section,.ft');let dt=0;
+ const dotTint=()=>{dt=0;if(!dl.length||!dl[0].getClientRects().length)return;const q=da.map(e=>[e.getBoundingClientRect(),e.classList.contains('ink')]);
+  dl.map(a=>{const r=a.getBoundingClientRect();return r.top+r.height/2}).forEach((y,i)=>{const u=q.find(([r])=>r.top<=y&&r.bottom>y);dl[i].classList.toggle('l',!!u&&u[1])})};
+ const dotQ=()=>{if(!dt)dt=requestAnimationFrame(dotTint)};
+ if(dn){dn.classList.add('rdy');dn.onmousedown=e=>e.preventDefault();new ResizeObserver(()=>{dotQ();spyAt()}).observe($('main'))}
+ spy('.dots a');addEventListener('scroll',dotQ,{passive:true});addEventListener('resize',dotQ);D.addEventListener('toggle',dotQ,true);dotTint();
  /* 점과 선: 글 뒤가 아니라 넓은 화면에서는 제목 위의 빈자리에(창이 낮아 자리가 없으면 머리말 오른쪽에), 좁은 화면에서는 아래쪽에 모은다. 색은 왼쪽에서 오른쪽으로 세 색이 이어지게 한다. 선을 따라 도는 점이 데이터다 */
  const net=$('#net'),cx=net.getContext('2d'),rn=Math.random,C3=[[185,172,239],[138,182,243],[87,210,199]];let NW=0,NH=0,NL=0,ND=[],NP=[];
  const hue=x=>{const t=Math.min(1,Math.max(0,x/NW))*2,i=t<1?0:1;return C3[i].map((v,k)=>Math.round(v+(C3[i+1][k]-v)*(t-i))).join(',')};

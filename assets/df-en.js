@@ -1,4 +1,4 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 a4335daf93 */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 57d62345e0 */
 (()=>{'use strict';
 const D=document,R=D.documentElement,$=(s,r)=>(r||D).querySelector(s),$$=(s,r)=>[...(r||D).querySelectorAll(s)];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -100,6 +100,12 @@ calm.addEventListener('change',e=>setMo(!e.matches));
 
 const hero=$('.hero');
 if(hero){
+ const dn=$('.dots'),dl=$$('.dots a'),da=$$('main>section,.ft');let dt=0;
+ const dotTint=()=>{dt=0;if(!dl.length||!dl[0].getClientRects().length)return;const q=da.map(e=>[e.getBoundingClientRect(),e.classList.contains('ink')]);
+  dl.map(a=>{const r=a.getBoundingClientRect();return r.top+r.height/2}).forEach((y,i)=>{const u=q.find(([r])=>r.top<=y&&r.bottom>y);dl[i].classList.toggle('l',!!u&&u[1])})};
+ const dotQ=()=>{if(!dt)dt=requestAnimationFrame(dotTint)};
+ if(dn){dn.classList.add('rdy');dn.onmousedown=e=>e.preventDefault();new ResizeObserver(()=>{dotQ();spyAt()}).observe($('main'))}
+ spy('.dots a');addEventListener('scroll',dotQ,{passive:true});addEventListener('resize',dotQ);D.addEventListener('toggle',dotQ,true);dotTint();
  const net=$('#net'),cx=net.getContext('2d'),rn=Math.random,C3=[[185,172,239],[138,182,243],[87,210,199]];let NW=0,NH=0,NL=0,ND=[],NP=[];
  const hue=x=>{const t=Math.min(1,Math.max(0,x/NW))*2,i=t<1?0:1;return C3[i].map((v,k)=>Math.round(v+(C3[i+1][k]-v)*(t-i))).join(',')};
  const netSize=()=>{NW=net.clientWidth;NH=net.clientHeight;NP=[];if(!NW||!NH)return;const d=Math.min((devicePixelRatio||1)*(net.currentCSSZoom||1),2);net.width=NW*d;net.height=NH*d;cx.setTransform(d,0,0,d,0,0);NL=Math.min(140,Math.max(90,NW/10));

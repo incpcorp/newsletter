@@ -1,4 +1,4 @@
-/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 f750e105ac */
+/* 이 파일은 도구로 만듭니다. 여기서 고치면 다음에 만들 때 없어집니다. 확인값 77020db71e */
 /* DI Forum(diforum.org) 공통 모양. 이 파일이 원본이고, build.py가 assets/df.css와 assets/site.css, 뉴스레터 호 안에 넣는 모양을 여기서 만든다.
    저장소의 assets/*.css를 직접 고치지 않는다(다음 빌드 때 덮어써진다). 색과 짜임은 아이앤씨피 홈페이지와 맞춘다.
    폭과 비율은 공개된 아이앤씨피 홈페이지의 첫 화면에 맞춘다(2026-12-28 대표 지시). 맨 위 메뉴와 배경은 화면 끝까지, 본문은 양옆 여백(--gut)으로 정한다. 본문은 1440px에서 멈추고, 폭 2200px·높이 1150px부터는 노트북 화면을 같은 비율로 키운다(이 파일 끝). 981px부터의 짜임은 「넓은 화면」에 모아 둔다 */
@@ -126,6 +126,18 @@ ul,ol{list-style:none}
 .ft ul{display:grid;gap:4px}
 .top{position:fixed;right:20px;bottom:20px;z-index:45;background:var(--ink8);color:#fff;border-radius:4px;padding:0 14px;min-height:44px;font-size:14.5px;font-weight:600;display:none}
 .top.on{display:block}
+/* 첫 화면 오른쪽의 이동 점. 아이앤씨피 홈페이지와 같은 크기, 자리, 나오는 폭이다(2026-12-31 대표 지시). 마우스로 쓰고, 키보드와 화면 낭독기는 위쪽 차례를 쓴다 */
+.dots{display:none}
+@media screen and (min-width:1180px) and (min-height:621px){.dots.rdy{display:block;position:fixed;z-index:44;top:50%;right:min(calc((var(--gut) - 30px)/2),59px);transform:translateY(-50%)}}
+.dots a{position:relative;display:grid;place-items:center;width:30px;height:29px}
+.dots i{width:10px;height:10px;border-radius:6px;border:1.6px solid var(--tx2);transition:height .35s cubic-bezier(.2,.7,.2,1),background .2s}
+.dots a:hover i{background:var(--tx2)}
+.dots a[aria-current] i{height:27px;background:var(--brand-d);border-color:var(--brand-d)}
+.dots .l i{border-color:rgba(255,255,255,.8)}
+.dots .l:hover i,.dots .l[aria-current] i{background:#fff;border-color:#fff}
+.dots span{position:absolute;right:34px;top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--ink8);color:#fff;font-size:14px;line-height:1.5;padding:4px 12px;border-radius:4px;opacity:0;visibility:hidden;transition:opacity .2s}
+@media (hover:hover){.dots a:hover span{opacity:1;visibility:visible}}
+#home{scroll-margin-top:200px}
 /* 검색 */
 dialog.sd{border:0;padding:0;width:min(720px,calc(100vw - 24px));margin:9vh auto 0;border-radius:8px;background:#fff;color:var(--tx);overflow:hidden}
 dialog.sd::backdrop{background:rgba(21,17,42,.6)}
@@ -225,7 +237,7 @@ dialog.sd::backdrop{background:rgba(21,17,42,.6)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}html:not(.mv) *,html:not(.mv) *::before,html:not(.mv) *::after{animation:none!important;transition:none!important}}
 .hero.off,.hero.off .glow,.hero.off .h1s{animation-play-state:paused}
 .sec:focus,.art h2:focus{outline:none}
-@media print{.fam,.hd,.inpage,.top,.toc,.ktabs{display:none!important}.kbody{display:block}}
+@media print{.fam,.hd,.inpage,.dots,.top,.toc,.ktabs{display:none!important}.kbody{display:block}}
 /* 영상 세 묶음, 대표 인사말, 소식·자료 */
 .vcols{margin-top:36px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
 .vcol h3{font-size:17px;color:#fff;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.28)}
@@ -711,7 +723,7 @@ dl.facts .k{font-weight:700}
 }
 @media print{.txt .i-bt,.txt .i-tabs,.txt #dmreset,.toc{display:none!important}.txt .i-cal,.txt .i-rtl,.txt .i-gl,.txt .i-glance,.txt .i-flow,.txt .i-ses,.txt .i-tl,.txt .i-check,.txt .i-quiz,.nlk{background:none;border-top:2px solid var(--tx)}}
 /* 그라데이션 글자와 어두운 바탕이 사라지는 환경(고대비 설정, 인쇄)에서도 글이 보이게 */
-@media (forced-colors:active){.hero .h1s{background:none;-webkit-text-fill-color:currentColor}.net,.glow{display:none}}
+@media (forced-colors:active){.dots a[aria-current] i{forced-color-adjust:none;background:CanvasText;border-color:CanvasText}.dots span{border:1px solid}.hero .h1s{background:none;-webkit-text-fill-color:currentColor}.net,.glow{display:none}}
 @media print{.more,.chips,.ctl,.mo,.net,.glow{display:none!important}.ink,.ink *{color:var(--tx)!important;-webkit-text-fill-color:currentColor!important}.ink,.latest,.hero .h1s,.rel-h{background:none!important}.rel-h *{color:var(--tx)!important}.latest{border:1px solid var(--line2)}.il,.upl,.ev,.pp,.nl,.refs,.dll,dl.facts,.pn{background:none;border-top:2px solid var(--tx)}}
 /* 뉴스레터 목록이 좁은 화면에서 한 줄로 설 때 */
 @media (max-width:980px){.issue .ib,.issue .it,.issue .is{grid-row:auto;grid-column:1}.issue .it{margin-top:8px}}
