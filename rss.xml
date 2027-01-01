@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 31 Dec 2026 21:49:49 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 22:00:53 +0900</lastBuildDate>
+  <item>
+    <title>공정 밸리데이션(Process Validation) — 한 번의 성공과 재현성의 차이</title>
+    <link>https://diforum.org/update/270101.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/270101.html</guid>
+    <pubDate>Fri, 01 Jan 2027 22:00:53 +0900</pubDate>
+    <category>용어 한 줄</category>
+    <description>공정 밸리데이션은 설정 범위 안에서 작업하면 규격에 맞는 제품을 반복해서 만든다는 문서화된 증거다.</description>
+  </item>
   <item>
     <title>바이오의약품 적합인증, 제출 증거를 한 흐름으로</title>
     <link>https://diforum.org/update/261231-3.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 21 Dec 2026 21:48:57 +0900</pubDate>
     <category>규제 동향</category>
     <description>병원 기록·레지스트리 데이터를 임상시험에 쓸 때 스폰서가 남겨야 할 '적합성' 증거 네 가지</description>
-  </item>
-  <item>
-    <title>식약처 임상시험용의약품 표시 고시, 라벨과 재표시 절차를 점검하세요</title>
-    <link>https://diforum.org/update/261221-3.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261221-3.html</guid>
-    <pubDate>Mon, 21 Dec 2026 21:48:13 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>제정된 고시 기준으로 임상시험용의약품 라벨, 사용기한 변경 표시, 추가 표시 부착 절차를 확인하세요.</description>
   </item>
 </channel>
 </rss>
