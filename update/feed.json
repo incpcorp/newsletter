@@ -1,5 +1,14 @@
 [
  {
+  "no": "270102-2",
+  "date": "2027-01-02",
+  "category": "규제 동향",
+  "title": "변경은 하나씩 닫혀도, 누적 영향은 정기 평가에서 — PI 041-1 #9.3",
+  "summary": "PI 041-1 9.3 항목 5와 Annex 11 제11조로 변경이 쌓인 시스템의 정기 평가 항목과 주기를 점검합니다.",
+  "url": "https://diforum.org/update/270102-2.html",
+  "ai": true
+ },
+ {
   "no": "270102",
   "date": "2027-01-02",
   "category": "규제 동향",
@@ -258,15 +267,6 @@
   "title": "자동화 장치(Automation Equipment) — 현장에서 헷갈리는 지점",
   "summary": "사람의 개입을 줄이며 작업을 스스로 수행하는 장치로, 컴퓨터화 시스템도 포함된다. 결과만이 아니라 수행 과정의 기록도 챙겨야 한다.",
   "url": "https://diforum.org/update/261222.html",
-  "ai": true
- },
- {
-  "no": "261221-5",
-  "date": "2026-12-21",
-  "category": "규제 동향",
-  "title": "EMA PMS 데이터 품질, 형식 적합과 규제 정확성을 나누세요",
-  "summary": "구조화 데이터는 규칙 통과뿐 아니라 승인 상태와의 일치, 변경 이력까지 확인해야 합니다.",
-  "url": "https://diforum.org/update/261221-5.html",
   "ai": true
  }
 ]
