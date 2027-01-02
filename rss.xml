@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 02 Jan 2027 15:09:20 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 15:10:06 +0900</lastBuildDate>
+  <item>
+    <title>변경은 하나씩 닫혀도, 누적 영향은 정기 평가에서 — PI 041-1 #9.3</title>
+    <link>https://diforum.org/update/270102-2.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/270102-2.html</guid>
+    <pubDate>Sat, 02 Jan 2027 15:10:06 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>PI 041-1 9.3 항목 5와 Annex 11 제11조로 변경이 쌓인 시스템의 정기 평가 항목과 주기를 점검합니다.</description>
+  </item>
   <item>
     <title>바이오 원료물질 안내서, 5년 보존은 복구 증거와 함께 보세요</title>
     <link>https://diforum.org/update/270102.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Tue, 22 Dec 2026 11:14:30 +0900</pubDate>
     <category>용어 한 줄</category>
     <description>사람의 개입을 줄이며 작업을 스스로 수행하는 장치로, 컴퓨터화 시스템도 포함된다. 결과만이 아니라 수행 과정의 기록도 챙겨야 한다.</description>
-  </item>
-  <item>
-    <title>EMA PMS 데이터 품질, 형식 적합과 규제 정확성을 나누세요</title>
-    <link>https://diforum.org/update/261221-5.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261221-5.html</guid>
-    <pubDate>Mon, 21 Dec 2026 21:49:40 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>구조화 데이터는 규칙 통과뿐 아니라 승인 상태와의 일치, 변경 이력까지 확인해야 합니다.</description>
   </item>
 </channel>
 </rss>
