@@ -5,7 +5,15 @@
   <link>https://diforum.org/</link>
   <description>데이터 완전성(Data Integrity) 규제 동향과 실무 해설 — DI Forum, Operated by I&amp;CP</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 01 Jan 2027 22:00:53 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 15:09:20 +0900</lastBuildDate>
+  <item>
+    <title>바이오 원료물질 안내서, 5년 보존은 복구 증거와 함께 보세요</title>
+    <link>https://diforum.org/update/270102.html</link>
+    <guid isPermaLink="true">https://diforum.org/update/270102.html</guid>
+    <pubDate>Sat, 02 Jan 2027 15:09:20 +0900</pubDate>
+    <category>규제 동향</category>
+    <description>식약처 새 안내서의 전자기록 5년 보존, 백업·복구, 업데이트 뒤 재확인 조항을 정리했습니다.</description>
+  </item>
   <item>
     <title>공정 밸리데이션(Process Validation) — 한 번의 성공과 재현성의 차이</title>
     <link>https://diforum.org/update/270101.html</link>
@@ -237,14 +245,6 @@
     <pubDate>Mon, 21 Dec 2026 21:49:40 +0900</pubDate>
     <category>규제 동향</category>
     <description>구조화 데이터는 규칙 통과뿐 아니라 승인 상태와의 일치, 변경 이력까지 확인해야 합니다.</description>
-  </item>
-  <item>
-    <title>E6(R3) Annex 2 확정 — RWD 신뢰성은 정확성·완전성·출처·추적성</title>
-    <link>https://diforum.org/update/261221-4.html</link>
-    <guid isPermaLink="true">https://diforum.org/update/261221-4.html</guid>
-    <pubDate>Mon, 21 Dec 2026 21:48:57 +0900</pubDate>
-    <category>규제 동향</category>
-    <description>병원 기록·레지스트리 데이터를 임상시험에 쓸 때 스폰서가 남겨야 할 '적합성' 증거 네 가지</description>
   </item>
 </channel>
 </rss>
